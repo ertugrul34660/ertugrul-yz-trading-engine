@@ -1,3 +1,15 @@
+# ⚖️ YASAL SORUMLULUK REDDİ (LEGAL DISCLAIMER)
+
+> **DİKKAT VE ÖNEMLİ BİLGİLENDİRME:**  
+> 
+> 1. Bu yazılım, kaynak kodları, algoritmaları ve beraberindeki dokümanlar **yalnızca eğitim, akademik araştırma, veri analitiği ve kişisel yazılım geliştirme amacıyla** hazırlanmıştır.  
+> 2. Burada yer alan hiçbir analiz, algoritma, kod parçası, formül, yorum veya simülasyon çıktısı **6362 sayılı Sermaye Piyasası Kanunu ve ilgili mevzuat kapsamında "Yatırım Danışmanlığı" ya da "Yatırım Tavsiyesi" KESİNLİKLE DEĞİLDİR.**  
+> 3. Borsa İstanbul (BIST), hisse senetleri, türev araçlar (varantlar, vadeli işlemler) ve kripto para piyasaları **yüksek derecede finansal risk, ani fiyat dalgalanması ve kısmi ya da tamamen anapara kaybı riski** barındırmaktadır.  
+> 4. Bu yazılımın gerçek piyasalarda, aracı kurumlarda veya kripto borsalarında kullanılmasından, emir iletiminde meydana gelebilecek olası ağ gecikmelerinden, teknik aksaklıklardan, kaymalardan (slippage), piyasa yapıcı kotasyon değişikliklerinden veya yazılımsal kararlardan doğabilecek **hiçbir doğrudan veya dolaylı maddi/manevi zarardan yazılımın geliştiricisi (Ertuğrul) ve katkıda bulunanlar sorumlu tutulamaz.**  
+> 5. Kullanıcı, bu yazılımı çalıştırmakla tüm finansal ve teknik risklerin tamamen kendisine ait olduğunu peşinen kabul etmiş sayılır.
+
+---
+
 # 🦅 Ertuğrul • Otonom Finans, Borsa & Kripto İcra Motoru
 > **Geliştirici & Sistem Mimarı:** Ertuğrul  
 > **Versiyon:** 4.3.0 Next-Gen Quantitative AI Edition  
@@ -83,18 +95,6 @@ ertugrul-yz-alsat-botu/
 │   └── bas_ajan_tum_personel_teftis_raporu.md   # Personel Teftiş Karnesi
 └── baslat.bat                                   # Otonom Sistemi Tek Tıkla Başlatan Script
 ```
-
----
-
-## ⚖️ YASAL SORUMLULUK REDDİ (LEGAL DISCLAIMER)
-
-> **DİKKAT VE ÖNEMLİ BİLGİLENDİRME:**  
-> 
-> 1. Bu yazılım, kaynak kodları, algoritmaları ve beraberindeki dokümanlar **yalnızca eğitim, akademik araştırma, veri analitiği ve kişisel yazılım geliştirme amacıyla** hazırlanmıştır.  
-> 2. Burada yer alan hiçbir analiz, algoritma, kod parçası, formül, yorum veya simülasyon çıktısı **6362 sayılı Sermaye Piyasası Kanunu ve ilgili mevzuat kapsamında "Yatırım Danışmanlığı" ya da "Yatırım Tavsiyesi" KESİNLİKLE DEĞİLDİR.**  
-> 3. Borsa İstanbul (BIST), hisse senetleri, türev araçlar (varantlar, vadeli işlemler) ve kripto para piyasaları **yüksek derecede finansal risk, ani fiyat dalgalanması ve kısmi ya da tamamen anapara kaybı riski** barındırmaktadır.  
-> 4. Bu yazılımın gerçek piyasalarda, aracı kurumlarda veya kripto borsalarında kullanılmasından, emir iletiminde meydana gelebilecek olası ağ gecikmelerinden, teknik aksaklıklardan, kaymalardan (slippage), piyasa yapıcı kotasyon değişikliklerinden veya yazılımsal kararlardan doğabilecek **hiçbir doğrudan veya dolaylı maddi/manevi zarardan yazılımın geliştiricisi (Ertuğrul) ve katkıda bulunanlar sorumlu tutulamaz.**  
-> 5. Kullanıcı, bu yazılımı çalıştırmakla tüm finansal ve teknik risklerin tamamen kendisine ait olduğunu peşinen kabul etmiş sayılır.
 
 ---
 *© 2026 Ertuğrul. Tüm hakları saklıdır.*
