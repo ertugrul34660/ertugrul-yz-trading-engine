@@ -1,0 +1,43 @@
+{
+  "cycle": 288,
+  "timestamp": "2026-11-28T12:35:49.511322",
+  "bist_quotes": {
+    "THYAO": {
+      "price": 314.0,
+      "change_pct": 1.37
+    },
+    "ASTOR": {
+      "price": 160.9,
+      "change_pct": 9.98
+    },
+    "ASELS": {
+      "price": 332.0,
+      "change_pct": 5.4
+    },
+    "AKBNK": {
+      "price": 59.95,
+      "change_pct": -1.15
+    },
+    "EREGL": {
+      "price": 30.6,
+      "change_pct": 3.45
+    },
+    "TUPRS": {
+      "price": 330.0,
+      "change_pct": 2.09
+    }
+  },
+  "monitored_orders": [
+    {
+      "symbol": "TYACX.V",
+      "order": "150 @ 0.54 TL",
+      "status": "WAITING_FILL",
+      "target_sell": "0.55 TL"
+    },
+    {
+      "symbol": "ATAIG.V",
+      "order": "229 @ 0.52 TL",
+      "status": "HOLDING_NO_LOSS"
+    }
+  ]
+}

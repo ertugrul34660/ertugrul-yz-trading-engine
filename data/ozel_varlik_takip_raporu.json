@@ -1,0 +1,52 @@
+{
+  "ajan_adi": "Özel Portföy ve Hedef Takip Nöbetçisi",
+  "model": "Yerel LM Studio (qwen2.5-coder-1.5b-unsensored-dpo) - %100 ÜCRETSİZ",
+  "son_guncelleme": "2026-11-28 12:35:56",
+  "odak_varliklar": {
+    "mevcut_varliklar": [
+      {
+        "sembol": "TYACX.V",
+        "dayanak": "THYAO",
+        "adet": 150,
+        "maliyet": 0.59,
+        "hedef_satis": 0.61,
+        "beklenen_kar_tl": 3.0,
+        "durum": "0.61 SATIS EMRI BEKLIYOR"
+      },
+      {
+        "sembol": "ATAIG.V",
+        "dayanak": "ASTOR",
+        "adet": 229,
+        "maliyet": 0.52,
+        "vade": "31/12/2026",
+        "durum": "SIFIR_ZARAR_KORUMASI (ZARARINA SATILMAZ)"
+      }
+    ],
+    "hedef_alis_kademeleri": [
+      {
+        "sembol": "TYACX.V",
+        "kademe_adi": "1. Kademe Dip Destek Alışı",
+        "hedef_alis_fiyati": 0.58,
+        "hedef_adet": 150,
+        "tutar_tl": 87.0,
+        "hedef_kar_satisi": 0.59
+      },
+      {
+        "sembol": "TYACX.V",
+        "kademe_adi": "2. Kademe Derin Dip Desteği",
+        "hedef_alis_fiyati": 0.56,
+        "hedef_adet": 120,
+        "tutar_tl": 67.2,
+        "hedef_kar_satisi": 0.57
+      }
+    ]
+  },
+  "kasa_nakit_tl": 792.6,
+  "yerel_ai_analizi": "Bu strateji için aşağıdaki kararlar öneririm:\n\n1. **TYACX.V Alış Planı:**\n   - Maliyet: 0.59 TL\n   - Hedef satış: 0.61 TL\n   - Fark: 0.02 TL (2%)\n   - Kademeleri hesaplayalım:\n     - 150 adet * 0.02 TL = 3 TL\n     - 150 adet * 0.04 TL = 6 TL\n\n2. **",
+  "eylem_plani": {
+    "1_adim": "Saat 09:40-09:45 seans açılışında 150 TYACX.V için ₺0,61 kâr satışını tahtaya koymak.",
+    "2_adim": "Kasadaki ₺225,10 nakdin ₺87,00 lirasını ₺0,5800 dip alış kademesine bağlamak.",
+    "3_adim": "Kalan ₺138,10 nakdin ₺67,20 lirasını ₺0,5600 derin dip kademesine bağlamak.",
+    "4_adim": "ATAIG.V pozisyonunu maliyetin (₺0,52) altında asla satmamak."
+  }
+}

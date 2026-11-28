@@ -1,0 +1,58 @@
+{
+  "system_name": "Ertuğrul YZ - Tam Otonom Borsa, Varant & Kripto Alım-Satım Sistemi",
+  "version": "2.4.1",
+  "created_at": "2026-11-20T13:32:00",
+  "holding_layer": "2. Kat - Sermaye, Finans, Borsa & Ticaret",
+  "brand": "Ertuğrul YZ",
+  "golden_rules": {
+    "immediate_take_profit_attachment": true,
+    "no_loss_selling_rule": true,
+    "cash_shield_protection_min_pct": 25.0,
+    "no_unnecessary_screenshots_fast_data": true,
+    "dynamic_order_realignment_on_drift": true,
+    "contingency_horizon_steps": 10,
+    "telegram_notifications": "MUTED_ROUTINE_SILENT_MODE",
+    "notify_every_transaction_telegram": false
+  },
+  "registered_agents": [
+    {
+      "name": "predictive-scenario-strategist",
+      "role": "10-İşlem Öngörülü Kuant & Senaryo Matris Ajanı",
+      "engine": "core/predictive_10_step_scenario_engine.py",
+      "status": "ACTIVE_DAEMON"
+    },
+    {
+      "name": "order-adjuster-architect",
+      "role": "Dinamik Emir Düzenleyici ve Piyasa Uyum Ajanı",
+      "engine": "core/dynamic_order_adjuster_daemon.py",
+      "status": "ACTIVE_DAEMON"
+    },
+    {
+      "name": "autonomous-floor-trader",
+      "role": "Midas Atlas Webview Canlı İcra Direktörü",
+      "channel": "webview_browser (agent-tab-3 / agent-tab-5)",
+      "status": "ACTIVE_EXECUTOR"
+    },
+    {
+      "name": "bist-order-sentinel",
+      "role": "15-Saniye Kesintisiz BIST ve Emir Nöbetçisi",
+      "engine": "core/bist_continuous_research_and_order_sentinel.py",
+      "status": "ACTIVE_DAEMON"
+    },
+    {
+      "name": "chief-investment-scout",
+      "role": "7/24 BIST & Kripto Piyasa Radarı ve Görev Direktörü",
+      "engine": "core/autonomous_24_7_investment_scout.py",
+      "status": "ACTIVE_DAEMON"
+    }
+  ],
+  "financial_performance_today": {
+    "date": "2026-11-20",
+    "completed_scalps_count": 5,
+    "win_rate_pct": 100.0,
+    "total_realized_scalp_profit_tl": 7.40,
+    "starting_liquid_capital_tl": 304.70,
+    "current_liquid_capital_tl": 312.10,
+    "growth_pct": 2.43
+  }
+}

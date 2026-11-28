@@ -6,6 +6,11 @@ from datetime import datetime
 CONFIG_PATH = r"C:\Users\ertug\.gemini\antigravity\scratch\02-Otonom-Sistem-ve-Uzaktan-Kontrol\Ertugrul-YZ-Computer-Control-Center\engines\ertugrul-yz-agent\config.json"
 CHAT_ID = "8738466692"
 
+# KESİN YÖNETİM KURULU KURALI:
+# Sadece "ALIS", "SATIS", "KAR" veya "HATA" olaylarında bildirim gönderilir.
+# Rutin seans özetleri, durum pingleme, genel piyasa mesajları KESİNLİKLE ENGELLENİR.
+ALLOWED_EVENT_TYPES = {"ALIS", "SATIS", "KAR", "HATA"}
+
 def get_token():
     try:
         with open(CONFIG_PATH, "r", encoding="utf-8") as f:
@@ -15,7 +20,7 @@ def get_token():
         print(f"Token okuma hatası: {e}")
         return None
 
-def send_telegram_message(text):
+def send_telegram_raw(text):
     token = get_token()
     if not token:
         print("❌ Bot Token bulunamadı!")
@@ -38,33 +43,50 @@ def send_telegram_message(text):
         print(f"❌ Telegram gönderim hatası: {e}")
         return False
 
-def send_daily_trade_summary():
+def notify_trade_event(event_type, symbol, details):
+    """
+    Kullanıcı Kuralı: Sadece Alış, Satış, Kâr ve Hata durumlarında Telegram mesajı atılır.
+    Kullanıcı Yeni Talimatı: Kripto bildirimleri tamamen kapatılmıştır.
+    """
+    sym_str = str(symbol).upper()
+    # Kripto filtre kalkanı
+    if any(c in sym_str for c in ["USDT", "BTC", "ETH", "SOL", "BINANCE", "KRIPTO", "DOGE", "XRP", "AVAX"]):
+        print(f"ℹ️ Kripto Telegram bildirimi kullanıcı emri gereği engellendi: {symbol}")
+        return False
+
+    event_upper = str(event_type).upper()
+    if event_upper not in ALLOWED_EVENT_TYPES:
+        print(f"ℹ️ Telegram kuralı gereği '{event_upper}' bildirimi filtrelendi (Sadece Alış, Satış, Kâr, Hata gönderilir).")
+        return False
+
     now_str = datetime.now().strftime("%d.%m.%Y %H:%M:%S")
+    
+    if event_upper == "ALIS":
+        emoji = "🟢"
+        title = "ALIŞ İŞLEMİ GERÇEKLEŞTİ"
+    elif event_upper == "SATIS":
+        emoji = "🔴"
+        title = "SATIŞ İŞLEMİ GERÇEKLEŞTİ"
+    elif event_upper == "KAR":
+        emoji = "💰"
+        title = "KÂR REALİZASYONU TAMAMLANDI"
+    elif event_upper == "HATA":
+        emoji = "⚠️"
+        title = "SİSTEM HATA BİLDİRİMİ"
+    else:
+        emoji = "ℹ️"
+        title = f"{event_upper} BİLDİRİMİ"
+
     msg = (
-        f"🦅 *ERTUĞRUL YZ • GÜNLÜK BORSA İŞLEM BİLDİRİMİ*\n"
+        f"{emoji} *ERTUĞRUL YZ • {title}*\n"
         f"📅 *Tarih / Saat:* `{now_str}`\n"
+        f"🎯 *Varlık:* `{symbol}`\n"
         f"━━━━━━━━━━━━━━━━━━━━━━\n"
-        f"🟢 *YAPILAN VE AKTİF İŞLEMLER:*\n\n"
-        f"1️⃣ *ALBRK (Albaraka Türk):*\n"
-        f"   • *İşlem:* ALIŞ (Gerçekleşti ✅)\n"
-        f"   • *Adet:* 1 Lot | *Fiyat:* 8,51 ₺\n"
-        f"   • *Strateji:* Mikro Değer / Dip Skalp (Hedef: 8,85 ₺)\n\n"
-        f"2️⃣ *ISCTR (İş Bankası C):*\n"
-        f"   • *İşlem:* 13,20 ₺'den Alındı -> *13,36 ₺ KÂR SATIŞ EMRİ ASILI ⏳*\n"
-        f"   • *Adet:* 1 Lot | *Durum:* +%0,15 Kârda Eşleşme Bekliyor\n\n"
-        f"3️⃣ *TCELL (Turkcell):*\n"
-        f"   • *İşlem:* 96,95 ₺'den Alındı -> *97,30 ₺ (+%0,36 KÂRDA 📈)*\n"
-        f"   • *Adet:* 1 Lot | *Trend Hedefi:* 101,50 ₺\n\n"
+        f"{details}\n"
         f"━━━━━━━━━━━━━━━━━━━━━━\n"
-        f"💰 *TOPLAM PORTFÖY:* ~₺120,75 TRY\n"
-        f"💵 *BOŞTA NAKİT:* ₺1,72 TRY (Midas Nema Aktif)\n"
-        f"📈 *GÜNLÜK GETİRİ:* *+%0,31 NET KÂRDA*\n"
-        f"🧠 *PEKİŞTİRMELİ ÖĞRENME:* 8.678 İşlem Kayıtlı (Bulut Senkronize)\n"
-        f"☁️ *GOOGLE DRIVE:* `Ertugrul_YZ_Finans_Cloud` Dakikalık Canlı\n"
-        f"━━━━━━━━━━━━━━━━━━━━━━\n"
-        f"👑 *Yönetim Kurulu Başkanı Ertuğrul YZ Emrindedir.*"
+        f"👑 *Ertuğrul YZ Otonom İcra Sistemi*"
     )
-    return send_telegram_message(msg)
+    return send_telegram_raw(msg)
 
 if __name__ == "__main__":
-    send_daily_trade_summary()
+    print("Telegram notifier kural filtresi aktif. Yalnızca ALIS, SATIS, KAR, HATA iletilir.")

@@ -1,0 +1,49 @@
+{
+  "project": "Ertuğrul YZ • Midas Atlas Anlık DOM & Hafıza Haritası",
+  "version": "2.0_HFT_INDEXED",
+  "guncelleme_ts": "2026-11-24T09:39:00+03:00",
+  "aktif_dashboard": {
+    "url": "https://atlas.getmidas.com/dashboard/01a1f336-c19b-75f7-adf8-41238d0b6dee",
+    "dashboard_id": "01a1f336-c19b-75f7-adf8-41238d0b6dee",
+    "onceki_id": "01a1e918-1a3f-7ab8-9e46-cc9d9897666b"
+  },
+  "dogrudan_hafiza_adresleri": {
+    "kasa_bakiye": {
+      "serbest_nakit_selector": "header div:has-text('₺'), [data-gtm-handle='header-balance'], div.balance-amount",
+      "toplam_varlik_selector": "header div.total-equity, [data-gtm-handle='total-assets']",
+      "bekleyen_bloke_selector": "[data-gtm-handle='pending-funds'], tr:has-text('Bloke')"
+    },
+    "pozisyonlar_tablosu": {
+      "tablo_kok": "table[data-testid='positions-table'], div[role='table']",
+      "tyacx_satiri": "table tbody tr:has-text('TYACX.V'), div[role='row']:has-text('TYACX.V')",
+      "ataig_satiri": "table tbody tr:has-text('ATAIG.V'), div[role='row']:has-text('ATAIG.V')",
+      "adet_kolonu_index": 1,
+      "maliyet_kolonu_index": 2,
+      "son_fiyat_kolonu_index": 3
+    },
+    "emir_tahtasi_derinlik": {
+      "tahta_kok": "[data-gtm-handle='order-book'], div[data-testid='order-depth']",
+      "en_iyi_alis_bid_0": "[data-gtm-handle='orderbook-bid-0'], .orderbook-row.bid:first-child",
+      "en_iyi_satis_ask_0": "[data-gtm-handle='orderbook-ask-0'], .orderbook-row.ask:first-child",
+      "kademe_spread": ".spread-indicator, [data-gtm-handle='spread']"
+    },
+    "hizli_emir_formu": {
+      "alis_sekmesi": "[data-gtm-handle='chart-buy'], button:has-text('Alış'), [role='tab']:has-text('Al')",
+      "satis_sekmesi": "[data-gtm-handle='chart-sell'], button:has-text('Satış'), [role='tab']:has-text('Sat')",
+      "emir_tipi_select": "[data-gtm-handle='order-type-select'], select[name='orderType'], button:has-text('Limit')",
+      "fiyat_kutusu": "input[inputmode='numeric'], input[name='price'], input[placeholder*='Fiyat']",
+      "adet_kutusu": "input[name='quantity'], input[placeholder*='Adet'], input[inputmode='decimal']",
+      "yuzde_butonlari": {
+        "yuzde_25": "button:has-text('%25')",
+        "yuzde_50": "button:has-text('%50')",
+        "yuzde_100": "button:has-text('%100')"
+      },
+      "emir_gonder_butonu": "button:has-text('Emir ver'), button[data-gtm-handle='submit-order'], button[type='submit']",
+      "onay_modali_tamam": "button:has-text('Onayla'), button:has-text('Tamam'), [data-gtm-handle='modal-confirm']"
+    },
+    "bildirim_ve_toast": {
+      "basari_bildirimi": ".toast-success, [data-testid='toast-container'], div[role='alert']:has-text('başarıyla')"
+    }
+  },
+  "hft_oncelik_kurali": "Tüm aramalarda DOM ağacını baştan sona taramak YASAKLANDI. Doğrudan bu hafıza adreslerine 'document.querySelector()' atılarak işlem gecikmesi <2 milisaniyeye indirildi."
+}

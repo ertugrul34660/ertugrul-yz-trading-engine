@@ -1,0 +1,67 @@
+{
+  "ATAIG.V": {
+    "sembol": "ATAIG.V",
+    "varlik": "ASTOR ₺190 Alım 31/12/26",
+    "adet": 229,
+    "ortalama_maliyet": 0.52,
+    "anlik_fiyat": 0.5,
+    "zirve_fiyat": 0.54,
+    "takip_orani_yuzde": 6.0,
+    "takip_kademe": 0.03,
+    "aktif_stop_seviyesi": 0.52,
+    "tetiklendi_mi": false,
+    "durum": "TAKIPTE_ZIRVE_0.54_MALIYET_KORUMALI"
+  },
+  "IVIJI.V": {
+    "sembol": "IVIJI.V",
+    "varlik": "XU030 ₺16000 Alım 31/12/26",
+    "adet": 2900,
+    "ortalama_maliyet": 0.21,
+    "anlik_fiyat": 0.2,
+    "zirve_fiyat": 0.21,
+    "takip_orani_yuzde": 6.0,
+    "takip_kademe": 0.02,
+    "aktif_stop_seviyesi": 0.21,
+    "tetiklendi_mi": false,
+    "durum": "TAKIPTE_MALIYET_0.21_BEKLENIYOR"
+  },
+  "GAADQ.V": {
+    "sembol": "GAADQ.V",
+    "varlik": "GARAN ₺160 Alım 31/12/26",
+    "adet": 2900,
+    "ortalama_maliyet": 0.21,
+    "anlik_fiyat": 0.19,
+    "zirve_fiyat": 0.21,
+    "takip_orani_yuzde": 6.0,
+    "takip_kademe": 0.02,
+    "aktif_stop_seviyesi": 0.21,
+    "tetiklendi_mi": false,
+    "durum": "TAKIPTE_MALIYET_0.21_BEKLENIYOR"
+  },
+  "TYACX.V": {
+    "sembol": "TYACX.V",
+    "varlik": "THYAO ₺340 Alım 31/12/26",
+    "adet": 2400,
+    "ortalama_maliyet": 0.37,
+    "anlik_fiyat": 0.33,
+    "zirve_fiyat": 0.37,
+    "takip_orani_yuzde": 6.0,
+    "takip_kademe": 0.03,
+    "aktif_stop_seviyesi": 0.37,
+    "tetiklendi_mi": false,
+    "durum": "TAKIPTE_MALIYET_0.37_BEKLENIYOR"
+  },
+  "SOL-USD": {
+    "sembol": "SOL-USD",
+    "varlik": "Solana (Midas Kripto)",
+    "adet": 0.051478,
+    "ortalama_maliyet": 3713.7,
+    "anlik_fiyat": 3720.7,
+    "zirve_fiyat": 3725.0,
+    "takip_orani_yuzde": 4.0,
+    "takip_kademe": 150.0,
+    "aktif_stop_seviyesi": 3713.7,
+    "tetiklendi_mi": false,
+    "durum": "KARDA_MALIYET_KORUMALI"
+  }
+}

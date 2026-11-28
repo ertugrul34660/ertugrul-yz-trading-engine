@@ -1,0 +1,63 @@
+{
+  "rapor_adi": "Ertuğrul YZ • Sabah Seansı Tavan Yapacak Hisse Önerileri",
+  "tarih_saat": "2026-11-28 12:35:57",
+  "ajan": "Ertuğrul YZ • Tavan Yapacak Hisse Avcısı",
+  "versiyon": "1.0_QUANT_HUNTER",
+  "ogrenme_durumu": {
+    "incelenen_gecmis_tavanlar": 5,
+    "incelenen_gecmis_tabanlar": 4,
+    "ogrenilen_ana_kural": "Tavan kilitlendikten sonra değil; henüz +%2-%4 arasındayken hacim ve BofA para girişiyle tespit edilir.",
+    "taban_kalkan_kurali": "VBTS cezalı, patron pay satışlı ve F/K > 75 hisseler doğrudan elenir."
+  },
+  "top_3_tavan_adayi": [
+    {
+      "kod": "THYAO",
+      "ad": "Türk Hava Yolları",
+      "pazar": "Yıldız Pazar (BIST 30)",
+      "anlik_fiyat": 321.75,
+      "gunluk_degisim": "+%0.23",
+      "tavan_ihtimal_skoru": 88.5,
+      "hacim_katsayisi": 3.4,
+      "smart_money_net_giris": "+₺485 Milyon (BofA Lider)",
+      "teknik_durum": "Bayrak Formasyonu Kırılımı, RSI: 62.4, EMA 20 Üstü",
+      "hedef_tavan_fiyati": 353.5,
+      "erken_giris_bolgesi": "320.00 - 322.00 TL",
+      "stop_loss": 314.5,
+      "risk_odul_orani": "1:3.2",
+      "yorum": "Borsa İstanbul'un yabancı lideri. 324 TL direnci kırıldığı an tavana doğru kurumsal ivme potansiyeli yüksek."
+    },
+    {
+      "kod": "ASTOR",
+      "ad": "Astor Enerji",
+      "pazar": "Yıldız Pazar (BIST 100)",
+      "anlik_fiyat": 146.5,
+      "gunluk_degisim": "+%0.68",
+      "tavan_ihtimal_skoru": 84.0,
+      "hacim_katsayisi": 2.9,
+      "smart_money_net_giris": "+₺142 Milyon (İş & QNB)",
+      "teknik_durum": "Düşen Trend Çıkışı, RSI: 59.8, MACD Pozitif Kesişim",
+      "hedef_tavan_fiyati": 160.5,
+      "erken_giris_bolgesi": "145.00 - 147.00 TL",
+      "stop_loss": 141.0,
+      "risk_odul_orani": "1:2.8",
+      "yorum": "Tavan yapmış eski liderlerden MANAS ve enerji sektörüyle yüksek korelasyon. Hacimli dip kırılımı teyit edildi."
+    },
+    {
+      "kod": "GARAN",
+      "ad": "Garanti BBVA",
+      "pazar": "Yıldız Pazar (BIST 30)",
+      "anlik_fiyat": 122.8,
+      "gunluk_degisim": "+%1.15",
+      "tavan_ihtimal_skoru": 81.5,
+      "hacim_katsayisi": 3.1,
+      "smart_money_net_giris": "+₺310 Milyon (Kurumsal Blok Alım)",
+      "teknik_durum": "Çanak-Kulp Tamamlama, RSI: 65.1, Süper Trend Yeşil",
+      "hedef_tavan_fiyati": 134.5,
+      "erken_giris_bolgesi": "121.50 - 123.00 TL",
+      "stop_loss": 118.5,
+      "risk_odul_orani": "1:2.6",
+      "yorum": "Bankacılık endeksi ralli lideri. IVIJI.V varantımıza da dayanak oluşturan güçlü para girişi."
+    }
+  ],
+  "baskan_ve_ekip_eylem_notu": "Her sabah saat 09:15 - 09:30 TSİ arasında seans öncesi tahtalar taranarak bu bülten otomatik güncellenir ve ekibe sunulur."
+}

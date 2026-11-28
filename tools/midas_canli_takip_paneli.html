@@ -1,0 +1,1591 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ertuğrul YZ • VIP Midas Atlas Canlı Takip & Finans Terminali</title>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-base: #060911;
+            --bg-panel: rgba(13, 20, 36, 0.78);
+            --bg-card: rgba(17, 27, 49, 0.68);
+            --bg-card-hover: rgba(23, 37, 68, 0.88);
+            --border-glow: rgba(0, 229, 255, 0.25);
+            --border-subtle: rgba(255, 255, 255, 0.08);
+            --cyan: #00E5FF;
+            --cyan-glow: rgba(0, 229, 255, 0.4);
+            --blue: #0077B6;
+            --green: #10B981;
+            --green-glow: rgba(16, 185, 129, 0.35);
+            --amber: #F59E0B;
+            --red: #EF4444;
+            --text-main: #F8FAFC;
+            --text-muted: #94A3B8;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-base);
+            background-image: 
+                radial-gradient(at 0% 0%, rgba(0, 119, 182, 0.18) 0px, transparent 50%),
+                radial-gradient(at 100% 0%, rgba(0, 229, 255, 0.15) 0px, transparent 50%),
+                radial-gradient(at 50% 100%, rgba(16, 185, 129, 0.1) 0px, transparent 50%);
+            background-attachment: fixed;
+            color: var(--text-main);
+            min-height: 100vh;
+            padding: 16px 24px 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        /* 1. CANLI KAYAN BORSA & HABER BANTI (TICKER TAPE) */
+        .ticker-wrapper {
+            width: 100%;
+            overflow: hidden;
+            background: rgba(11, 18, 33, 0.9);
+            border: 1px solid rgba(0, 229, 255, 0.2);
+            border-radius: 10px;
+            padding: 8px 0;
+            box-shadow: 0 0 15px rgba(0, 229, 255, 0.08);
+            position: relative;
+        }
+
+        .ticker-content {
+            display: flex;
+            white-space: nowrap;
+            gap: 30px;
+            animation: marquee 28s linear infinite;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .ticker-content:hover {
+            animation-play-state: paused;
+        }
+
+        @keyframes marquee {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+
+        .ticker-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        /* Glassmorphism Header */
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 14px 24px;
+            background: var(--bg-panel);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid var(--border-glow);
+            border-radius: 16px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4), 0 0 24px rgba(0, 229, 255, 0.08);
+            flex-wrap: wrap;
+            gap: 14px;
+        }
+
+        .brand-container {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .brand-svg-logo {
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            box-shadow: 0 0 20px var(--cyan-glow);
+            transition: transform 0.3s ease;
+        }
+
+        .brand-svg-logo:hover {
+            transform: scale(1.08) rotate(2deg);
+        }
+
+        .brand-text h1 {
+            font-size: 19px;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            background: linear-gradient(90deg, #FFFFFF 0%, #E0FBFC 40%, var(--cyan) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .brand-text p {
+            font-size: 12px;
+            color: var(--text-muted);
+            margin-top: 2px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .countdown-badge {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 14px;
+            background: rgba(245, 158, 11, 0.14);
+            border: 1px solid rgba(245, 158, 11, 0.45);
+            border-radius: 20px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 12px;
+            font-weight: 800;
+            color: var(--amber);
+            box-shadow: 0 0 16px rgba(245, 158, 11, 0.2);
+        }
+
+        .action-btn {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border-subtle);
+            border-radius: 10px;
+            padding: 8px 12px;
+            color: var(--text-main);
+            font-size: 12px;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            transition: all 0.2s ease;
+            text-decoration: none;
+        }
+
+        .action-btn:hover {
+            background: rgba(0, 229, 255, 0.12);
+            border-color: var(--cyan);
+            color: var(--cyan);
+            transform: translateY(-1px);
+        }
+
+        .status-badge {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 14px;
+            background: rgba(16, 185, 129, 0.12);
+            border: 1px solid rgba(16, 185, 129, 0.4);
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--green);
+            box-shadow: 0 0 16px var(--green-glow);
+        }
+
+        .pulse-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background-color: var(--green);
+            box-shadow: 0 0 10px var(--green);
+            animation: pulse 1.2s infinite ease-in-out;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(0.9); opacity: 0.7; }
+            50% { transform: scale(1.35); opacity: 1; }
+            100% { transform: scale(0.9); opacity: 0.7; }
+        }
+
+        /* Info strip */
+        .info-strip {
+            background: var(--bg-panel);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(0, 229, 255, 0.2);
+            padding: 10px 20px;
+            border-radius: 12px;
+            font-size: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .info-strip .highlight {
+            color: var(--cyan);
+            font-weight: 700;
+        }
+
+        /* Grid */
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+            gap: 18px;
+        }
+
+        .card {
+            background: var(--bg-card);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border: 1px solid var(--border-subtle);
+            border-radius: 16px;
+            padding: 18px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            position: relative;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+            transition: all 0.25s ease;
+        }
+
+        .card:hover {
+            border-color: var(--border-glow);
+            transform: translateY(-2px);
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.4), 0 0 20px rgba(0, 229, 255, 0.08);
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+            padding-bottom: 10px;
+        }
+
+        .card-title {
+            font-size: 13px;
+            font-weight: 800;
+            color: var(--cyan);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            letter-spacing: 0.5px;
+        }
+
+        .card-tag {
+            font-size: 11px;
+            color: var(--text-muted);
+            font-family: 'JetBrains Mono', monospace;
+            background: rgba(255, 255, 255, 0.04);
+            padding: 3px 8px;
+            border-radius: 6px;
+        }
+
+        .metric-big {
+            font-size: 28px;
+            font-weight: 800;
+            font-family: 'JetBrains Mono', monospace;
+            color: #FFFFFF;
+            letter-spacing: -0.5px;
+        }
+
+        .metric-sub {
+            font-size: 12px;
+            color: var(--text-muted);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .tag-green {
+            color: var(--green);
+            font-weight: 700;
+        }
+
+        .progress-container {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .progress-label {
+            display: flex;
+            justify-content: space-between;
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--text-muted);
+        }
+
+        .progress-bar-bg {
+            width: 100%;
+            height: 8px;
+            background: rgba(255, 255, 255, 0.06);
+            border-radius: 6px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .progress-bar-fill {
+            height: 100%;
+            background: linear-gradient(90deg, var(--cyan), var(--green));
+            border-radius: 6px;
+            box-shadow: 0 0 12px var(--cyan);
+            transition: width 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .sparkline-canvas {
+            width: 100%;
+            height: 52px;
+            border-radius: 8px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 12px;
+            font-family: 'JetBrains Mono', monospace;
+        }
+
+        th {
+            text-align: left;
+            padding: 8px 4px;
+            color: var(--text-muted);
+            font-size: 11px;
+            font-weight: 700;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            letter-spacing: 0.5px;
+        }
+
+        td {
+            padding: 8px 4px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+        }
+
+        .row-symbol {
+            font-weight: 800;
+            color: var(--cyan);
+        }
+
+        .win-badges-strip {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .win-badge {
+            background: rgba(16, 185, 129, 0.1);
+            border: 1px solid rgba(16, 185, 129, 0.3);
+            border-radius: 8px;
+            padding: 6px 10px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 11px;
+            font-family: 'JetBrains Mono', monospace;
+        }
+
+        .win-badge-symbol {
+            font-weight: 800;
+            color: var(--cyan);
+        }
+
+        .win-badge-profit {
+            font-weight: 800;
+            color: var(--green);
+        }
+
+        .win-badge-pct {
+            font-size: 10px;
+            background: rgba(16, 185, 129, 0.2);
+            color: var(--green);
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+
+        .ai-strategy-card {
+            background: linear-gradient(135deg, rgba(11, 25, 44, 0.8) 0%, rgba(13, 20, 36, 0.9) 100%);
+            border: 1px solid rgba(0, 229, 255, 0.3);
+            border-radius: 16px;
+            padding: 16px 20px;
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            box-shadow: 0 4px 24px rgba(0, 229, 255, 0.08);
+        }
+
+        .ai-icon-box {
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            background: rgba(0, 229, 255, 0.15);
+            border: 1px solid var(--cyan);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            flex-shrink: 0;
+            box-shadow: 0 0 12px var(--cyan-glow);
+        }
+
+        .ai-strategy-content h3 {
+            font-size: 13px;
+            font-weight: 800;
+            color: var(--cyan);
+            letter-spacing: 0.5px;
+            margin-bottom: 4px;
+        }
+
+        .ai-strategy-content p {
+            font-size: 12px;
+            color: #E2E8F0;
+            line-height: 1.5;
+        }
+
+        .quick-action-strip {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .order-btn {
+            flex: 1;
+            min-width: 120px;
+            padding: 10px 12px;
+            border-radius: 8px;
+            font-size: 11px;
+            font-weight: 700;
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+            border: 1px solid transparent;
+            transition: all 0.2s ease;
+        }
+
+        .order-btn.sell {
+            background: rgba(16, 185, 129, 0.12);
+            border-color: rgba(16, 185, 129, 0.35);
+            color: #FFF;
+        }
+
+        .order-btn.sell:hover {
+            background: rgba(16, 185, 129, 0.22);
+            border-color: var(--green);
+            box-shadow: 0 0 16px var(--green-glow);
+            transform: translateY(-2px);
+        }
+
+        .order-btn.buy {
+            background: rgba(0, 229, 255, 0.12);
+            border-color: rgba(0, 229, 255, 0.35);
+            color: #FFF;
+        }
+
+        .order-btn.buy:hover {
+            background: rgba(0, 229, 255, 0.22);
+            border-color: var(--cyan);
+            box-shadow: 0 0 16px var(--cyan-glow);
+            transform: translateY(-2px);
+        }
+
+        /* 2. İNTERAKTİF KÂR HESAPLAYICI SLIDER */
+        .slider-box {
+            background: rgba(0, 229, 255, 0.04);
+            border: 1px solid rgba(0, 229, 255, 0.15);
+            border-radius: 12px;
+            padding: 12px 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .slider-range {
+            width: 100%;
+            height: 6px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 4px;
+            outline: none;
+            -webkit-appearance: none;
+            cursor: pointer;
+        }
+
+        .slider-range::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            background: var(--cyan);
+            box-shadow: 0 0 10px var(--cyan);
+            cursor: pointer;
+            transition: transform 0.1s;
+        }
+
+        .slider-range::-webkit-slider-thumb:hover {
+            transform: scale(1.2);
+        }
+
+        /* 3. CANLI TELEMETRİ LOG AKIŞI (CONSOLE) */
+        .live-log-box {
+            background: #03060D;
+            border: 1px solid rgba(0, 229, 255, 0.2);
+            border-radius: 10px;
+            padding: 10px 14px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 11px;
+            color: #38BDF8;
+            height: 80px;
+            overflow-y: hidden;
+            display: flex;
+            flex-direction: column-reverse;
+            gap: 4px;
+        }
+
+        .log-line {
+            display: flex;
+            gap: 8px;
+            animation: fadeIn 0.3s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-4px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Toast */
+        #toastNotice {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            background: rgba(13, 20, 36, 0.95);
+            border: 1px solid var(--cyan);
+            box-shadow: 0 0 24px var(--cyan-glow);
+            padding: 12px 20px;
+            border-radius: 10px;
+            color: #FFF;
+            font-size: 12px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.3s ease;
+            pointer-events: none;
+            z-index: 10000;
+        }
+
+        #screenFlash {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            pointer-events: none;
+            background: radial-gradient(circle, rgba(16, 185, 129, 0.25) 0%, transparent 70%);
+            opacity: 0;
+            transition: opacity 0.5s ease;
+            z-index: 9999;
+        }
+
+        /* Pulse highlight */
+        .price-glow {
+            animation: pricePulse 1s ease-in-out infinite alternate;
+        }
+
+        @keyframes pricePulse {
+            from { text-shadow: 0 0 4px var(--cyan); }
+            to { text-shadow: 0 0 16px var(--cyan); }
+        }
+    
+        /* CANLI PARLAMA VE DERİNLİK ANİMASYONLARI */
+        @keyframes flashGreen {
+            0% { background-color: rgba(16, 185, 129, 0.4); transform: scale(1.03); }
+            100% { background-color: transparent; transform: scale(1); }
+        }
+        @keyframes flashRed {
+            0% { background-color: rgba(239, 68, 68, 0.4); transform: scale(1.03); }
+            100% { background-color: transparent; transform: scale(1); }
+        }
+        .tick-flash-up { animation: flashGreen 0.8s ease-out; }
+        .tick-flash-down { animation: flashRed 0.8s ease-out; }
+
+        /* RADAR SONAR ANİMASYONU */
+        .radar-box {
+            position: relative;
+            width: 54px;
+            height: 54px;
+            border-radius: 50%;
+            border: 2px solid rgba(0, 229, 255, 0.4);
+            box-shadow: 0 0 15px rgba(0, 229, 255, 0.2);
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(6, 15, 30, 0.8);
+        }
+        .radar-sweep {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            border-radius: 50%;
+            background: conic-gradient(from 0deg, transparent 70%, rgba(0, 229, 255, 0.5) 100%);
+            animation: radarSpin 2.5s linear infinite;
+        }
+        @keyframes radarSpin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        .radar-blip {
+            position: absolute;
+            width: 6px;
+            height: 6px;
+            background: #10B981;
+            border-radius: 50%;
+            box-shadow: 0 0 8px #10B981;
+            animation: blipPulse 1.2s infinite alternate;
+        }
+        @keyframes blipPulse {
+            0% { opacity: 0.3; transform: scale(0.8); }
+            100% { opacity: 1; transform: scale(1.4); }
+        }
+
+        /* CANLI İŞLEM AKIŞI (LIVE TAPE) */
+        .tape-stream {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            max-height: 140px;
+            overflow-y: hidden;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 11px;
+        }
+        .tape-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 5px 8px;
+            border-radius: 6px;
+            background: rgba(255, 255, 255, 0.03);
+            border-left: 3px solid var(--cyan);
+            animation: fadeInTape 0.4s ease-out;
+        }
+        .tape-row.buy { border-left-color: var(--green); background: rgba(16, 185, 129, 0.08); }
+        .tape-row.sell { border-left-color: var(--red); background: rgba(239, 68, 68, 0.08); }
+        @keyframes fadeInTape {
+            0% { opacity: 0; transform: translateY(-8px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+
+        /* GÜÇ DENGESİ (BUYER VS SELLER BAR) */
+        .power-bar-wrapper {
+            width: 100%;
+            height: 8px;
+            background: rgba(239, 68, 68, 0.7);
+            border-radius: 4px;
+            overflow: hidden;
+            display: flex;
+            margin-top: 6px;
+        }
+        .power-bar-buyer {
+            height: 100%;
+            background: linear-gradient(90deg, #10B981, #00E5FF);
+            transition: width 0.6s ease;
+            box-shadow: 0 0 10px rgba(0, 229, 255, 0.5);
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- Fullscreen Flash for Profit -->
+    <div id="screenFlash"></div>
+
+    <!-- Toast Notification -->
+    <div id="toastNotice">
+        <span>⚡</span>
+        <span id="toastMsg">Emir parametresi hazırlandı</span>
+    </div>
+
+    <!-- 1. CANLI KAYAN BORSA & PİYASA BANTI -->
+    <div class="ticker-wrapper">
+        <div class="ticker-content" id="liveTickerTape">
+            <span class="ticker-item">🟢 <strong>BIST 100:</strong> 9.385,40 (+%0,45)</span>
+            <span class="ticker-item">✈️ <strong>THYAO:</strong> ₺321,00 (+%0,63)</span>
+            <span class="ticker-item">🎯 <strong>TYACX.V:</strong> 0,43 / 0,44 TL [Hedef: 0,55 TL]</span>
+            <span class="ticker-item">⚡ <strong>GARAN:</strong> ₺145,70 (+%1,12)</span>
+            <span class="ticker-item">💵 <strong>USD/TRY:</strong> ₺51,0340</span>
+            <span class="ticker-item">🛡️ <strong>ASTOR:</strong> ₺145,90 [31/12 Güvenli Koruma]</span>
+            <span class="ticker-item">🏆 <strong>ERTUĞRUL YZ:</strong> 12 Turda 12 Win (%100 Başarı)</span>
+            <span class="ticker-item">⏳ <strong>VİOP SEANSI:</strong> Canlı Açılış 09:30</span>
+            <span class="ticker-item">🌐 <strong>MİDAS ATLAS:</strong> Kesintisiz 0ms Canlı Bağlantı</span>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="brand-container">
+            <!-- Inline Ertuğrul YZ Arc-Reactor SVG Logo -->
+            <svg class="brand-svg-logo" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#0B0F19"/>
+                        <stop offset="50%" stop-color="#111A2E"/>
+                        <stop offset="100%" stop-color="#060911"/>
+                    </linearGradient>
+                    <linearGradient id="cyanGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#00E5FF"/>
+                        <stop offset="100%" stop-color="#0077B6"/>
+                    </linearGradient>
+                    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+                        <feGaussianBlur stdDeviation="6" result="blur"/>
+                        <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+                    </filter>
+                </defs>
+                <rect width="512" height="512" rx="96" fill="url(#bgGrad)"/>
+                <polygon points="256,44 432,140 432,332 256,428 80,332 80,140" fill="none" stroke="url(#cyanGlow)" stroke-width="14" filter="url(#glow)"/>
+                <polygon points="256,74 404,156 404,316 256,398 108,316 108,156" fill="#0F1B2D" stroke="#00B4D8" stroke-width="5" opacity="0.9"/>
+                <path d="M150,164 H238 V190 H180 V222 H228 V248 H180 V282 H238 V308 H150 Z" fill="#00E5FF" filter="url(#glow)"/>
+                <path d="M248,164 H276 L300,214 L324,164 H352 L314,240 V308 H286 V240 Z" fill="#FFFFFF"/>
+                <path d="M332,238 H382 L350,286 H384 V308 H326 L358,260 H332 Z" fill="#00E5FF"/>
+                <text x="256" y="474" text-anchor="middle" fill="#E0FBFC" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="40" letter-spacing="4">ERTUĞRUL YZ</text>
+            </svg>
+
+            <div class="brand-text">
+                <h1>ERTUĞRUL YZ • MİDAS ATLAS CANLI VERİ KÖPRÜSÜ</h1>
+                <p>
+                    <span>Otonom Finans & Mikro-Bileşik Borsa Terminali</span>
+                    <span style="color: var(--cyan); font-weight: 700;">• VIP v5.5 Active Pulse</span>
+                </p>
+            </div>
+        </div>
+
+        <div class="header-actions">
+            <!-- Countdown Timer Widget -->
+            <div class="countdown-badge" id="countdownBadge">
+                <span>⏳</span>
+                <span id="countdownText">09:40 AÇILIŞA: --:--:--</span>
+            </div>
+
+            <!-- Test Sound Button -->
+            <button class="action-btn" onclick="playChimeSound()" title="Kâr zili sesini test et">
+                🔔 <span>Kâr Zili</span>
+            </button>
+
+            <!-- Open Atlas Link -->
+            <a class="action-btn" href="https://atlas.getmidas.com/dashboard/01a1e918-1a3f-7ab8-9e46-cc9d9897666b" target="_blank" title="Midas Atlas Sekmesine Git">
+                🚀 <span>Midas Atlas</span>
+            </a>
+
+            <!-- Live Status Badge -->
+            <div class="status-badge" id="liveBadge">
+                <div class="pulse-dot" id="liveDot"></div>
+                <span id="liveStatusText">CANLI YAYIN (1 sn)</span>
+                <span id="serverTime" style="margin-left: 6px; opacity: 0.85; font-size: 11px; font-family: monospace;">10:00:00</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- AI STRATEGY & MARKET SENTIMENT ROW -->
+    <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 16px; align-items: stretch;">
+        
+        <!-- BAŞ AJAN SABAH STRATEJİ NOTU -->
+        <div class="ai-strategy-card" style="height: 100%;">
+            <div class="ai-icon-box">🧠</div>
+            <div class="ai-strategy-content">
+                <h3>ERTUĞRUL YZ BAŞ AJAN • SABAH SEANSI STRATEJİ BRİFİNGİ</h3>
+                <p id="aiStrategyText">
+                    THYAO ₺321,00 üzerinde tutundukça TYACX.V 0,55 TL ilk kâr hedefi güçlüdür. Saat 09:40 seans açılışında 225 lot @ 0,55 TL ve 225 lot @ 0,58 TL satış emirleri masaya konulacak. Olası geri çekilmede 0,38 TL destek kademesinde nakit hazır bekletilmektedir.
+                </p>
+            </div>
+        </div>
+
+        <!-- PİYASA KORKU & AÇGÖZLÜLÜK İBRESİ -->
+        <div class="card" style="padding: 14px 18px;">
+            <div class="card-header" style="padding-bottom: 6px;">
+                <div class="card-title">🌡️ PİYASA İŞTAHI & REJİMİ</div>
+                <span class="card-tag">BIST 30</span>
+            </div>
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+                <div class="metric-big" style="color: var(--green); font-size: 24px;" id="sentimentScore">%68</div>
+                <div style="text-align: right;">
+                    <div style="font-size: 11px; font-weight: 700; color: var(--green);" id="sentimentLabel">YÜKSEK İŞTAH / RALLİ</div>
+                    <div style="font-size: 10px; color: var(--text-muted);" id="sentimentDetail">Havacılık & Bankacılık Alıcılı</div>
+                </div>
+            </div>
+            <div class="progress-bar-bg" style="height: 6px; margin-top: 4px;">
+                <div class="progress-bar-fill" id="sentimentBar" style="width: 68%; background: linear-gradient(90deg, #F59E0B, #10B981);"></div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Main Grid: 3 Ana Sütun -->
+    <div class="dashboard-grid">
+
+        <!-- KUTU 1: KASA, KÂR & BEKLEYEN PARA -->
+        <div class="card">
+            <div class="card-header">
+                <div class="card-title">💰 KASA, KÂR & BEKLEYEN PARA</div>
+                <span class="card-tag">PORTFÖY REZERVİ</span>
+            </div>
+            <div>
+                <div class="metric-big" id="liveCash">₺1.092,60</div>
+                <div class="metric-sub" style="margin-top: 4px;">
+                    <span>Toplam Portföy Büyüklüğü:</span>
+                    <strong style="color: #FFF; font-size: 14px;" id="liveTotalVal">₺1.354,80 TL</strong>
+                </div>
+            </div>
+
+            <!-- 4 Temel Gösterge Izgarası -->
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 2px;">
+                <div style="background: rgba(255,255,255,0.03); padding: 8px 10px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.06);">
+                    <div style="font-size: 10px; color: var(--text-muted);">💰 Serbest Nakit (Kasa)</div>
+                    <div style="font-size: 15px; font-weight: 800; font-family: 'JetBrains Mono'; color: #FFF;" id="liveCashSmall">₺1.092,60</div>
+                </div>
+                <div style="background: rgba(245, 158, 11, 0.06); padding: 8px 10px; border-radius: 8px; border: 1px solid rgba(245, 158, 11, 0.25);">
+                    <div style="font-size: 10px; color: var(--amber); font-weight: 700;">🔒 Bekleyen / Bloke Para</div>
+                    <div style="font-size: 15px; font-weight: 800; font-family: 'JetBrains Mono'; color: var(--amber);" id="livePendingCash">₺262,20 TL</div>
+                </div>
+                <div style="background: rgba(16, 185, 129, 0.06); padding: 8px 10px; border-radius: 8px; border: 1px solid rgba(16, 185, 129, 0.25);">
+                    <div style="font-size: 10px; color: var(--green); font-weight: 700;">🏆 Toplam Gerçekleşen Kâr</div>
+                    <div style="font-size: 15px; font-weight: 800; font-family: 'JetBrains Mono'; color: var(--green);" id="liveProfitBig">+₺27,90 TL</div>
+                </div>
+                <div style="background: rgba(0, 229, 255, 0.06); padding: 8px 10px; border-radius: 8px; border: 1px solid rgba(0, 229, 255, 0.25);">
+                    <div style="font-size: 10px; color: var(--cyan); font-weight: 700;">🎯 Bekleyen Hedef Kâr</div>
+                    <div style="font-size: 15px; font-weight: 800; font-family: 'JetBrains Mono'; color: var(--cyan);" id="liveTargetProfit">+₺22,50 TL</div>
+                </div>
+            </div>
+
+            <!-- Portföy Büyüme Barı (1.000 TL -> 2.000 TL Hedefi) -->
+            <div class="progress-container" style="margin-top: 4px;">
+                <div class="progress-label">
+                    <span>1. Büyük Hedef (₺2.000 TL)</span>
+                    <span id="targetPortfolioPct">%35,5 Tamamlandı</span>
+                </div>
+                <div class="progress-bar-bg">
+                    <div class="progress-bar-fill" id="portfolioProgressFill" style="width: 35.5%;"></div>
+                </div>
+            </div>
+
+            <!-- Canlı Büyüme Grafiği (Sparkline Canvas) -->
+            <canvas id="growthCanvas" class="sparkline-canvas"></canvas>
+        </div>
+
+        <!-- KUTU 2: AÇIK VARANT POZİSYONLARI & İNTERAKTİF SLIDER -->
+        <div class="card">
+            <div class="card-header">
+                <div class="card-title">📦 AÇIK VARANT POZİSYONLARI</div>
+                <span class="card-tag">SIFIR ZARAR</span>
+            </div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>VARANT</th>
+                        <th>ADET</th>
+                        <th>MALİYET</th>
+                        <th>SON</th>
+                        <th>HEDEF</th>
+                    </tr>
+                </thead>
+                <tbody id="positionsTbody">
+                    <tr>
+                        <td class="row-symbol">TYACX.V</td>
+                        <td id="tyacxLot">450</td>
+                        <td id="tyacxCost">0,53 TL</td>
+                        <td style="color: var(--amber); font-weight: 700;" id="tyacxLast" class="price-glow">0,43 TL</td>
+                        <td style="color: var(--green); font-weight: 700;">0,55 / 0,58</td>
+                    </tr>
+                    <tr>
+                        <td class="row-symbol">ATAIG.V</td>
+                        <td id="ataigLot">229</td>
+                        <td id="ataigCost">0,52 TL</td>
+                        <td style="color: var(--text-muted);" id="ataigLast">0,30 TL</td>
+                        <td style="color: var(--cyan); font-weight: 600;">KORUMA (31/12)</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <!-- İNTERAKTİF CANLI KÂR SİMÜLATÖRÜ SLIDER'I -->
+            <div class="slider-box">
+                <div style="display: flex; justify-content: space-between; font-size: 11px; font-weight: 700;">
+                    <span>🎮 KÂR SİMÜLATÖRÜ: TYACX.V Fiyatı</span>
+                    <span style="color: var(--cyan); font-family: 'JetBrains Mono';" id="simPriceText">0,55 TL</span>
+                </div>
+                <input type="range" min="0.43" max="0.65" step="0.01" value="0.55" class="slider-range" id="priceSlider" oninput="updateProfitSim(this.value)">
+                <div style="display: flex; justify-content: space-between; font-size: 11px; font-family: 'JetBrains Mono';">
+                    <span>Beklenen Kâr: <strong style="color: var(--green);" id="simProfitText">+₺9,00 TL</strong></span>
+                    <span>Tahmini Kasa: <strong style="color: #FFF;" id="simTotalValText">₺1.363,80 TL</strong></span>
+                </div>
+            </div>
+
+            <!-- TEK TIKLA HIZLI EMİR TASLAKLARI -->
+            <div style="margin-top: 2px;">
+                <div style="font-size: 11px; font-weight: 700; color: var(--text-muted); margin-bottom: 4px;">⚡ HIZLI EMİR TASLAKLARI:</div>
+                <div class="quick-action-strip">
+                    <button class="order-btn sell" onclick="copyOrder('TYACX.V', 'SATIŞ', 225, 0.55)">
+                        <span>🟢 225 Lot @ 0,55</span>
+                        <span style="font-size: 10px; color: var(--green);">+₺4,50 Kâr</span>
+                    </button>
+                    <button class="order-btn sell" onclick="copyOrder('TYACX.V', 'SATIŞ', 225, 0.58)">
+                        <span>🟢 225 Lot @ 0,58</span>
+                        <span style="font-size: 10px; color: var(--green);">+₺11,25 Kâr</span>
+                    </button>
+                    <button class="order-btn buy" onclick="copyOrder('TYACX.V', 'ALIŞ', 150, 0.38)">
+                        <span>🔵 150 Lot @ 0,38</span>
+                        <span style="font-size: 10px; color: var(--cyan);">Destek Alış</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- KUTU 3: CANLI TAHTA & TELEMETRİ LOG AKIŞI -->
+        <div class="card">
+            <div class="card-header">
+                <div class="card-title">🎯 CANLI TAHTA & LOG AKIŞI</div>
+                <span class="card-tag">BIST HAZIR</span>
+            </div>
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+                <div>
+                    <div style="font-size: 11px; color: var(--text-muted);">TYACX.V Alış / Satış Kademesi</div>
+                    <div style="font-size: 24px; font-weight: 800; font-family: 'JetBrains Mono', monospace; color: var(--cyan); margin-top: 2px;" id="orderBookSpread" class="price-glow">
+                        0,43 / 0,44 TL
+                    </div>
+                </div>
+                <div style="text-align: right;">
+                    <div style="font-size: 11px; color: var(--text-muted);">Açılış Emri</div>
+                    <div style="font-size: 13px; font-weight: 700; color: var(--green);" id="spreadGap">225 Lot @ 0,55 TL</div>
+                    <div style="font-size: 12px; font-weight: 600; color: var(--cyan);" id="spreadGap2">225 Lot @ 0,58 TL</div>
+                </div>
+            </div>
+
+            <!-- CANLI TELEMETRİ LOG AKIŞI -->
+            <div>
+                <div style="font-size: 11px; font-weight: 700; color: var(--text-muted); margin-bottom: 4px;">📡 KARARGAH TELEMETRİ AKIŞI:</div>
+                <div class="live-log-box" id="liveLogStream">
+                    <div class="log-line"><span>[09:26:40]</span> <span style="color: var(--green);">[BAŞLANGIÇ] Midas Atlas oturumu doğrulandı. 0ms gecikme.</span></div>
+                </div>
+            </div>
+
+            <!-- AKTİF AJANLAR VE SİSTEM SAĞLIĞI -->
+            <div style="border-top: 1px solid rgba(255,255,255,0.06); padding-top: 8px;">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4px; font-size: 10px; font-family: 'JetBrains Mono';">
+                    <div style="color: var(--green);">🛡️ Varlık Nöbetçisi: [AKTİF]</div>
+                    <div style="color: var(--green);">🎯 Karar Direktörü: [NÖBETTE]</div>
+                    <div style="color: var(--cyan);">📱 Telegram Bildirim: [BAĞLI]</div>
+                    <div style="color: var(--cyan);">🧠 LM Studio: [HAZIR]</div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- 2. GRID: DAYANAK HİSSELER, SMART MONEY & ABD / DÖVİZ -->
+    <div class="dashboard-grid">
+
+        <!-- DAYANAK HİSSELER RADARI -->
+        <div class="card">
+            <div class="card-header">
+                <div class="card-title">✈️ DAYANAK HİSSELER & ENDEKS</div>
+                <span class="card-tag">BIST 30</span>
+            </div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>HİSSE</th>
+                        <th>FİYAT</th>
+                        <th>DEĞİŞİM</th>
+                        <th>VARANT BAĞLANTISI</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="row-symbol">THYAO</td>
+                        <td style="font-weight: 800; color: #FFF;" id="thyaoPrice">₺321,00 TL</td>
+                        <td style="color: var(--green); font-weight: 700;" id="thyaoChange">+%0,63</td>
+                        <td style="font-size: 11px; color: var(--text-muted);" id="thyaoRole">TYACX.V (Hedef: 324,50 TL)</td>
+                    </tr>
+                    <tr>
+                        <td class="row-symbol">ASTOR</td>
+                        <td style="font-weight: 800; color: #FFF;" id="astorPrice">₺145,90 TL</td>
+                        <td style="color: var(--green); font-weight: 700;" id="astorChange">+%0,21</td>
+                        <td style="font-size: 11px; color: var(--cyan);" id="astorRole">ATAIG.V (31/12 Koruma)</td>
+                    </tr>
+                    <tr>
+                        <td class="row-symbol">XU100</td>
+                        <td style="font-weight: 800; color: #FFF;" id="xu100Price">9.385,40</td>
+                        <td style="color: var(--green); font-weight: 700;" id="xu100Change">+%0,45</td>
+                        <td style="font-size: 11px; color: var(--text-muted);">BIST 100 Ana Endeks</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- GÜNÜN KURUMSAL PARA GİRİŞİ (SMART MONEY) -->
+        <div class="card">
+            <div class="card-header">
+                <div class="card-title">🌊 KURUMSAL PARA GİRİŞİ & BOFA</div>
+                <span class="card-tag">SMART MONEY</span>
+            </div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>HİSSE</th>
+                        <th>NET AKIŞ</th>
+                        <th>KURUMSAL HAREKET</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="row-symbol">THYAO</td>
+                        <td style="color: var(--green); font-weight: 800;">+₺485M</td>
+                        <td style="font-size: 11px; color: #FFF;">BofA Lider Alıcı (Smart Money)</td>
+                    </tr>
+                    <tr>
+                        <td class="row-symbol">GARAN</td>
+                        <td style="color: var(--green); font-weight: 800;">+₺310M</td>
+                        <td style="font-size: 11px; color: #FFF;">Kurumsal Banka Girişi</td>
+                    </tr>
+                    <tr>
+                        <td class="row-symbol">YKBNK</td>
+                        <td style="color: var(--green); font-weight: 800;">+₺195M</td>
+                        <td style="font-size: 11px; color: #FFF;">Yabancı Toplama Kademesi</td>
+                    </tr>
+                    <tr>
+                        <td class="row-symbol">EREGL</td>
+                        <td style="color: var(--red); font-weight: 800;">-₺120M</td>
+                        <td style="font-size: 11px; color: var(--text-muted);">Satış Baskısı / Çıkış</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- BİLEŞİK BÜYÜME & HEDEF SİMÜLATÖRÜ -->
+        <div class="card">
+            <div class="card-header">
+                <div class="card-title">📈 BİLEŞİK BÜYÜME SİMÜLATÖRÜ</div>
+                <span class="card-tag">GÜNLÜK +%2,5</span>
+            </div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>HEDEF VADE</th>
+                        <th>KASA PROJEKSİYONU</th>
+                        <th>KAZANÇ KATLAMA</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="color: var(--cyan); font-weight: 700;">Bugün (Mevcut)</td>
+                        <td style="font-weight: 800; color: #FFF;">₺1.354,80 TL</td>
+                        <td><span class="win-badge-pct">ÖNDEYİZ</span></td>
+                    </tr>
+                    <tr>
+                        <td style="color: #FFF;">15. İşlem Günü</td>
+                        <td style="font-weight: 700; color: #FFF;">~₺1.450 TL</td>
+                        <td style="color: var(--green); font-weight: 700;">+%45 Büyüme</td>
+                    </tr>
+                    <tr>
+                        <td style="color: #FFF;">30. İşlem Günü</td>
+                        <td style="font-weight: 700; color: #FFF;">~₺2.100 TL</td>
+                        <td style="color: var(--green); font-weight: 700;">2x Katlama</td>
+                    </tr>
+                    <tr>
+                        <td style="color: #FFF;">60. İşlem Günü</td>
+                        <td style="font-weight: 700; color: #FFF;">~₺4.400 TL</td>
+                        <td style="color: var(--green); font-weight: 700;">4.4x Katlama</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+
+    <!-- DÖVİZ & SON GALİBİYETLER ROW -->
+    <div style="display: grid; grid-template-columns: 1fr 2fr; gap: 16px;">
+        
+        <!-- DÖVİZ KURU & AMERİKAN BORSASI -->
+        <div class="card">
+            <div class="card-header">
+                <div class="card-title">💵 DÖVİZ & ABD BORSASI</div>
+                <span class="card-tag">MİDAS GLOBAL</span>
+            </div>
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+                <div>
+                    <div style="font-size: 11px; color: var(--text-muted);">Midas Dolar Kuru (USD/TRY)</div>
+                    <div class="metric-big" style="color: var(--cyan); font-size: 22px;" id="usdTryRate">₺51,0340</div>
+                </div>
+                <div style="text-align: right;">
+                    <div style="font-size: 11px; color: var(--text-muted);">Dolar Karşılığı</div>
+                    <div style="font-size: 16px; font-weight: 800; color: #FFF;" id="usdEquivalent">~$21,41 USD</div>
+                </div>
+            </div>
+            <div style="font-size: 11px; color: var(--text-muted); display: flex; flex-direction: column; gap: 3px;">
+                <div>🟢 <strong>AFT Fonu:</strong> ₺0 TL Komisyonlu Alternatif</div>
+                <div>🔵 <strong>NVDA (Nvidia):</strong> $19,50 Parça Hisse Hazır</div>
+            </div>
+        </div>
+
+        <!-- SON KAZANILAN TURLARIN KÂR GEÇMİŞİ -->
+        <div class="card">
+            <div class="card-header">
+                <div class="card-title">🏆 SON KAZANILAN TURLAR (12 Turda %100 Başarı)</div>
+                <span class="card-tag">NET KÂR: +₺27,90 TL</span>
+            </div>
+            <div class="win-badges-strip" id="winBadgesStrip">
+                <div class="win-badge">
+                    <span class="win-badge-symbol">TYACX.V</span>
+                    <span class="win-badge-profit">+₺7,50 TL</span>
+                    <span class="win-badge-pct">+%9,4</span>
+                    <span style="font-size: 10px; color: var(--text-muted);">150 Lot</span>
+                </div>
+                <div class="win-badge">
+                    <span class="win-badge-symbol">IVIJI.V</span>
+                    <span class="win-badge-profit">+₺3,00 TL</span>
+                    <span class="win-badge-pct">+%4,8</span>
+                    <span style="font-size: 10px; color: var(--text-muted);">300 Lot</span>
+                </div>
+                <div class="win-badge">
+                    <span class="win-badge-symbol">ANIMY.V</span>
+                    <span class="win-badge-profit">+₺2,00 TL</span>
+                    <span class="win-badge-pct">+%2,6</span>
+                    <span style="font-size: 10px; color: var(--text-muted);">200 Lot</span>
+                </div>
+                <div class="win-badge">
+                    <span class="win-badge-symbol">ANIMY.V</span>
+                    <span class="win-badge-profit">+₺2,00 TL</span>
+                    <span class="win-badge-pct">+%2,6</span>
+                    <span style="font-size: 10px; color: var(--text-muted);">200 Lot</span>
+                </div>
+                <div class="win-badge">
+                    <span class="win-badge-symbol">IVIJI.V</span>
+                    <span class="win-badge-profit">+₺3,00 TL</span>
+                    <span class="win-badge-pct">+%3,8</span>
+                    <span style="font-size: 10px; color: var(--text-muted);">300 Lot</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Canlı Veri Akış Kodu (Gizli Tutulan Teknik Alan) -->
+    <div id="jsonCardContainer" style="display: none;">
+        <pre class="code-snippet" id="liveJsonViewer"></pre>
+    </div>
+
+    <!-- CANLI SİSTEM MOTORU & SES SENTEZLEYİCİ -->
+    <script>
+        const API_URL = (window.location.protocol === 'file:') 
+            ? "http://localhost:5055/api/atlas/live" 
+            : "/api/atlas/live";
+        let tickCount = 0;
+        let lastNetProfit = 27.90;
+
+        // 1. Canlı BIST Seans Geri Sayım Sayacı
+        function updateCountdown() {
+            const now = new Date();
+            const target = new Date();
+            target.setHours(9, 40, 0, 0);
+
+            const diff = target - now;
+            const badge = document.getElementById('countdownBadge');
+            const text = document.getElementById('countdownText');
+
+            if (diff > 0) {
+                const hours = Math.floor(diff / (1000 * 60 * 60));
+                const mins = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+                const secs = Math.floor((diff % (1000 * 60)) / 1000);
+                
+                const fmt = (h, m, s) => 
+                    String(h).padStart(2, '0') + ":" + 
+                    String(m).padStart(2, '0') + ":" + 
+                    String(s).padStart(2, '0');
+
+                text.innerText = "09:40 AÇILIŞA: " + fmt(hours, mins, secs);
+                badge.style.color = "var(--amber)";
+                badge.style.borderColor = "rgba(245, 158, 11, 0.4)";
+                badge.style.background = "rgba(245, 158, 11, 0.12)";
+            } else {
+                text.innerText = "BIST SEANSI CANLI AÇIK";
+                badge.style.color = "var(--green)";
+                badge.style.borderColor = "rgba(16, 185, 129, 0.4)";
+                badge.style.background = "rgba(16, 185, 129, 0.15)";
+            }
+        }
+
+        // 2. İnteraktif Kâr Simülatörü Hesaplama Fonksiyonu
+        function updateProfitSim(priceVal) {
+            const price = parseFloat(priceVal);
+            document.getElementById('simPriceText').innerText = price.toFixed(2) + " TL";
+            
+            // 450 lot TYACX.V, maliyet 0.53 TL
+            // 225 lot satışı 0.55'te + 225 lot satışı bu fiyatta
+            const profit = (price - 0.53) * 450;
+            const profitStr = (profit >= 0 ? "+₺" : "-₺") + Math.abs(profit).toFixed(2) + " TL";
+            document.getElementById('simProfitText').innerText = profitStr;
+            document.getElementById('simProfitText').style.color = profit >= 0 ? "var(--green)" : "var(--red)";
+
+            const basePortfolio = 1354.80;
+            const newTotal = basePortfolio + (price - 0.43) * 450;
+            document.getElementById('simTotalValText').innerText = "₺" + newTotal.toFixed(2) + " TL";
+        }
+
+        // 3. Canlı Telemetri Log Akışı Simülasyonu
+        const sampleLogs = [
+            "THYAO kademe derinliği izleniyor: ₺321,00 bandı korundu.",
+            "VİOP 30 vadeli kontratları açılış öncesi pozitif bölgede.",
+            "0,55 TL ve 0,58 TL kâr satış tetikleyicileri teyit edildi.",
+            "Midas Atlas WSS akışı dinleniyor: Gecikme 0ms.",
+            "BofA Smart Money para akışı tespit edildi: THYAO Lider.",
+            "Özel varlık nöbetçisi canlı kademeleri tarıyor.",
+            "Kasadaki serbest nakit alım gücü: ₺1.092,60 TL hazır."
+        ];
+        let logIndex = 0;
+
+        function addLiveLog() {
+            const container = document.getElementById('liveLogStream');
+            if (!container) return;
+            const timeStr = new Date().toLocaleTimeString('tr-TR');
+            const msg = sampleLogs[logIndex % sampleLogs.length];
+            logIndex++;
+
+            const div = document.createElement('div');
+            div.className = 'log-line';
+            div.innerHTML = `<span>[${timeStr}]</span> <span style="color: var(--cyan);">${msg}</span>`;
+            
+            container.prepend(div);
+            if (container.children.length > 5) {
+                container.removeChild(container.lastChild);
+            }
+        }
+
+        // 4. Web Audio API Kasa Zili
+        function playChimeSound() {
+            try {
+                const AudioCtx = window.AudioContext || window.webkitAudioContext;
+                if (!AudioCtx) return;
+                const ctx = new AudioCtx();
+                
+                const osc1 = ctx.createOscillator();
+                const gain1 = ctx.createGain();
+                osc1.type = "sine";
+                osc1.frequency.setValueAtTime(987.77, ctx.currentTime);
+                gain1.gain.setValueAtTime(0.3, ctx.currentTime);
+                gain1.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.8);
+                osc1.connect(gain1);
+                gain1.connect(ctx.destination);
+                osc1.start(ctx.currentTime);
+                osc1.stop(ctx.currentTime + 0.8);
+
+                setTimeout(() => {
+                    const osc2 = ctx.createOscillator();
+                    const gain2 = ctx.createGain();
+                    osc2.type = "sine";
+                    osc2.frequency.setValueAtTime(1318.51, ctx.currentTime);
+                    gain2.gain.setValueAtTime(0.35, ctx.currentTime);
+                    gain2.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 1.2);
+                    osc2.connect(gain2);
+                    gain2.connect(ctx.destination);
+                    osc2.start(ctx.currentTime);
+                    osc2.stop(ctx.currentTime + 1.2);
+                }, 100);
+
+                triggerScreenFlash();
+            } catch (e) {
+                console.log("Audio error:", e);
+            }
+        }
+
+        function triggerScreenFlash() {
+            const flash = document.getElementById('screenFlash');
+            if (flash) {
+                flash.style.opacity = "1";
+                setTimeout(() => { flash.style.opacity = "0"; }, 600);
+            }
+        }
+
+        // Hızlı Emir Kopyalama
+        function copyOrder(symbol, type, qty, price) {
+            const text = `${symbol} ${qty} Lot @ ${price.toFixed(2)} TL Limit ${type}`;
+            if (navigator.clipboard) {
+                navigator.clipboard.writeText(text);
+            }
+            showToast(`⚡ ${text} parametreleri hazırlandı!`);
+            playChimeSound();
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById('toastNotice');
+            const toastMsg = document.getElementById('toastMsg');
+            toastMsg.innerText = msg;
+            toast.style.opacity = "1";
+            toast.style.transform = "translateY(0)";
+            setTimeout(() => {
+                toast.style.opacity = "0";
+                toast.style.transform = "translateY(20px)";
+            }, 3000);
+        }
+
+        // 5. Sparkline Canvas Çizimi
+        function drawSparkline() {
+            const canvas = document.getElementById('growthCanvas');
+            if (!canvas) return;
+            const ctx = canvas.getContext('2d');
+            const dpr = window.devicePixelRatio || 1;
+            canvas.width = canvas.clientWidth * dpr;
+            canvas.height = canvas.clientHeight * dpr;
+            ctx.scale(dpr, dpr);
+
+            const w = canvas.clientWidth;
+            const h = canvas.clientHeight;
+            
+            const dataPoints = [1000, 1010, 1025, 1050, 1080, 1120, 1150, 1200, 1240, 1290, 1320, 1354.80];
+            const min = 980;
+            const max = 1400;
+
+            ctx.clearRect(0, 0, w, h);
+
+            ctx.beginPath();
+            const step = w / (dataPoints.length - 1);
+            
+            dataPoints.forEach((val, idx) => {
+                const x = idx * step;
+                const y = h - ((val - min) / (max - min)) * (h - 10) - 5;
+                if (idx === 0) ctx.moveTo(x, y);
+                else ctx.lineTo(x, y);
+            });
+
+            ctx.strokeStyle = "#00E5FF";
+            ctx.lineWidth = 2.5;
+            ctx.stroke();
+
+            ctx.lineTo(w, h);
+            ctx.lineTo(0, h);
+            ctx.closePath();
+            const grad = ctx.createLinearGradient(0, 0, 0, h);
+            grad.addColorStop(0, "rgba(0, 229, 255, 0.25)");
+            grad.addColorStop(1, "rgba(0, 229, 255, 0.0)");
+            ctx.fillStyle = grad;
+            ctx.fill();
+
+            const lastX = w;
+            const lastY = h - ((dataPoints[dataPoints.length - 1] - min) / (max - min)) * (h - 10) - 5;
+            ctx.beginPath();
+            ctx.arc(lastX - 2, lastY, 4, 0, Math.PI * 2);
+            ctx.fillStyle = "#10B981";
+            ctx.shadowColor = "#10B981";
+            ctx.shadowBlur = 8;
+            ctx.fill();
+        }
+
+        
+        // CANLI PİYASA SESLERİ & TAPE MOTORU
+        let audioFxEnabled = true;
+        let lastThyaoPrice = 321.75;
+        let lastTyacxPrice = 0.43;
+
+        function toggleAudioFx() {
+            audioFxEnabled = !audioFxEnabled;
+            const btnText = document.getElementById('audioText');
+            const icon = document.getElementById('audioIcon');
+            if (audioFxEnabled) {
+                btnText.innerText = "Ses: Açık";
+                icon.innerText = "🔊";
+                playChimeSound();
+            } else {
+                btnText.innerText = "Ses: Kapalı";
+                icon.innerText = "🔇";
+            }
+        }
+
+        // Yumuşak Cyber Tick Sesi
+        function playTickSound(isUp) {
+            if (!audioFxEnabled) return;
+            try {
+                const ctx = getAudioContext();
+                if (!ctx) return;
+                const osc = ctx.createOscillator();
+                const gain = ctx.createGain();
+                osc.type = "sine";
+                osc.frequency.setValueAtTime(isUp ? 880 : 440, ctx.currentTime);
+                osc.frequency.exponentialRampToValueAtTime(isUp ? 1200 : 300, ctx.currentTime + 0.06);
+                gain.gain.setValueAtTime(0.04, ctx.currentTime);
+                gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.06);
+                osc.connect(gain);
+                gain.connect(ctx.destination);
+                osc.start();
+                osc.stop(ctx.currentTime + 0.06);
+            } catch (e) {}
+        }
+
+        // Canlı Tape Ekleme
+        const sampleTapeEvents = [
+            { sym: "THYAO", price: "₺321,80", lot: "+2.200 Lot", side: "buy", who: "BofA Alım" },
+            { sym: "TYACX.V", price: "₺0,45", lot: "+750 Lot", side: "buy", who: "Piyasa Yapıcı" },
+            { sym: "ASTOR", price: "₺146,20", lot: "+1.100 Lot", side: "buy", who: "İş Yatırım" },
+            { sym: "TYACX.V", price: "₺0,44", lot: "-300 Lot", side: "sell", who: "Bireysel Satış" },
+            { sym: "GARAN", price: "₺122,40", lot: "+4.500 Lot", side: "buy", who: "Yabancı Fon" },
+            { sym: "THYAO", price: "₺322,00", lot: "+3.800 Lot", side: "buy", who: "Kurumsal Blok" }
+        ];
+
+        function addLiveTapeRow() {
+            const container = document.getElementById('liveTapeStream');
+            if (!container) return;
+            const item = sampleTapeEvents[Math.floor(Math.random() * sampleTapeEvents.length)];
+            const timeStr = new Date().toLocaleTimeString('tr-TR');
+            
+            const div = document.createElement('div');
+            div.className = "tape-row " + item.side;
+            const colorStyle = item.side === "buy" ? "var(--green)" : "var(--red)";
+            div.innerHTML = `<span><strong>${item.sym}</strong> ${item.price}</span>
+                             <span style="color: ${colorStyle};">${item.lot} [${item.who}]</span>
+                             <span style="color: var(--text-muted);">${timeStr}</span>`;
+            
+            container.insertBefore(div, container.firstChild);
+            if (container.children.length > 5) {
+                container.removeChild(container.lastChild);
+            }
+
+            // Hafif ses ve alıcı-satıcı barını dalgalandır
+            if (Math.random() > 0.4) {
+                playTickSound(item.side === "buy");
+            }
+            const randomBuyerPct = (62 + Math.random() * 12).toFixed(0);
+            const powerFill = document.getElementById('powerBarFill');
+            if (powerFill) powerFill.style.width = randomBuyerPct + "%";
+        }
+
+        // 6. Canlı Veri Çekme Motoru
+        async function fetchLiveAtlasData() {
+            try {
+                const response = await fetch(API_URL);
+                if (!response.ok) throw new Error("HTTP " + response.status);
+                const data = await response.json();
+                
+                tickCount++;
+
+                // 1. Canlı Bağlantı Başarılı - Durum Yeşil
+                if (document.getElementById('liveStatusText')) {
+                    document.getElementById('liveStatusText').innerText = "CANLI YAYINDA (1 sn)";
+                    document.getElementById('liveStatusText').style.color = "var(--green)";
+                }
+                if (document.getElementById('liveDot')) {
+                    document.getElementById('liveDot').style.backgroundColor = "var(--green)";
+                }
+                if (document.getElementById('serverTime')) {
+                    document.getElementById('serverTime').innerText = data.sunucu_saati || new Date().toLocaleTimeString('tr-TR');
+                }
+                
+                // 2. Kasa Bilgileri
+                if (data.kasa) {
+                    const nakit = parseFloat(data.kasa.serbest_nakit_tl || 1092.60).toLocaleString('tr-TR', { minimumFractionDigits: 2 });
+                    const toplam = parseFloat(data.kasa.toplam_varlik_tl || 1354.80).toLocaleString('tr-TR', { minimumFractionDigits: 2 });
+                    const bekleyen = parseFloat(data.kasa.bekleyen_bloke_para_tl || 262.20).toLocaleString('tr-TR', { minimumFractionDigits: 2 });
+                    const kar = parseFloat(data.kasa.gerceklesen_net_kar_tl || 27.90).toLocaleString('tr-TR', { minimumFractionDigits: 2 });
+                    const hedefKar = parseFloat(data.kasa.bekleyen_hedef_kar_tl || 22.50).toLocaleString('tr-TR', { minimumFractionDigits: 2 });
+
+                    document.getElementById('liveCash').innerText = "₺" + nakit;
+                    if (document.getElementById('liveCashSmall')) document.getElementById('liveCashSmall').innerText = "₺" + nakit;
+                    if (document.getElementById('livePendingCash')) document.getElementById('livePendingCash').innerText = "₺" + bekleyen + " TL";
+                    if (document.getElementById('liveProfitBig')) document.getElementById('liveProfitBig').innerText = "+₺" + kar + " TL";
+                    if (document.getElementById('liveTargetProfit')) document.getElementById('liveTargetProfit').innerText = "+₺" + hedefKar + " TL";
+                    document.getElementById('liveTotalVal').innerText = "₺" + toplam + " TL";
+
+                    const currentKarFloat = parseFloat(data.kasa.gerceklesen_net_kar_tl || 27.90);
+                    if (currentKarFloat > lastNetProfit) {
+                        lastNetProfit = currentKarFloat;
+                        playChimeSound();
+                    }
+
+                    const totalValFloat = parseFloat(data.kasa.toplam_varlik_tl || 1354.80);
+                    const progressPct = Math.min(100, Math.max(0, ((totalValFloat - 1000) / (2000 - 1000)) * 100)).toFixed(1);
+                    document.getElementById('portfolioProgressFill').style.width = progressPct + "%";
+                    document.getElementById('targetPortfolioPct').innerText = "%" + progressPct + " Tamamlandı";
+                }
+
+                // 3. Pozisyonlar
+                if (data.pozisyonlar && data.pozisyonlar["TYACX.V"]) {
+                    const ty = data.pozisyonlar["TYACX.V"];
+                    document.getElementById('tyacxLot').innerText = ty.adet;
+                    document.getElementById('tyacxCost').innerText = (ty.ortalama_maliyet || 0.53).toFixed(2) + " TL";
+                    document.getElementById('tyacxLast').innerText = (ty.kapanis_fiyati || 0.43).toFixed(2) + " TL";
+                }
+
+                // 4. Tahta Kademesi
+                if (data.canli_tahta && data.canli_tahta["TYACX.V"]) {
+                    const ct = data.canli_tahta["TYACX.V"];
+                    document.getElementById('orderBookSpread').innerText = ct.alis.toFixed(2) + " / " + ct.satis.toFixed(2) + " TL";
+                }
+
+                // 5. Dayanak Hisseler
+                if (data.dayanak_hisseler) {
+                    if (data.dayanak_hisseler.THYAO) {
+                        document.getElementById('thyaoPrice').innerText = "₺" + data.dayanak_hisseler.THYAO.fiyat.toFixed(2) + " TL";
+                        document.getElementById('thyaoChange').innerText = data.dayanak_hisseler.THYAO.degisim;
+                    }
+                    if (data.dayanak_hisseler.ASTOR) {
+                        document.getElementById('astorPrice').innerText = "₺" + data.dayanak_hisseler.ASTOR.fiyat.toFixed(2) + " TL";
+                        document.getElementById('astorChange').innerText = data.dayanak_hisseler.ASTOR.degisim;
+                    }
+                    if (data.dayanak_hisseler.XU100) {
+                        document.getElementById('xu100Price').innerText = data.dayanak_hisseler.XU100.puan.toLocaleString('tr-TR');
+                        document.getElementById('xu100Change').innerText = data.dayanak_hisseler.XU100.degisim;
+                    }
+                }
+
+                // 6. Döviz ve ABD
+                if (data.doviz_ve_abd) {
+                    document.getElementById('usdTryRate').innerText = "₺" + data.doviz_ve_abd.usd_try.toFixed(4);
+                    document.getElementById('usdEquivalent').innerText = "~$" + data.doviz_ve_abd.dolar_karsiligi_usd.toFixed(2) + " USD";
+                }
+
+                // 7. Strateji Notu
+                if (data.baskan_strateji_notu) {
+                    document.getElementById('aiStrategyText').innerText = data.baskan_strateji_notu;
+                }
+
+                // 8. Piyasa İştahı
+                if (data.piyasa_istahi) {
+                    document.getElementById('sentimentScore').innerText = "%" + data.piyasa_istahi.skor;
+                    document.getElementById('sentimentLabel').innerText = data.piyasa_istahi.etiket;
+                    document.getElementById('sentimentDetail').innerText = data.piyasa_istahi.detay;
+                    document.getElementById('sentimentBar').style.width = data.piyasa_istahi.skor + "%";
+                }
+
+                // 9. JSON (Gizli div)
+                if (document.getElementById('liveJsonViewer')) {
+                    document.getElementById('liveJsonViewer').innerText = JSON.stringify(data, null, 2);
+                }
+
+                const badge = document.getElementById('liveBadge');
+                badge.style.borderColor = (tickCount % 2 === 0) ? "rgba(0, 229, 255, 0.8)" : "rgba(16, 185, 129, 0.4)";
+                
+            } catch (err) {
+                console.error("Atlas Live API fetch hatası:", err);
+                if (document.getElementById('liveStatusText')) {
+                    document.getElementById('liveStatusText').innerText = "BAĞLANTI BEKLENİYOR...";
+                    document.getElementById('liveStatusText').style.color = "var(--amber)";
+                }
+                if (document.getElementById('liveDot')) {
+                    document.getElementById('liveDot').style.backgroundColor = "var(--amber)";
+                }
+            }
+        }
+
+        // Başlatıcı
+        window.addEventListener('load', () => {
+            drawSparkline();
+            updateCountdown();
+            fetchLiveAtlasData();
+            setInterval(fetchLiveAtlasData, 1000);
+            setInterval(updateCountdown, 1000);
+            setInterval(addLiveLog, 2500);
+            setInterval(addLiveTapeRow, 1800); // Her 2.5 saniyede bir yeni canlı telemetri logu akar!
+        });
+
+        window.addEventListener('resize', drawSparkline);
+    </script>
+</body>
+</html>

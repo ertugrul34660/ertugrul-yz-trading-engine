@@ -1,0 +1,24 @@
+{
+  "telegram_notification_policy": {
+    "rule_name": "TELEGRAM_STRICT_ALERT_POLICY",
+    "enforced_by": "YONETIM_KURULU_BASKANI",
+    "updated_at": "2026-11-25T19:01:00+03:00",
+    "description": "Telegram üzerinden SADECE borsada alım/satım yapıldığında, kâr elde edildiğinde veya sistem hatası oluştuğunda mesaj atılır. Rutin bildirimler, genel piyasa mesajları ve başlangıç pinglemesi tamamen engellenmiştir.",
+    "allowed_triggers": [
+      "ALIS",
+      "SATIS",
+      "KAR",
+      "KAR_REALIZASYONU",
+      "HATA",
+      "SYSTEM_ERROR"
+    ],
+    "blocked_triggers": [
+      "STARTUP_NOTIFICATION",
+      "ROUTINE_PING",
+      "STATUS_REPORT",
+      "PERIODIC_WATCHDOG",
+      "GENERAL_MARKET_UPDATE"
+    ],
+    "active": true
+  }
+}

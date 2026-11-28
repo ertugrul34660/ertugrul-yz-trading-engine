@@ -26,5 +26,12 @@
   "telegram_notification_policy": "CRITICAL_ONLY",
   "telegram_rules": "Kullanici Kurali: Her seyi Telegrama yazma. Sadece onemli durumlar (gerceklesen ALIM, gerceklesen SATIM / KAR REALIZASYONU veya beklenmedik KRITIK HATA) olunca mesaj at.",
   "swarm_consensus_rule": "AUTONOMOUS_DYNAMIC_REPOSITIONING",
-  "swarm_consensus_directive": "Kullanici Kurali: Anlik durumlari takip eden ozel ajan belirle, arkadaslarin (swarm/ajan kurulu) ile dusun, en uygun olan stratejiyi sen sec ve uygula."
+  "swarm_consensus_directive": "Kullanici Kurali: Anlik durumlari takip eden ozel ajan belirle, arkadaslarin (swarm/ajan kurulu) ile dusun, en uygun olan stratejiyi sen sec ve uygula.",
+  "public_sentiment_check_mandatory": true,
+  "sentiment_rule_directive": "Kullanici Kurali: Bir islem acmadan once hisse sahibi sirketin Google arama motoru verilerini, milletin ilgisini, iyi/kotu yorumlari tara, kendi icinde analiz et ve onay verirse isleme gir.",
+  "infinite_goal_protocol_active": true,
+  "goal_directive": "Yonetim Kurulu Baskani Kesin Emri: Butun ajanlar sonsuza kadar gorevlerine devam edecekler, hicbiri durmayacak, uyumayacak, baskan DUR diyene kadar sonsuz kâr dongusu calisacak.",
+  "auto_place_corresponding_sell_order_rule": true,
+  "mandatory_take_profit_order_on_buy": true,
+  "corresponding_sell_order_directive": "Yonetim Kurulu Baskani Kesin Kurali: Alis karsiliginda satis emri vermeyi unutma her islemde. Alis emri gerceklestigi saniyede derhal hedef kârli satis emri sisteme girilir, hicbir pozisyon hedefsiz veya korumasiz birakilmaz."
 }

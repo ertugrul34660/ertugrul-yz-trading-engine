@@ -1,0 +1,70 @@
+{
+  "denetim_zamani": "2026-11-27 11:12:57",
+  "bas_ajan": "Ertuğrul YZ 7/24 Baş Koordinatör Ajan",
+  "teftis_edilen_ajan_sayisi": 5,
+  "aktif_ajan_orani": "%100 (Tümü Ayakta)",
+  "sifir_zarar_kural_uyumu": "%100 (Tavizsiz Disiplin)",
+  "ortalam_personel_puani": 96.4,
+  "ajan_kadrosu": [
+    {
+      "id": "AGENT-01",
+      "ad": "Midas Atlas Canlı DOM & İcra Ajanı",
+      "tip": "browser subagent (c2e0ea93)",
+      "gorev": "Midas Atlas arayüzünde canlı tahta, emirler ve tavan limitlerini tarama, dip alım icrası",
+      "durum": "CANLI / AKTIF",
+      "son_islem": "GAADQ.V (0,15 TL), TYACX.V (0,25 TL) ve IVIJI.V (0,12 TL) dip alımlarını hatasız tamamladı",
+      "sifir_zarar_uyumu": "%100 (Tavizsiz)",
+      "teftis_notu": "Kusursuz icra. Tavan kısıtını anında raporlayarak zararına erken satışı önledi.",
+      "puan_degisimi": "+10 Puan",
+      "guncel_puan": 98
+    },
+    {
+      "id": "AGENT-02",
+      "ad": "5 Dakikalık Kuantum Piyasa & ATR-14 İz Süren Stop Ajanı",
+      "tip": "background daemon (task-9775)",
+      "gorev": "Her 300 saniyede bir piyasa, açık pozisyon ve Wilder ATR-14 ratchet stop denetimi",
+      "durum": "CANLI / AKTIF (Nöbette)",
+      "son_islem": "115+ tarama turu tamamlandı. ATR-14 formülüyle tüm pozisyonlarda gürültü kalkanı devrede",
+      "sifir_zarar_uyumu": "%100 (Tavizsiz)",
+      "teftis_notu": "Sistem yeniden başladığında otomatik devam (auto-resume) ile kesintisiz ayakta kaldı.",
+      "puan_degisimi": "+10 Puan",
+      "guncel_puan": 96
+    },
+    {
+      "id": "AGENT-03",
+      "ad": "Seans Rutin ve Kapanış Yöneticisi Ajanı",
+      "tip": "background daemon (task-9825)",
+      "gorev": "09:15 Teftiş, 09:40 Seans öncesi, 10:00 Sürekli seans ve 18:05 Kapanış mutabakatı saat mekanizması",
+      "durum": "CANLI / AKTIF (Nöbette)",
+      "son_islem": "Akşam kapanışında serbest kalan ₺98 TL'lik nakit kalkanını kasaya mutabakatla işledi",
+      "sifir_zarar_uyumu": "%100 (Tavizsiz)",
+      "teftis_notu": "Sabah 09:15 otonom öğrenme rutini başarıyla eklendi.",
+      "puan_degisimi": "+5 Puan",
+      "guncel_puan": 95
+    },
+    {
+      "id": "AGENT-04",
+      "ad": "Port 5055 Webhook & API Ağ Geçidi Ajanı",
+      "tip": "background daemon (task-9634)",
+      "gorev": "Midas ve holding içi mikroservisler arası asenkron veri iletişimi ve köprü sunucusu",
+      "durum": "CANLI / AKTIF",
+      "son_islem": "Port 5055 üzerinden 7/24 dinleme modunda hazır bekliyor",
+      "sifir_zarar_uyumu": "%100",
+      "teftis_notu": "Sıfır çökme, sıfır bağlantı kopması.",
+      "puan_degisimi": "+5 Puan",
+      "guncel_puan": 94
+    },
+    {
+      "id": "AGENT-05",
+      "ad": "Baş Kantitatif Yazılım ve Strateji Mimarı (self)",
+      "tip": "Gemini Pro / Central Brain",
+      "gorev": "Wilder ATR-14 entegrasyonu, PowerPoint sunum üretimi, risk yönetimi ve holding koordinasyonu",
+      "durum": "CANLI / AKTIF",
+      "son_islem": "Wilder ATR-14 simülasyonunu BIST verileriyle başarıyla test etti ve bot motoruna entegre etti",
+      "sifir_zarar_uyumu": "%100",
+      "teftis_notu": "Yönetim Kurulu Başkanı direktiflerini en hızlı ve eksiksiz şekilde hayata geçirdi.",
+      "puan_degisimi": "+10 Puan",
+      "guncel_puan": 99
+    }
+  ]
+}

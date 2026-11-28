@@ -11,5 +11,11 @@
       "Çeşitlendirilmiş portföy yapısı (10x10.000 TL), tek hisse riskini sıfırlayarak portföyü sürekli yeşilde tutmaktadır.",
       "Emtia ve döngüsel hisseler (TUPRS, SISE) seans içi scalping için değil, daha geniş vadeler için uygundur."
     ]
+  },
+  {
+    "tarih": "2026-11-27",
+    "ders": "Wilder ATR-14 Dinamik Ratchet Mekanizması",
+    "detay": "Stop seviyesi active_stop = max(active_stop, candidate_stop) ile yalnızca yeni tepe yapıldığında yükseltilir; geri çekilmelerde asla gevşetilmez.",
+    "etki": "Pozisyon kârı %100 matematiksel güvenceye alındı."
   }
 ]

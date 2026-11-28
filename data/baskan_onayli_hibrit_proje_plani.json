@@ -1,0 +1,40 @@
+{
+  "proje_adi": "Ertuğrul YZ • Otonom Hibrit Sermaye Katlama Motoru (Alpha-Compound v5.0)",
+  "onay_zamani": "2026-11-24 09:24:00",
+  "onay_makami": "Yönetim Kurulu Başkanı (Ertuğrul YZ)",
+  "durum": "YÜRÜRLÜKTE_VE_CANLI_İCRADA",
+  "hedef_portfoy_1": "2.000 TL",
+  "hedef_portfoy_2": "5.000 TL",
+  "mevcut_kasa": {
+    "serbest_nakit_tl": 1092.60,
+    "toplam_portfoy_tl": 1354.80,
+    "gerceklesen_net_kar_tl": 27.90,
+    "basari_orani": "%100 (12/12 Win)"
+  },
+  "modul_dagilimi": {
+    "modul_1_varant_scalp": {
+      "butce_orani": "%60 (650 TL)",
+      "araclar": ["TYACX.V", "ANIMY.V", "IVIJI.V", "GRIKO.V"],
+      "gorev": "Günlük Seri Vur-Kaç ve Mikro Kâr Üretimi",
+      "gunluk_hedef_kar": "+₺20 - ₺50 TL"
+    },
+    "modul_2_kar_kilitleme_ve_dolar_kalkani": {
+      "butce_orani": "%30 (300 TL)",
+      "araclar": ["AFT (Ak Portföy Amerika Teknoloji)", "ALTIN.S1 (Darphane Altını)"],
+      "gorev": "Varant Kârlarını 0 TL Komisyonlu Dolar ve Altın Varlıklarına Park Etmek",
+      "komisyon": "0 TL (Sıfır Masraf)"
+    },
+    "modul_3_gece_kripto_nobetcisi": {
+      "butce_orani": "%10 (150 TL)",
+      "araclar": ["SOL/TRY", "XRP/TRY"],
+      "gorev": "18:10 Kapanış Sonrası 7/24 Dip Tepkisi Yakalamak",
+      "zaman": "18:15 - 09:30"
+    }
+  },
+  "icra_adimlar_24_kasim": [
+    "09:30 VİOP Açılış Yön Kontrolü",
+    "09:40 TYACX.V 225 Lot @ 0,55 TL Limit Satış Emri Masaya Konulacak",
+    "09:40 TYACX.V 225 Lot @ 0,58 TL Limit Satış Emri Masaya Konulacak",
+    "10:00 Kâr Satışı Dolduğunda 2. Slot İçin Yeni Vur-Kaç ve AFT Kâr Kilitleme Başlatılacak"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "active_orders": [
+    {
+      "id": "TYACX_BUY_2",
+      "symbol": "TYACX.V",
+      "underlying": "THYAO",
+      "type": "Limit Alış",
+      "quantity": 150,
+      "price": 0.54,
+      "target_sell_price": 0.55,
+      "status": "WAITING_FILL",
+      "created_at": "2026-11-28T11:13:54.040257"
+    },
+    {
+      "id": "ATAIG_HOLD",
+      "symbol": "ATAIG.V",
+      "underlying": "ASTOR",
+      "type": "Pozisyon Koruma",
+      "quantity": 229,
+      "cost": 0.52,
+      "target_sell_price": 0.55,
+      "status": "HOLDING_NO_LOSS",
+      "created_at": "2026-11-28T11:13:54.040273"
+    }
+  ],
+  "last_updated": "2026-11-28T11:13:54.040277"
+}

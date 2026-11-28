@@ -1,0 +1,62 @@
+{
+  "tarih": "2026-11-24",
+  "son_guncelleme": "11:15:00",
+  "seans_durumu": "BIST_SEANSI_CANLI_ACIK",
+  "gunluk_ozet": {
+    "toplam_tur": 13,
+    "kazanilan_tur": 12,
+    "kaybedilen_tur": 0,
+    "basari_orani": "%100",
+    "bugunku_deger_artisi_tl": 18.23,
+    "gerceklesen_net_kar_tl": 27.90,
+    "bekleyen_hedef_kar_tl": 34.50
+  },
+  "kasa_ve_bakiye": {
+    "serbest_nakit_tl": 792.60,
+    "toplam_hesap_degeri_tl": 1372.88,
+    "gunluk_degisim_tl": 18.23,
+    "gunluk_degisim_yuzde": 1.35,
+    "kaynak": "Midas Atlas Canli 11:14 Teftis Raporu"
+  },
+  "acik_emirler": [
+    {
+      "sembol": "IVIJI.V",
+      "yon": "SATIŞ",
+      "adet": 1200,
+      "fiyat": 0.26,
+      "tutar_tl": 312.00,
+      "hedef_kar_tl": 12.00,
+      "durum": "BEKLIYOR_1_TICK_KALDI"
+    }
+  ],
+  "mevcut_pozisyonlar": {
+    "IVIJI.V": {
+      "adet": 1200,
+      "ortalama_maliyet": 0.25,
+      "kapanis_fiyati": 0.25,
+      "toplam_deger_tl": 300.00,
+      "hedef_satis": 0.26,
+      "beklenen_kar_tl": 12.00,
+      "durum": "0,26_HEDEFE_1_KADEME_KALDI"
+    },
+    "TYACX.V": {
+      "adet": 450,
+      "ortalama_maliyet": 0.53,
+      "kapanis_fiyati": 0.46,
+      "toplam_deger_tl": 207.00,
+      "gunluk_getiri": "%+6,98",
+      "hedef_satis": 0.55,
+      "beklenen_kar_tl": 22.50,
+      "durum": "YUKSELIS_TRENDI"
+    },
+    "ATAIG.V": {
+      "adet": 229,
+      "ortalama_maliyet": 0.52,
+      "kapanis_fiyati": 0.32,
+      "toplam_deger_tl": 73.28,
+      "gunluk_getiri": "%+6,67",
+      "hedef_satis": 0.53,
+      "durum": "31_12_KORUMA"
+    }
+  }
+}

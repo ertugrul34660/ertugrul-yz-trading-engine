@@ -1,0 +1,67 @@
+{
+  "proje": "Ertuğrul YZ • Otonom Şimşek HFT ve Scalp Motoru v6.0",
+  "versiyon": "6.0_TITAN_HFT",
+  "son_guncelleme": "2026-11-28 12:35:57",
+  "kasa_ozeti": {
+    "serbest_nakit_tl": 1092.6,
+    "toplam_varlik_tl": 1354.8,
+    "toplam_zafer": 12,
+    "basari_orani": "%100"
+  },
+  "emir_ve_slot_yonetimi": {
+    "slot_1_varant_kar": {
+      "sembol": "TYACX.V",
+      "adet": 450,
+      "maliyet": 0.53,
+      "hedef_satis_1": {
+        "adet": 225,
+        "fiyat": 0.55,
+        "durum": "BEKLEMEDE_TAVAN_TAKIP"
+      },
+      "hedef_satis_2": {
+        "adet": 225,
+        "fiyat": 0.58,
+        "durum": "BEKLEMEDE_TAVAN_TAKIP"
+      },
+      "destek_alis": {
+        "adet": 150,
+        "fiyat": 0.38,
+        "durum": "LIMIT_ALIS_AKTIF"
+      }
+    },
+    "slot_2_yeni_scalp": {
+      "butce_tl": 800.0,
+      "adaylar": [
+        {
+          "kod": "IVIJI.V",
+          "dayanak": "GARAN",
+          "tip": "ALIM",
+          "skor": 104.4,
+          "spread": 0.01
+        },
+        {
+          "kod": "ANIMY.V",
+          "dayanak": "AKBNK",
+          "tip": "ALIM",
+          "skor": 101.8,
+          "spread": 0.01
+        },
+        {
+          "kod": "EDIKH.V",
+          "dayanak": "EREGL",
+          "tip": "ALIM",
+          "skor": 98.2,
+          "spread": 0.01
+        }
+      ],
+      "oncelikli_tercih": "IVIJI.V (GARAN Alım)",
+      "hedef_kar_yuzde": 4.5,
+      "durum": "PİYASA_GİRİŞ_PENCERESİ_BEKLENİYOR"
+    },
+    "slot_3_guvenli_liman": {
+      "butce_tl": 300.0,
+      "hedef": "AFT Fonu / Dolar Kilitleme",
+      "durum": "HAZIRLIKTA"
+    }
+  }
+}

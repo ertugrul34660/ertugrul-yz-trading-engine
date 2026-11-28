@@ -1,5 +1,12 @@
 [
   {
+    "symbol": "KCHOL",
+    "date": "2026-11-24 09:14",
+    "event": "Stop seviyesi (192.45 TL) test edildi",
+    "lesson": "KCHOL dalgalanmasında risk kuralı devreye girdi.",
+    "status": "⚠️ DERS ALINDI"
+  },
+  {
     "symbol": "SAHOL",
     "date": "2026-11-17 18:01",
     "event": "Hedef 80.24 TL gerçekleşti (+100 Puan)",
@@ -95,13 +102,6 @@
     "date": "2026-11-15 00:37",
     "event": "Giriş: 69.95 TL ➔ Hedef: 0.00 TL gerçekleşti (+100 Puan)",
     "lesson": "AKBNK için üretilen AL sinyali ve BofA teyidi başarıyla çalıştı. Sistem güven puanı arttı.",
-    "status": "🏆 PUAN KAZANILDI (+100 PUAN)"
-  },
-  {
-    "symbol": "GARAN",
-    "date": "2026-11-15 00:37",
-    "event": "Giriş: 150.30 TL ➔ Hedef: 0.00 TL gerçekleşti (+100 Puan)",
-    "lesson": "GARAN için üretilen AL sinyali ve BofA teyidi başarıyla çalıştı. Sistem güven puanı arttı.",
     "status": "🏆 PUAN KAZANILDI (+100 PUAN)"
   }
 ]

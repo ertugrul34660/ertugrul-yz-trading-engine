@@ -1,9 +1,14 @@
 {
-  "cloud_vps_enabled": true,
-  "cloud_repo": "https://github.com/ertugrul34660/ertugrul-yz-cloud-vps",
-  "live_actions_url": "https://github.com/ertugrul34660/ertugrul-yz-cloud-vps/actions",
-  "status": "ONLINE_ACTIVE",
-  "sync_interval_min": 15,
-  "last_synced_at": "2026-11-17T16:32:00",
-  "description": "Bu proje Ertugrul YZ 7/24 Kesintisiz Bulut VPS sistemine baglidir. Bilgisayar kapaliyken bulutta piyasa taramasi ve sinyal takibi devam eder."
+  "agent_name": "7/24 Bulut ve Hafıza Baş Muhafızı",
+  "status": "ONLINE_ACTIVE_24_7",
+  "last_heartbeat": "2026-11-28T12:35:53.588707",
+  "vps_sync_mode": "EDGE_SERVERLESS_PERSISTENT",
+  "memory_guard": "ACTIVE",
+  "monitored_agents": [
+    "Borsa İcra Direktörü",
+    "Dinamik Emir Düzenleyici Ajan",
+    "Kuant Risk ve Portföy Mimarı",
+    "Piyasa Tarayıcısı ve İstihbarat Ajanı",
+    "Kripto Nöbetçi Motoru"
+  ]
 }

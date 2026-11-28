@@ -1,0 +1,91 @@
+{
+  "tarih": "2026-11-28 12:33:53",
+  "kasa_serbest_nakit_tl": 1072.1,
+  "otonom_secilen_kazanan_plan": {
+    "plan_adi": "Plan 1: Bankacılık Rallisi Scalp Motoru",
+    "varlik": "Akbank / Garanti Alım Varantı",
+    "dayanak": "AKBNK / GARAN",
+    "toplam_skor": 96.0,
+    "skor_detay": {
+      "likidite_30p": 28.0,
+      "makas_25p": 25.0,
+      "trend_25p": 25.0,
+      "guvenlik_20p": 18.0
+    },
+    "matematiksel_hesap": {
+      "birim_alis_fiyati": 0.28,
+      "optimal_lot": 300,
+      "toplam_maliyet_tl": 84.0,
+      "hedef_satis_fiyati": 0.29,
+      "beklenen_net_kar_tl": 3.0,
+      "beklenen_kar_orani_%": 3.57
+    },
+    "gerekce": "BIST düşerken bankacılık endeksi pozitif ayrışıyor. Yabancı alımı arkasında olduğu için günün en yüksek olasılıklı kazanç kanalı."
+  },
+  "tum_seceneklerin_puan_tablosu": [
+    {
+      "plan_adi": "Plan 1: Bankacılık Rallisi Scalp Motoru",
+      "varlik": "Akbank / Garanti Alım Varantı",
+      "dayanak": "AKBNK / GARAN",
+      "toplam_skor": 96.0,
+      "skor_detay": {
+        "likidite_30p": 28.0,
+        "makas_25p": 25.0,
+        "trend_25p": 25.0,
+        "guvenlik_20p": 18.0
+      },
+      "matematiksel_hesap": {
+        "birim_alis_fiyati": 0.28,
+        "optimal_lot": 300,
+        "toplam_maliyet_tl": 84.0,
+        "hedef_satis_fiyati": 0.29,
+        "beklenen_net_kar_tl": 3.0,
+        "beklenen_kar_orani_%": 3.57
+      },
+      "gerekce": "BIST düşerken bankacılık endeksi pozitif ayrışıyor. Yabancı alımı arkasında olduğu için günün en yüksek olasılıklı kazanç kanalı."
+    },
+    {
+      "plan_adi": "Plan 2: Çift Yönlü Satım Varantı (Hedge)",
+      "varlik": "BIST 30 Satım [Put] Varantı",
+      "dayanak": "XU030",
+      "toplam_skor": 79.0,
+      "skor_detay": {
+        "likidite_30p": 22.0,
+        "makas_25p": 20.0,
+        "trend_25p": 18.0,
+        "guvenlik_20p": 19.0
+      },
+      "matematiksel_hesap": {
+        "birim_alis_fiyati": 0.35,
+        "optimal_lot": 240,
+        "toplam_maliyet_tl": 84.0,
+        "hedef_satis_fiyati": 0.36,
+        "beklenen_net_kar_tl": 2.4,
+        "beklenen_kar_orani_%": 2.86
+      },
+      "gerekce": "Endeks 11.000 desteğini kırarsa kâr ettirir; ancak banka yükselişi endeksi tuttuğu için kâr potansiyeli Plan 1'in gerisindedir."
+    },
+    {
+      "plan_adi": "Plan 3: Kripto 7/24 Mikro-Scalp Motoru",
+      "varlik": "SOL/USDT veya BTC/USDT",
+      "dayanak": "Kripto",
+      "toplam_skor": 74.0,
+      "skor_detay": {
+        "likidite_30p": 25.0,
+        "makas_25p": 20.0,
+        "trend_25p": 15.0,
+        "guvenlik_20p": 14.0
+      },
+      "matematiksel_hesap": {
+        "birim_alis_fiyati": 0.5,
+        "optimal_lot": 170,
+        "toplam_maliyet_tl": 85.0,
+        "hedef_satis_fiyati": 0.515,
+        "beklenen_net_kar_tl": 2.55,
+        "beklenen_kar_orani_%": 3.0
+      },
+      "gerekce": "Borsa kapandıktan sonra akşam seansında çok daha etkilidir."
+    }
+  ],
+  "direktor_sonuc_ozeti": "Ajanımız matematiksel hesaplama sonucu 96.0/100 puan ile 'Plan 1: Bankacılık Rallisi Scalp Motoru'nı EN UYGUN olarak seçti."
+}

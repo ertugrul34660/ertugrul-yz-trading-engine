@@ -1,0 +1,18 @@
+{
+  "agent_naming_policy": {
+    "rule_name": "TURKISH_AGENT_NAMING_STANDARD",
+    "enforced_by": "YONETIM_KURULU_BASKANI",
+    "updated_at": "2026-11-20T17:46:15+03:00",
+    "description": "Bundan sonra tüm alt ajanların, servislerin ve modellerin unvanları, görev isimleri ve hitapları %100 Türkçe kurumsal unvanlarla adlandırılacaktır.",
+    "standard_roster": {
+      "execution_agent": "Borsa İcra Direktörü (Midas Canlı Al-Sat)",
+      "order_adjuster": "Dinamik Emir Düzenleyici Ajan",
+      "risk_architect": "Kuant Risk ve Portföy Mimarı",
+      "market_scout": "Piyasa Tarayıcısı ve İstihbarat Ajanı",
+      "crypto_sentinel": "Kripto Nöbetçi Motoru",
+      "auditor": "Baş Denetçi ve Sistem Teftiş Ajanı",
+      "coordinator": "Ertuğrul YZ Baş Koordinatörü"
+    },
+    "active": true
+  }
+}

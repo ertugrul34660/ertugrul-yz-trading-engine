@@ -1,0 +1,86 @@
+{
+  "tarih": "2026-11-20",
+  "kapanis_saati": "18:10:00",
+  "seans_durumu": "KAPALI_AKSAM_NOBETI_AKTIF",
+  "gunluk_ozet": {
+    "toplam_tur": 7,
+    "kazanilan_tur": 7,
+    "kaybedilen_tur": 0,
+    "basari_orani": "%100",
+    "toplam_satilan_lot": 1040,
+    "gerceklesen_net_kar_tl": 10.4
+  },
+  "kasa_ve_bakiye": {
+    "serbest_nakit_tl": 70.9,
+    "toplam_hesap_degeri_tl": 390.75,
+    "nakit_kalkan_durumu": "GUVENDE_KORUNDU"
+  },
+  "geceye_devreden_acik_emirler": [
+    {
+      "kod": "TYACX.V",
+      "tur": "Limit Alis",
+      "adet": 150,
+      "fiyat": 0.58,
+      "tutar_tl": 87.0,
+      "durum": "BEKLIYOR_SABAH_GECERLI"
+    },
+    {
+      "kod": "TYACX.V",
+      "tur": "Limit Satis",
+      "adet": 150,
+      "fiyat": 0.61,
+      "tutar_tl": 91.5,
+      "durum": "BEKLIYOR_SABAH_GECERLI"
+    },
+    {
+      "kod": "TYACX.V",
+      "tur": "Limit Alis (Dip Destek)",
+      "adet": 120,
+      "fiyat": 0.56,
+      "tutar_tl": 67.2,
+      "durum": "BEKLIYOR_SABAH_GECERLI"
+    },
+    {
+      "kod": "BTC/TL",
+      "tur": "Limit Satis",
+      "adet": 7e-05,
+      "fiyat": 3212282,
+      "tutar_tl": 224.85,
+      "durum": "7_24_KRIPTO_AKTIF"
+    }
+  ],
+  "mevcut_pozisyonlar": {
+    "TYACX.V": {
+      "adet": 150,
+      "maliyet": 0.59,
+      "kapanis_fiyati": 0.59,
+      "toplam_deger_tl": 88.5,
+      "strateji": "0.61 HEDEF SATISTA"
+    },
+    "ATAIG.V": {
+      "adet": 229,
+      "maliyet": 0.52,
+      "kapanis_fiyati": 0.32,
+      "toplam_deger_tl": 73.28,
+      "strateji": "SIFIR_ZARAR_KURALI_VADE_31_12_2026_KORUMADA"
+    }
+  },
+  "7_24_gece_nobetci_ajanlari": [
+    {
+      "isim": "7/24 Bulut ve Hafiza Bas Muhafizi",
+      "durum": "AKTIF"
+    },
+    {
+      "isim": "Kripto Nobetci Motoru (Port 8096)",
+      "durum": "AKTIF"
+    },
+    {
+      "isim": "Kuant Risk ve Senaryo Mimari",
+      "durum": "AKTIF"
+    },
+    {
+      "isim": "Borsa Icra Direktoru",
+      "durum": "SABAH_09_40_ACILIS_MODU"
+    }
+  ]
+}

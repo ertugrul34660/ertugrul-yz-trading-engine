@@ -1,0 +1,30 @@
+{
+  "tarih": "2026-11-27 11:10:02",
+  "incelenen_alanlar": [
+    "Varant İşlem Geçmişi (12 Kârlı Kapanış, 0 Zarar)",
+    "Midas Atlas Dinamik Fiyat Tavan/Taban Kısıtları",
+    "Wilder ATR-14 Dinamik Stop Formülü Entegrasyonu",
+    "Kademeli Dip Toplama ve Kelly Fraksiyonel Pozisyonlama"
+  ],
+  "tespit_edilen_eksikler": [
+    {
+      "konu": "Midas Atlas Tavan Sınırı",
+      "tespit": "Anlık fiyat maliyetin altındayken sistem erken kâr satış emri girmeye izin vermiyor (üst limit takılması).",
+      "cozum": "Yazılımsal Sentetik İz Süren Stop motoru devrede; fiyat maliyeti aşıp tavan genişlediğinde anında otomatik emir iletilecek."
+    },
+    {
+      "konu": "Volatilite & Gürültü Riski",
+      "tespit": "Sabit yüzdeli stoplar BIST'in sabah dalgalanmalarında erken stop olma riski taşıyor.",
+      "cozum": "Yönetim Kurulu Başkanı standardı olan Wilder ATR-14 (k=1.5 varant, k=2.5 hisse) formülü mühürlendi; gürültüde çıkış engellendi."
+    }
+  ],
+  "kazanilan_yeni_yetenekler": [
+    "Wilder ATR-14 Tabanlı Ratchet İz Süren Stop",
+    "5 Dakikalık Otonom Piyasa ve Kuantum İcra Sürüsü",
+    "Day-Trader-Skill ve Trader-Skill Kurumsal Algoritmaları"
+  ],
+  "guncellenen_kurallar": [
+    "Her sabah 09:35 - 09:40 emirleri otomatik izleme ve tavan okuma kuralı",
+    "Sıfır Zarar Kuralı: Ortalama maliyetin altında asla stop tetiklenmez"
+  ]
+}

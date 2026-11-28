@@ -1,0 +1,10 @@
+{
+  "communication_style_rule": {
+    "rule_name": "ULTRA_CONCISE_ACTION_COMMUNICATION",
+    "enforced_by": "YONETIM_KURULU_BASKANI",
+    "updated_at": "2026-11-20T17:43:05+03:00",
+    "description": "Kullanıcıya yazarken gereksiz ayrıntı verilmeyecek. Sadece kullanıcı sorarsa ayrıntı verilecek. Standart şablon: 'Şunu aldık, şu kadar sattık, şu kadar kâr ettik, şunu almayı düşünüyoruz.' şeklinde net ve doğrudan olacaktır.",
+    "personel_karnesi_policy": "Görev Künyesi ve Personel Karnesi her yanıtta TEKRARLANMAYACAK. Yalnızca seans bitiminde (akşam) tek seferde toplu teftiş raporu olarak sunulacaktır.",
+    "active": true
+  }
+}

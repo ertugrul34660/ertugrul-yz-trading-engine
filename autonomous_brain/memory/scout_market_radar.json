@@ -1,0 +1,261 @@
+{
+  "title": "Ertuğrul YZ 7/24 Baş Yatırım & Piyasa Radarı",
+  "updated_at": "2026-11-28 12:35:47",
+  "bist": {
+    "market_status": {
+      "seans_open": false,
+      "pre_market": false,
+      "day": "Saturday",
+      "ist_time": "12:35:37",
+      "status_text": "KAPALI (Gece/Tatil)"
+    },
+    "intel": {
+      "top_candidates": [
+        "THYAO (TYACX.V)",
+        "ASTOR (ATAIG.V)",
+        "ISCTR",
+        "EREGL"
+      ],
+      "morning_limits_ready": true,
+      "last_session_win_rate": "100% (3/3 Başarılı Scalp - +25.44 TL)",
+      "strategy": "Kademeli Varant & Sıfır Zarar Kuralı",
+      "morning_limits": {
+        "date": "2026-11-19",
+        "inspection_time": "2026-11-19 12:32:14",
+        "symbol": "ATAIG.V",
+        "yesterday_close": 0.45,
+        "today_lower_limit": 0.38,
+        "today_upper_limit": 0.52,
+        "max_sellable_limit_price": 0.52,
+        "status": "LIMITS_VERIFIED",
+        "warning": "Emir girerken satis fiyati en fazla 0.52 TL olabilir. Daha yuksek fiyat yazilirsa sistem otomatik yuvarlar veya reddeder."
+      }
+    }
+  },
+  "crypto": {
+    "active_universe_count": 12,
+    "hot_signals": [],
+    "full_tickers": [
+      {
+        "symbol": "BTCUSDT",
+        "price": 59625.13,
+        "change_24h": -3.575,
+        "volume_24h_usd": 1015915390.3818932,
+        "rsi_14": 37.42,
+        "ema_20": 60023.536,
+        "ema_50": 60570.225,
+        "signal": "NEUTRAL",
+        "confidence": 50,
+        "reason": "Yatay seyir",
+        "updated_at": "2026-11-28 12:35:38"
+      },
+      {
+        "symbol": "ETHUSDT",
+        "price": 1651.53,
+        "change_24h": -4.858,
+        "volume_24h_usd": 497025284.236918,
+        "rsi_14": 32.76,
+        "ema_20": 1668.509,
+        "ema_50": 1692.1982,
+        "signal": "NEUTRAL",
+        "confidence": 50,
+        "reason": "Yatay seyir",
+        "updated_at": "2026-11-28 12:35:38"
+      },
+      {
+        "symbol": "SOLUSDT",
+        "price": 70.97,
+        "change_24h": -3.796,
+        "volume_24h_usd": 155666682.15155,
+        "rsi_14": 38.4,
+        "ema_20": 71.6452,
+        "ema_50": 71.8184,
+        "signal": "NEUTRAL",
+        "confidence": 50,
+        "reason": "Yatay seyir",
+        "updated_at": "2026-11-28 12:35:40"
+      },
+      {
+        "symbol": "BNBUSDT",
+        "price": 551.45,
+        "change_24h": -2.362,
+        "volume_24h_usd": 55504775.58572,
+        "rsi_14": 41.63,
+        "ema_20": 553.9414,
+        "ema_50": 555.8692,
+        "signal": "NEUTRAL",
+        "confidence": 50,
+        "reason": "Yatay seyir",
+        "updated_at": "2026-11-28 12:35:41"
+      },
+      {
+        "symbol": "XRPUSDT",
+        "price": 0.9421,
+        "change_24h": -3.858,
+        "volume_24h_usd": 87672206.68006,
+        "rsi_14": 38.81,
+        "ema_20": 0.9494,
+        "ema_50": 0.9546,
+        "signal": "NEUTRAL",
+        "confidence": 50,
+        "reason": "Yatay seyir",
+        "updated_at": "2026-11-28 12:35:42"
+      },
+      {
+        "symbol": "DOGEUSDT",
+        "price": 0.05681,
+        "change_24h": -2.723,
+        "volume_24h_usd": 22050344.55779,
+        "rsi_14": 39.37,
+        "ema_20": 0.0574,
+        "ema_50": 0.0574,
+        "signal": "NEUTRAL",
+        "confidence": 50,
+        "reason": "Yatay seyir",
+        "updated_at": "2026-11-28 12:35:42"
+      },
+      {
+        "symbol": "ADAUSDT",
+        "price": 0.1465,
+        "change_24h": -4.248,
+        "volume_24h_usd": 13243745.04718,
+        "rsi_14": 38.18,
+        "ema_20": 0.148,
+        "ema_50": 0.1495,
+        "signal": "NEUTRAL",
+        "confidence": 50,
+        "reason": "Yatay seyir",
+        "updated_at": "2026-11-28 12:35:43"
+      },
+      {
+        "symbol": "AVAXUSDT",
+        "price": 6.524,
+        "change_24h": -4.186,
+        "volume_24h_usd": 6717239.22748,
+        "rsi_14": 35.27,
+        "ema_20": 6.5975,
+        "ema_50": 6.6521,
+        "signal": "NEUTRAL",
+        "confidence": 50,
+        "reason": "Yatay seyir",
+        "updated_at": "2026-11-28 12:35:44"
+      },
+      {
+        "symbol": "LINKUSDT",
+        "price": 9.171,
+        "change_24h": -4.697,
+        "volume_24h_usd": 13776282.80464,
+        "rsi_14": 36.66,
+        "ema_20": 9.2822,
+        "ema_50": 9.3466,
+        "signal": "NEUTRAL",
+        "confidence": 50,
+        "reason": "Yatay seyir",
+        "updated_at": "2026-11-28 12:35:45"
+      },
+      {
+        "symbol": "SUIUSDT",
+        "price": 0.6673,
+        "change_24h": -3.43,
+        "volume_24h_usd": 16797094.95034,
+        "rsi_14": 42.99,
+        "ema_20": 0.6716,
+        "ema_50": 0.6737,
+        "signal": "NEUTRAL",
+        "confidence": 50,
+        "reason": "Yatay seyir",
+        "updated_at": "2026-11-28 12:35:46"
+      },
+      {
+        "symbol": "PEPEUSDT",
+        "price": 3.46e-06,
+        "change_24h": -4.42,
+        "volume_24h_usd": 26458107.8232275,
+        "rsi_14": 38.89,
+        "ema_20": 0.0,
+        "ema_50": 0.0,
+        "signal": "NEUTRAL",
+        "confidence": 50,
+        "reason": "Yatay seyir",
+        "updated_at": "2026-11-28 12:35:46"
+      },
+      {
+        "symbol": "PAXGUSDT",
+        "price": 3648.41,
+        "change_24h": -0.512,
+        "volume_24h_usd": 9580712.130677,
+        "rsi_14": 57.05,
+        "ema_20": 3645.0993,
+        "ema_50": 3616.524,
+        "signal": "NEUTRAL",
+        "confidence": 50,
+        "reason": "Yatay seyir",
+        "updated_at": "2026-11-28 12:35:47"
+      }
+    ]
+  },
+  "paper_portfolio": {
+    "cash_usd": 483.1062051933503,
+    "total_trades": 26,
+    "win_rate": 50.0,
+    "realized_pnl_usd": -39.115565981611496,
+    "open_positions": {
+      "ETHUSDT": {
+        "entry_price": 1663.69,
+        "quantity": 0.10868305110647408,
+        "total_cost": 180.9959011965264,
+        "signal": "OVERSOLD_BOUNCE_BUY",
+        "opened_at": "2026-11-27 18:26:22"
+      },
+      "DOGEUSDT": {
+        "entry_price": 0.05779,
+        "quantity": 2346.6201587038836,
+        "total_cost": 135.74692589739482,
+        "signal": "MOMENTUM_BREAKOUT_BUY",
+        "opened_at": "2026-11-27 18:36:55"
+      },
+      "PAXGUSDT": {
+        "entry_price": 3632.0,
+        "quantity": 0.04429360306425816,
+        "total_cost": 161.03540173111676,
+        "signal": "MOMENTUM_BREAKOUT_BUY",
+        "opened_at": "2026-11-27 20:56:25"
+      }
+    }
+  },
+  "delegated_agent_tasks": [
+    {
+      "task_id": "TASK-BIST-OFF-1795858547",
+      "target_agent": "corporate_intelligence_engine",
+      "role": "BIST Şirket İstihbarat & KAP Araştırmacısı",
+      "action": "DEEP_RESEARCH_AND_RADAR",
+      "directive": "BIST kapalıyken KAP duyurularını ve BIST 30 şirketlerinin bilanço/haber akışını tara.",
+      "status": "RUNNING_IDLE",
+      "created_at": "2026-11-28 12:35:47"
+    },
+    {
+      "task_id": "TASK-CRYPTO-1795858547",
+      "target_agent": "crypto_execution_officer",
+      "role": "7/24 Kripto Algoritmik İcra Uzmanı",
+      "action": "PAPER_TRADING_AND_ARBITRAGE",
+      "active_opportunities": [],
+      "open_positions": [
+        "ETHUSDT",
+        "DOGEUSDT",
+        "PAXGUSDT"
+      ],
+      "directive": "7/24 açık piyasada aşırı satım dönüşlerini ve momentum kırılımlarını sanal/canlı icra et.",
+      "status": "ACTIVE_24_7",
+      "created_at": "2026-11-28 12:35:47"
+    },
+    {
+      "task_id": "TASK-COMM-1795858547",
+      "target_agent": "telegram_alert_hub",
+      "role": "Kritik Olay ve Kâr Bildirim Muhafızı",
+      "action": "MONITOR_SIGNALS",
+      "directive": "Kritik ALIM, SATIM ve KÂR realizasyonlarını anında Yönetim Kurulu Başkanı'na raporla.",
+      "status": "STANDBY",
+      "created_at": "2026-11-28 12:35:47"
+    }
+  ]
+}
