@@ -1,12 +1,12 @@
 {
   "title": "Ertuğrul YZ - 10-İşlem İleriyi Gören Kuant Karar Matrisi",
-  "generated_at": "2026-11-20 18:47:32",
+  "generated_at": "2026-11-28 20:05:57",
   "current_market_anchor": {
     "underlying": "THYAO",
     "warrant": "TYACX.V",
     "current_bid": 0.57,
     "current_ask": 0.58,
-    "free_cash_shield_tl": 69.4
+    "free_cash_shield_tl": 79.4
   },
   "scenarios": {
     "senaryo_1_agresif_boga": {
@@ -300,7 +300,7 @@
     },
     "kasa_guvenlik_garantisi": {
       "max_risk_tolerance": "0.00% (Zararına Satış Yasağı)",
-      "min_cash_shield_tl": 24.29,
+      "min_cash_shield_tl": 27.79,
       "ruin_probability": "0.000%",
       "evaluation": "Tüm 10 adımda sermaye erimesi matematiksel olarak imkansız kılınmıştır."
     }

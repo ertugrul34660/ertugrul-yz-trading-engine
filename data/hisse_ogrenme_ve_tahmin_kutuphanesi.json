@@ -5,10 +5,82 @@
     "rsi_dip_donusu": 10.0,
     "para_girisi_kurumsal": 25.0,
     "deger_rasyosu_iskonto": 15.0,
-    "toplam_ogrenme_adimi": 396,
-    "basarili_tahminler": 198,
-    "toplam_tahminler": 396,
+    "toplam_ogrenme_adimi": 468,
+    "basarili_tahminler": 234,
+    "toplam_tahminler": 468,
     "ogrenilen_dersler": [
+      "THYAO tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
+      "KCHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
+      "AKBNK tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
+      "SAHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
+      "THYAO tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
+      "KCHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
+      "AKBNK tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
+      "SAHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
+      "THYAO tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
+      "KCHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
+      "AKBNK tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
+      "SAHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
+      "THYAO tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
+      "KCHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
+      "AKBNK tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
+      "SAHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
+      "THYAO tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
+      "KCHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
+      "AKBNK tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
+      "SAHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
+      "THYAO tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
+      "KCHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
+      "AKBNK tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
+      "SAHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
+      "THYAO tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
+      "KCHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
+      "AKBNK tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
+      "SAHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
+      "THYAO tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
+      "KCHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
+      "AKBNK tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
+      "SAHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
+      "THYAO tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
+      "KCHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
+      "AKBNK tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
+      "SAHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
+      "THYAO tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
+      "KCHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
+      "AKBNK tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
+      "SAHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
+      "THYAO tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
+      "KCHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
+      "AKBNK tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
+      "SAHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
+      "THYAO tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
+      "KCHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
+      "AKBNK tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
+      "SAHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
+      "THYAO tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
+      "KCHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
+      "AKBNK tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
+      "SAHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
+      "THYAO tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
+      "KCHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
+      "AKBNK tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
+      "SAHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
+      "THYAO tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
+      "KCHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
+      "AKBNK tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
+      "SAHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
+      "THYAO tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
+      "KCHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
+      "AKBNK tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
+      "SAHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
+      "THYAO tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
+      "KCHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
+      "AKBNK tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
+      "SAHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
+      "THYAO tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
+      "KCHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
+      "AKBNK tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
+      "SAHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
       "THYAO tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
       "KCHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
       "AKBNK tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
@@ -413,28 +485,28 @@
       "giris_fiyati": 326.5,
       "hedef_fiyati": 342.82,
       "skor": 120.0,
-      "tarih": "2026-11-28T12:33:54.001935"
+      "tarih": "2026-11-28T20:03:57.599348"
     },
     {
       "sembol": "KCHOL",
       "giris_fiyati": 178.5,
       "hedef_fiyati": 187.43,
       "skor": 120.0,
-      "tarih": "2026-11-28T12:33:54.001935"
+      "tarih": "2026-11-28T20:03:57.599348"
     },
     {
       "sembol": "AKBNK",
       "giris_fiyati": 56.4,
       "hedef_fiyati": 59.22,
       "skor": 120.0,
-      "tarih": "2026-11-28T12:33:54.001935"
+      "tarih": "2026-11-28T20:03:57.599348"
     },
     {
       "sembol": "SAHOL",
       "giris_fiyati": 88.5,
       "hedef_fiyati": 92.92,
       "skor": 120.0,
-      "tarih": "2026-11-28T12:33:54.001935"
+      "tarih": "2026-11-28T20:03:57.599348"
     }
   ],
   "gecmis_dogrulanmis_tahminler": [
@@ -443,7 +515,7 @@
       "giris_fiyati": 56.4,
       "hedef_fiyati": 59.22,
       "skor": 120.0,
-      "tarih": "2026-11-27T21:52:14.534032",
+      "tarih": "2026-11-28T13:23:54.186283",
       "sonuc": "KAZANDI"
     },
     {
@@ -451,7 +523,7 @@
       "giris_fiyati": 88.5,
       "hedef_fiyati": 92.92,
       "skor": 120.0,
-      "tarih": "2026-11-27T21:52:14.534032",
+      "tarih": "2026-11-28T13:23:54.186283",
       "sonuc": "NOTR_YATAY"
     },
     {
@@ -459,7 +531,7 @@
       "giris_fiyati": 326.5,
       "hedef_fiyati": 342.82,
       "skor": 120.0,
-      "tarih": "2026-11-27T22:02:14.570582",
+      "tarih": "2026-11-28T13:33:54.220545",
       "sonuc": "KAZANDI"
     },
     {
@@ -467,7 +539,7 @@
       "giris_fiyati": 178.5,
       "hedef_fiyati": 187.43,
       "skor": 120.0,
-      "tarih": "2026-11-27T22:02:14.570582",
+      "tarih": "2026-11-28T13:33:54.220545",
       "sonuc": "NOTR_YATAY"
     },
     {
@@ -475,7 +547,7 @@
       "giris_fiyati": 56.4,
       "hedef_fiyati": 59.22,
       "skor": 120.0,
-      "tarih": "2026-11-27T22:02:14.570582",
+      "tarih": "2026-11-28T13:33:54.220545",
       "sonuc": "KAZANDI"
     },
     {
@@ -483,7 +555,7 @@
       "giris_fiyati": 88.5,
       "hedef_fiyati": 92.92,
       "skor": 120.0,
-      "tarih": "2026-11-27T22:02:14.570582",
+      "tarih": "2026-11-28T13:33:54.220545",
       "sonuc": "NOTR_YATAY"
     },
     {
@@ -491,7 +563,7 @@
       "giris_fiyati": 326.5,
       "hedef_fiyati": 342.82,
       "skor": 120.0,
-      "tarih": "2026-11-27T22:12:14.603033",
+      "tarih": "2026-11-28T13:43:54.254346",
       "sonuc": "KAZANDI"
     },
     {
@@ -499,7 +571,7 @@
       "giris_fiyati": 178.5,
       "hedef_fiyati": 187.43,
       "skor": 120.0,
-      "tarih": "2026-11-27T22:12:14.603033",
+      "tarih": "2026-11-28T13:43:54.254346",
       "sonuc": "NOTR_YATAY"
     },
     {
@@ -507,7 +579,7 @@
       "giris_fiyati": 56.4,
       "hedef_fiyati": 59.22,
       "skor": 120.0,
-      "tarih": "2026-11-27T22:12:14.603033",
+      "tarih": "2026-11-28T13:43:54.254346",
       "sonuc": "KAZANDI"
     },
     {
@@ -515,7 +587,7 @@
       "giris_fiyati": 88.5,
       "hedef_fiyati": 92.92,
       "skor": 120.0,
-      "tarih": "2026-11-27T22:12:14.603033",
+      "tarih": "2026-11-28T13:43:54.254346",
       "sonuc": "NOTR_YATAY"
     },
     {
@@ -523,7 +595,7 @@
       "giris_fiyati": 326.5,
       "hedef_fiyati": 342.82,
       "skor": 120.0,
-      "tarih": "2026-11-27T22:22:14.634208",
+      "tarih": "2026-11-28T13:53:54.317834",
       "sonuc": "KAZANDI"
     },
     {
@@ -531,7 +603,7 @@
       "giris_fiyati": 178.5,
       "hedef_fiyati": 187.43,
       "skor": 120.0,
-      "tarih": "2026-11-27T22:22:14.634208",
+      "tarih": "2026-11-28T13:53:54.317834",
       "sonuc": "NOTR_YATAY"
     },
     {
@@ -539,7 +611,7 @@
       "giris_fiyati": 56.4,
       "hedef_fiyati": 59.22,
       "skor": 120.0,
-      "tarih": "2026-11-27T22:22:14.634208",
+      "tarih": "2026-11-28T13:53:54.317834",
       "sonuc": "KAZANDI"
     },
     {
@@ -547,7 +619,7 @@
       "giris_fiyati": 88.5,
       "hedef_fiyati": 92.92,
       "skor": 120.0,
-      "tarih": "2026-11-27T22:22:14.634208",
+      "tarih": "2026-11-28T13:53:54.317834",
       "sonuc": "NOTR_YATAY"
     },
     {
@@ -555,7 +627,7 @@
       "giris_fiyati": 326.5,
       "hedef_fiyati": 342.82,
       "skor": 120.0,
-      "tarih": "2026-11-27T22:32:14.678815",
+      "tarih": "2026-11-28T14:03:54.349442",
       "sonuc": "KAZANDI"
     },
     {
@@ -563,7 +635,7 @@
       "giris_fiyati": 178.5,
       "hedef_fiyati": 187.43,
       "skor": 120.0,
-      "tarih": "2026-11-27T22:32:14.678815",
+      "tarih": "2026-11-28T14:03:54.349442",
       "sonuc": "NOTR_YATAY"
     },
     {
@@ -571,7 +643,7 @@
       "giris_fiyati": 56.4,
       "hedef_fiyati": 59.22,
       "skor": 120.0,
-      "tarih": "2026-11-27T22:32:14.678815",
+      "tarih": "2026-11-28T14:03:54.349442",
       "sonuc": "KAZANDI"
     },
     {
@@ -579,7 +651,7 @@
       "giris_fiyati": 88.5,
       "hedef_fiyati": 92.92,
       "skor": 120.0,
-      "tarih": "2026-11-27T22:32:14.678815",
+      "tarih": "2026-11-28T14:03:54.349442",
       "sonuc": "NOTR_YATAY"
     },
     {
@@ -587,7 +659,7 @@
       "giris_fiyati": 326.5,
       "hedef_fiyati": 342.82,
       "skor": 120.0,
-      "tarih": "2026-11-28T11:13:53.762737",
+      "tarih": "2026-11-28T14:13:54.387498",
       "sonuc": "KAZANDI"
     },
     {
@@ -595,7 +667,7 @@
       "giris_fiyati": 178.5,
       "hedef_fiyati": 187.43,
       "skor": 120.0,
-      "tarih": "2026-11-28T11:13:53.762737",
+      "tarih": "2026-11-28T14:13:54.387498",
       "sonuc": "NOTR_YATAY"
     },
     {
@@ -603,7 +675,7 @@
       "giris_fiyati": 56.4,
       "hedef_fiyati": 59.22,
       "skor": 120.0,
-      "tarih": "2026-11-28T11:13:53.762737",
+      "tarih": "2026-11-28T14:13:54.387498",
       "sonuc": "KAZANDI"
     },
     {
@@ -611,7 +683,7 @@
       "giris_fiyati": 88.5,
       "hedef_fiyati": 92.92,
       "skor": 120.0,
-      "tarih": "2026-11-28T11:13:53.762737",
+      "tarih": "2026-11-28T14:13:54.387498",
       "sonuc": "NOTR_YATAY"
     },
     {
@@ -619,7 +691,7 @@
       "giris_fiyati": 326.5,
       "hedef_fiyati": 342.82,
       "skor": 120.0,
-      "tarih": "2026-11-28T11:23:53.808967",
+      "tarih": "2026-11-28T14:23:54.412273",
       "sonuc": "KAZANDI"
     },
     {
@@ -627,7 +699,7 @@
       "giris_fiyati": 178.5,
       "hedef_fiyati": 187.43,
       "skor": 120.0,
-      "tarih": "2026-11-28T11:23:53.808967",
+      "tarih": "2026-11-28T14:23:54.412273",
       "sonuc": "NOTR_YATAY"
     },
     {
@@ -635,7 +707,7 @@
       "giris_fiyati": 56.4,
       "hedef_fiyati": 59.22,
       "skor": 120.0,
-      "tarih": "2026-11-28T11:23:53.808967",
+      "tarih": "2026-11-28T14:23:54.412273",
       "sonuc": "KAZANDI"
     },
     {
@@ -643,7 +715,7 @@
       "giris_fiyati": 88.5,
       "hedef_fiyati": 92.92,
       "skor": 120.0,
-      "tarih": "2026-11-28T11:23:53.808967",
+      "tarih": "2026-11-28T14:23:54.412273",
       "sonuc": "NOTR_YATAY"
     },
     {
@@ -651,7 +723,7 @@
       "giris_fiyati": 326.5,
       "hedef_fiyati": 342.82,
       "skor": 120.0,
-      "tarih": "2026-11-28T11:33:53.840427",
+      "tarih": "2026-11-28T14:33:54.447024",
       "sonuc": "KAZANDI"
     },
     {
@@ -659,7 +731,7 @@
       "giris_fiyati": 178.5,
       "hedef_fiyati": 187.43,
       "skor": 120.0,
-      "tarih": "2026-11-28T11:33:53.840427",
+      "tarih": "2026-11-28T14:33:54.447024",
       "sonuc": "NOTR_YATAY"
     },
     {
@@ -667,7 +739,7 @@
       "giris_fiyati": 56.4,
       "hedef_fiyati": 59.22,
       "skor": 120.0,
-      "tarih": "2026-11-28T11:33:53.840427",
+      "tarih": "2026-11-28T14:33:54.447024",
       "sonuc": "KAZANDI"
     },
     {
@@ -675,7 +747,7 @@
       "giris_fiyati": 88.5,
       "hedef_fiyati": 92.92,
       "skor": 120.0,
-      "tarih": "2026-11-28T11:33:53.840427",
+      "tarih": "2026-11-28T14:33:54.447024",
       "sonuc": "NOTR_YATAY"
     },
     {
@@ -683,7 +755,7 @@
       "giris_fiyati": 326.5,
       "hedef_fiyati": 342.82,
       "skor": 120.0,
-      "tarih": "2026-11-28T11:43:53.870722",
+      "tarih": "2026-11-28T14:43:54.488273",
       "sonuc": "KAZANDI"
     },
     {
@@ -691,7 +763,7 @@
       "giris_fiyati": 178.5,
       "hedef_fiyati": 187.43,
       "skor": 120.0,
-      "tarih": "2026-11-28T11:43:53.870722",
+      "tarih": "2026-11-28T14:43:54.488273",
       "sonuc": "NOTR_YATAY"
     },
     {
@@ -699,7 +771,7 @@
       "giris_fiyati": 56.4,
       "hedef_fiyati": 59.22,
       "skor": 120.0,
-      "tarih": "2026-11-28T11:43:53.870722",
+      "tarih": "2026-11-28T14:43:54.488273",
       "sonuc": "KAZANDI"
     },
     {
@@ -707,7 +779,7 @@
       "giris_fiyati": 88.5,
       "hedef_fiyati": 92.92,
       "skor": 120.0,
-      "tarih": "2026-11-28T11:43:53.870722",
+      "tarih": "2026-11-28T14:43:54.488273",
       "sonuc": "NOTR_YATAY"
     },
     {
@@ -715,7 +787,7 @@
       "giris_fiyati": 326.5,
       "hedef_fiyati": 342.82,
       "skor": 120.0,
-      "tarih": "2026-11-28T11:53:53.897019",
+      "tarih": "2026-11-28T14:53:54.520003",
       "sonuc": "KAZANDI"
     },
     {
@@ -723,7 +795,7 @@
       "giris_fiyati": 178.5,
       "hedef_fiyati": 187.43,
       "skor": 120.0,
-      "tarih": "2026-11-28T11:53:53.897019",
+      "tarih": "2026-11-28T14:53:54.520003",
       "sonuc": "NOTR_YATAY"
     },
     {
@@ -731,7 +803,7 @@
       "giris_fiyati": 56.4,
       "hedef_fiyati": 59.22,
       "skor": 120.0,
-      "tarih": "2026-11-28T11:53:53.897019",
+      "tarih": "2026-11-28T14:53:54.520003",
       "sonuc": "KAZANDI"
     },
     {
@@ -739,7 +811,7 @@
       "giris_fiyati": 88.5,
       "hedef_fiyati": 92.92,
       "skor": 120.0,
-      "tarih": "2026-11-28T11:53:53.897019",
+      "tarih": "2026-11-28T14:53:54.520003",
       "sonuc": "NOTR_YATAY"
     },
     {
@@ -747,7 +819,7 @@
       "giris_fiyati": 326.5,
       "hedef_fiyati": 342.82,
       "skor": 120.0,
-      "tarih": "2026-11-28T12:03:53.922038",
+      "tarih": "2026-11-28T18:27:55.419273",
       "sonuc": "KAZANDI"
     },
     {
@@ -755,7 +827,7 @@
       "giris_fiyati": 178.5,
       "hedef_fiyati": 187.43,
       "skor": 120.0,
-      "tarih": "2026-11-28T12:03:53.922038",
+      "tarih": "2026-11-28T18:27:55.419273",
       "sonuc": "NOTR_YATAY"
     },
     {
@@ -763,7 +835,7 @@
       "giris_fiyati": 56.4,
       "hedef_fiyati": 59.22,
       "skor": 120.0,
-      "tarih": "2026-11-28T12:03:53.922038",
+      "tarih": "2026-11-28T18:27:55.419273",
       "sonuc": "KAZANDI"
     },
     {
@@ -771,7 +843,7 @@
       "giris_fiyati": 88.5,
       "hedef_fiyati": 92.92,
       "skor": 120.0,
-      "tarih": "2026-11-28T12:03:53.922038",
+      "tarih": "2026-11-28T18:27:55.419273",
       "sonuc": "NOTR_YATAY"
     },
     {
@@ -779,7 +851,7 @@
       "giris_fiyati": 326.5,
       "hedef_fiyati": 342.82,
       "skor": 120.0,
-      "tarih": "2026-11-28T12:13:53.943731",
+      "tarih": "2026-11-28T18:33:01.054566",
       "sonuc": "KAZANDI"
     },
     {
@@ -787,7 +859,7 @@
       "giris_fiyati": 178.5,
       "hedef_fiyati": 187.43,
       "skor": 120.0,
-      "tarih": "2026-11-28T12:13:53.943731",
+      "tarih": "2026-11-28T18:33:01.054566",
       "sonuc": "NOTR_YATAY"
     },
     {
@@ -795,7 +867,7 @@
       "giris_fiyati": 56.4,
       "hedef_fiyati": 59.22,
       "skor": 120.0,
-      "tarih": "2026-11-28T12:13:53.943731",
+      "tarih": "2026-11-28T18:33:01.054566",
       "sonuc": "KAZANDI"
     },
     {
@@ -803,7 +875,7 @@
       "giris_fiyati": 88.5,
       "hedef_fiyati": 92.92,
       "skor": 120.0,
-      "tarih": "2026-11-28T12:13:53.943731",
+      "tarih": "2026-11-28T18:33:01.054566",
       "sonuc": "NOTR_YATAY"
     },
     {
@@ -811,7 +883,7 @@
       "giris_fiyati": 326.5,
       "hedef_fiyati": 342.82,
       "skor": 120.0,
-      "tarih": "2026-11-28T12:23:53.967324",
+      "tarih": "2026-11-28T18:39:43.842383",
       "sonuc": "KAZANDI"
     },
     {
@@ -819,7 +891,7 @@
       "giris_fiyati": 178.5,
       "hedef_fiyati": 187.43,
       "skor": 120.0,
-      "tarih": "2026-11-28T12:23:53.967324",
+      "tarih": "2026-11-28T18:39:43.842383",
       "sonuc": "NOTR_YATAY"
     },
     {
@@ -827,7 +899,7 @@
       "giris_fiyati": 56.4,
       "hedef_fiyati": 59.22,
       "skor": 120.0,
-      "tarih": "2026-11-28T12:23:53.967324",
+      "tarih": "2026-11-28T18:39:43.842383",
       "sonuc": "KAZANDI"
     },
     {
@@ -835,7 +907,7 @@
       "giris_fiyati": 88.5,
       "hedef_fiyati": 92.92,
       "skor": 120.0,
-      "tarih": "2026-11-28T12:23:53.967324",
+      "tarih": "2026-11-28T18:39:43.842383",
       "sonuc": "NOTR_YATAY"
     }
   ]

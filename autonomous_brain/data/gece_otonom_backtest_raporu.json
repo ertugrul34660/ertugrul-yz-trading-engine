@@ -1,0 +1,113 @@
+{
+  "calisma_tarihi": "2026-11-28 20:06:46",
+  "laboratuvar_modeli": "DeepSeek R1 Reasoning / Qwen Coder Entegrasyonu",
+  "taranan_hisse_sayisi": 10,
+  "en_iyi_3_aday": [
+    {
+      "hisse": "THYAO",
+      "son_fiyat": 314.0,
+      "simulasyon_getiri_yuzde": 0.65,
+      "islem_sayisi": 2,
+      "kazanma_orani": 50.0,
+      "optimum_atr_k": 2.0
+    },
+    {
+      "hisse": "AKBNK",
+      "son_fiyat": 59.95,
+      "simulasyon_getiri_yuzde": -1.59,
+      "islem_sayisi": 1,
+      "kazanma_orani": 0.0,
+      "optimum_atr_k": 2.0
+    },
+    {
+      "hisse": "GARAN",
+      "son_fiyat": 138.1,
+      "simulasyon_getiri_yuzde": -3.56,
+      "islem_sayisi": 2,
+      "kazanma_orani": 50.0,
+      "optimum_atr_k": 2.0
+    }
+  ],
+  "tum_sonuclar": [
+    {
+      "hisse": "THYAO",
+      "son_fiyat": 314.0,
+      "simulasyon_getiri_yuzde": 0.65,
+      "islem_sayisi": 2,
+      "kazanma_orani": 50.0,
+      "optimum_atr_k": 2.0
+    },
+    {
+      "hisse": "AKBNK",
+      "son_fiyat": 59.95,
+      "simulasyon_getiri_yuzde": -1.59,
+      "islem_sayisi": 1,
+      "kazanma_orani": 0.0,
+      "optimum_atr_k": 2.0
+    },
+    {
+      "hisse": "GARAN",
+      "son_fiyat": 138.1,
+      "simulasyon_getiri_yuzde": -3.56,
+      "islem_sayisi": 2,
+      "kazanma_orani": 50.0,
+      "optimum_atr_k": 2.0
+    },
+    {
+      "hisse": "KCHOL",
+      "son_fiyat": 189.4,
+      "simulasyon_getiri_yuzde": -5.14,
+      "islem_sayisi": 1,
+      "kazanma_orani": 0.0,
+      "optimum_atr_k": 2.0
+    },
+    {
+      "hisse": "EREGL",
+      "son_fiyat": 30.6,
+      "simulasyon_getiri_yuzde": -5.93,
+      "islem_sayisi": 1,
+      "kazanma_orani": 0.0,
+      "optimum_atr_k": 2.0
+    },
+    {
+      "hisse": "SISE",
+      "son_fiyat": 31.9,
+      "simulasyon_getiri_yuzde": -6.07,
+      "islem_sayisi": 1,
+      "kazanma_orani": 0.0,
+      "optimum_atr_k": 2.0
+    },
+    {
+      "hisse": "TUPRS",
+      "son_fiyat": 330.0,
+      "simulasyon_getiri_yuzde": -9.59,
+      "islem_sayisi": 1,
+      "kazanma_orani": 0.0,
+      "optimum_atr_k": 2.0
+    },
+    {
+      "hisse": "BIMAS",
+      "son_fiyat": 370.75,
+      "simulasyon_getiri_yuzde": -9.71,
+      "islem_sayisi": 2,
+      "kazanma_orani": 0.0,
+      "optimum_atr_k": 2.0
+    },
+    {
+      "hisse": "SAHOL",
+      "son_fiyat": 75.6,
+      "simulasyon_getiri_yuzde": -12.71,
+      "islem_sayisi": 2,
+      "kazanma_orani": 0.0,
+      "optimum_atr_k": 2.0
+    },
+    {
+      "hisse": "ASTOR",
+      "son_fiyat": 160.9,
+      "simulasyon_getiri_yuzde": -17.7,
+      "islem_sayisi": 1,
+      "kazanma_orani": 0.0,
+      "optimum_atr_k": 2.0
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "initial_capital_usd": 1000.0,
-  "cash_usd": 483.1062051933503,
+  "cash_usd": 461.8968117608729,
   "positions": {
     "ETHUSDT": {
       "entry_price": 1663.69,
@@ -9,19 +9,19 @@
       "signal": "OVERSOLD_BOUNCE_BUY",
       "opened_at": "2026-11-27 18:26:22"
     },
-    "DOGEUSDT": {
-      "entry_price": 0.05779,
-      "quantity": 2346.6201587038836,
-      "total_cost": 135.74692589739482,
-      "signal": "MOMENTUM_BREAKOUT_BUY",
-      "opened_at": "2026-11-27 18:36:55"
-    },
     "PAXGUSDT": {
       "entry_price": 3632.0,
       "quantity": 0.04429360306425816,
       "total_cost": 161.03540173111676,
       "signal": "MOMENTUM_BREAKOUT_BUY",
       "opened_at": "2026-11-27 20:56:25"
+    },
+    "BTCUSDT": {
+      "entry_price": 59250.58,
+      "quantity": 0.002595951606150871,
+      "total_cost": 153.96560392029096,
+      "signal": "OVERSOLD_BOUNCE_BUY",
+      "opened_at": "2026-11-28 14:01:02"
     }
   },
   "trade_history": [
@@ -284,11 +284,21 @@
       "pnl_usd": -5.64,
       "pnl_pct": -2.13,
       "closed_at": "2026-11-27 20:26:40"
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "type": "SELL",
+      "entry_price": 0.05779,
+      "exit_price": 0.05663,
+      "quantity": 2346.6201587038836,
+      "pnl_usd": -2.99,
+      "pnl_pct": -2.01,
+      "closed_at": "2026-11-28 13:20:34"
     }
   ],
-  "total_trades": 26,
+  "total_trades": 27,
   "winning_trades": 13,
-  "total_realized_pnl_usd": -39.115565981611496,
-  "win_rate_pct": 50.0,
-  "last_updated": "2026-11-28 12:35:47"
+  "total_realized_pnl_usd": -42.106281391192795,
+  "win_rate_pct": 48.1,
+  "last_updated": "2026-11-28 20:06:50"
 }

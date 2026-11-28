@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ertuğrul • Otonom Borsa & Kripto Terminali</title>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;800&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-base: #0B0F19;
+            --bg-card: #121826;
+            --bg-card-hover: #1A2338;
+            --cyan: #00E5FF;
+            --blue: #0077B6;
+            --green: #10B981;
+            --red: #EF4444;
+            --text-main: #F3F4F6;
+            --text-muted: #9CA3AF;
+            --border: #1F293D;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            background-color: var(--bg-base);
+            color: var(--text-main);
+            font-family: 'Inter', sans-serif;
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 16px;
+        }
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .brand-icon {
+            font-size: 28px;
+            background: linear-gradient(135deg, var(--cyan), var(--blue));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 800;
+        }
+        .brand-text h1 {
+            font-size: 20px;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+        }
+        .brand-text p {
+            font-size: 12px;
+            color: var(--text-muted);
+            font-family: 'JetBrains Mono', monospace;
+        }
+        .status-badge {
+            background: rgba(16, 185, 129, 0.1);
+            color: var(--green);
+            border: 1px solid rgba(16, 185, 129, 0.3);
+            padding: 6px 14px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-family: 'JetBrains Mono', monospace;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .pulse {
+            width: 8px;
+            height: 8px;
+            background: var(--green);
+            border-radius: 50%;
+            box-shadow: 0 0 10px var(--green);
+            animation: pulse 1.5s infinite;
+        }
+        @keyframes pulse { 0% { opacity: 1; } 50% { opacity: 0.4; } 100% { opacity: 1; } }
+
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 16px;
+        }
+        .metric-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            padding: 18px;
+            border-radius: 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            transition: transform 0.2s;
+        }
+        .metric-card:hover {
+            transform: translateY(-2px);
+            border-color: var(--cyan);
+        }
+        .metric-label {
+            font-size: 12px;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            font-weight: 600;
+        }
+        .metric-value {
+            font-size: 26px;
+            font-weight: 800;
+            font-family: 'JetBrains Mono', monospace;
+        }
+        .metric-sub {
+            font-size: 13px;
+            font-weight: 600;
+        }
+        .up { color: var(--green); }
+        .down { color: var(--red); }
+
+        .tables-container {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 20px;
+        }
+        @media (max-width: 900px) {
+            .tables-container { grid-template-columns: 1fr; }
+        }
+        .panel {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .panel-title {
+            font-size: 16px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 13px;
+            font-family: 'JetBrains Mono', monospace;
+        }
+        th {
+            text-align: left;
+            padding: 10px;
+            color: var(--text-muted);
+            border-bottom: 1px solid var(--border);
+            font-size: 11px;
+            text-transform: uppercase;
+        }
+        td {
+            padding: 12px 10px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+        }
+        .tag {
+            padding: 3px 8px;
+            border-radius: 6px;
+            font-size: 11px;
+            font-weight: 600;
+        }
+        .tag-green { background: rgba(16, 185, 129, 0.15); color: var(--green); }
+        .tag-cyan { background: rgba(0, 229, 255, 0.15); color: var(--cyan); }
+        
+        .legal-box {
+            background: rgba(239, 68, 68, 0.05);
+            border: 1px solid rgba(239, 68, 68, 0.2);
+            padding: 12px 16px;
+            border-radius: 8px;
+            font-size: 11px;
+            color: #FCA5A5;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="brand">
+            <div class="brand-icon">🦅</div>
+            <div class="brand-text">
+                <h1>ERTUĞRUL • QUANTITATIVE TRADING KOKPİT</h1>
+                <p>Otonom BIST Varant & Kripto Takip Terminali (Port 5055)</p>
+            </div>
+        </div>
+        <div class="status-badge">
+            <div class="pulse"></div>
+            <span>7/24 EKRAN VE PİYASA NÖBETÇİSİ AKTİF</span>
+        </div>
+    </header>
+
+    <div class="legal-box">
+        ⚖️ <strong>Yasal Sorumluluk Reddi:</strong> Bu ekran ve veriler yalnızca eğitim, araştırma ve analitik amaçlıdır. 6362 sayılı SPK kapsamında yatırım tavsiyesi değildir.
+    </div>
+
+    <div class="metrics-grid">
+        <div class="metric-card">
+            <span class="metric-label">Toplam Varlık</span>
+            <span class="metric-value">₺2.335,00</span>
+            <span class="metric-sub up">+₺90,91 (+%4,49) Bugün</span>
+        </div>
+        <div class="metric-card">
+            <span class="metric-label">BIST Varant Portföyü</span>
+            <span class="metric-value">₺2.116,76</span>
+            <span class="metric-sub up">4 Pozisyon (Vade: 31/12/26)</span>
+        </div>
+        <div class="metric-card">
+            <span class="metric-label">Midas Kripto Varlığı</span>
+            <span class="metric-value">₺218,24</span>
+            <span class="metric-sub up">+₺11,14 (+%5,40) Hafta</span>
+        </div>
+        <div class="metric-card">
+            <span class="metric-label">BIST 100 Endeksi</span>
+            <span class="metric-value">11.008,10</span>
+            <span class="metric-sub up">+%2,47 (Zirve Kapanış)</span>
+        </div>
+    </div>
+
+    <div class="tables-container">
+        <div class="panel">
+            <div class="panel-title">
+                <span>📈 Aktif Pozisyonlar ve Wilder ATR-14 İz Süren Stop</span>
+                <span style="font-size: 12px; color: var(--cyan);">Ratchet Korumalı</span>
+            </div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Varlık / Sembol</th>
+                        <th>Adet</th>
+                        <th>Maliyet</th>
+                        <th>Son Fiyat</th>
+                        <th>ATR Stop Seviyesi</th>
+                        <th>Durum</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>ATAIG.V</strong> (ASTOR)</td>
+                        <td>229 Lot</td>
+                        <td>₺0,52</td>
+                        <td><span class="up">₺0,54</span></td>
+                        <td>₺0,52</td>
+                        <td><span class="tag tag-green">NET KÂRDA (+%80)</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>GAADQ.V</strong> (GARAN)</td>
+                        <td>3.400 Lot</td>
+                        <td>₺0,20</td>
+                        <td>₺0,20</td>
+                        <td>₺0,20</td>
+                        <td><span class="tag tag-cyan">BAŞA BAŞ / HAZIR</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>IVIJI.V</strong> (XU030)</td>
+                        <td>2.900 Lot</td>
+                        <td>₺0,21</td>
+                        <td>₺0,19</td>
+                        <td>₺0,21</td>
+                        <td><span class="tag tag-cyan">MALIYET DÜŞÜRÜLDÜ</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>TYACX.V</strong> (THYAO)</td>
+                        <td>2.400 Lot</td>
+                        <td>₺0,37</td>
+                        <td>₺0,30</td>
+                        <td>₺0,37</td>
+                        <td><span class="tag tag-cyan">TAKIPTE (2.400 LOT)</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>SOL/TL</strong> (Solana)</td>
+                        <td>0,051478 SOL</td>
+                        <td>₺3.713,70</td>
+                        <td>₺3.614,00</td>
+                        <td>₺3.713,70</td>
+                        <td><span class="tag tag-green">7/24 NÖBETTE</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="panel">
+            <div class="panel-title">
+                <span>🤖 Görevli Ajan Kadrosu</span>
+                <span style="font-size: 12px; color: var(--text-muted);">Supreme Multi-Agent</span>
+            </div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Ajan</th>
+                        <th>Model</th>
+                        <th>Rol</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Baş Ajan</strong></td>
+                        <td>Ertuğrul YZ (Pro)</td>
+                        <td>Merkezi Karargah</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Sentinel</strong></td>
+                        <td>Flash</td>
+                        <td>Midas Canlı Ekran</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Quant Engine</strong></td>
+                        <td>Yerel Python</td>
+                        <td>5dk Kuantum ATR</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Yerel Beyin</strong></td>
+                        <td>Qwen / DeepSeek</td>
+                        <td>Sınırsız Yedek Zırh</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>

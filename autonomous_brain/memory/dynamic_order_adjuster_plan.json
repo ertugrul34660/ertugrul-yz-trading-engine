@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-11-20 13:39:27",
-  "realign_needed": false,
+  "timestamp": "2026-11-28 20:03:57",
+  "realign_needed": true,
   "market_state": {
     "live_bid": 0.59,
     "live_ask": 0.6,
-    "top_existing_order_price": 0.58,
-    "drift_tl": 0.01,
-    "drift_ticks": 1
+    "top_existing_order_price": 0.54,
+    "drift_tl": 0.05,
+    "drift_ticks": 5
   },
-  "action_required": "MAINTAIN_CURRENT",
+  "action_required": "CANCEL_STALE_AND_REBUILD",
   "new_order_blueprint": [
     {
       "tier": 1,

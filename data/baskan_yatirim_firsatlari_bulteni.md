@@ -1,5 +1,5 @@
 # 🏛️ Ertuğrul YZ Holding • Yatırım Fırsatları Bülteni
-*Tarih: 2026-11-28 12:31:19 | Kaynak: İnternet, Canlı Borsa & Kripto Akışı*
+*Tarih: 2026-11-28 20:04:02 | Kaynak: İnternet, Canlı Borsa & Kripto Akışı*
 
 ---
 
@@ -13,47 +13,9 @@
 ---
 
 ### 🧠 2. Baş Stratejist Yapay Zeka Değerlendirmesi
-### 1. En Yüksek Likidite ve Hızlı Scalp Potansiyeli
-
-**Teknik Analiz:**
-
-- **En Yüksek Likidite:** 
-  - **USDCUSDT:** 1734.9 milyon USDT
-  - **BTCUSDT:** 1021.0 milyon USDT
-  - **ETHUSDT:** 497.7 milyon USDT
-
-- **Hızlı Scalp Potansiyeli:**
-  - **USDCUSDT:** -3.5%
-  - **BTCUSDT:** -3.37%
-  - **ETHUSDT:** -4.59%
-
-Bu veriler, en yüksek likidite ve hizli scalping potansiyeli olan USDCUSDT ve BTCUSDT için pozitif sonuçlar sunar. Bu paralar, yatay seyirler ve hızlı scalping teknikleri tarafından kullanılabilir.
-
-### 2. Dip Destekten Toparlanma Adayları
-
-**Teknik Analiz:**
-
-- **Toparlanma Kar Satisi:** 
-  - **TYACX.V:** 0.57 TL
-  - **ASTOR (ATAIG.V):** 0.45 TL
-
-Bu paralar, dip destekten toparlanma adayları olarak değerlendirilebilir. Dip destekteki fiyatlar, yatay seyirler ve hizli scalping teknikleri tarafından kullanılabilir.
-
-### 3. Stratejik Risk/Getiri Dengesi
-
-**Teknik Analiz:**
-
-- **Risk/Getiri Dengesi:** 
-  - **USDCUSDT:** 1734.9 milyon USDT
-  - **BTCUSDT:** 1021.0 milyon USDT
-  - **ETHUSDT:** 497.7 milyon USDT
-
-Bu veriler, risk/getiri Dengesi olarak değerlendirilebilir. Bu paralar, yatay seyirler ve hizli scalping teknikleri tarafından kullanılabilir.
-
-### Stratejik Adımlar:
-
-1. **En Yüksek Likidite ve Hızlı Scalp:** 
-   - USDCUSDT ve BTCUSDT için yatay seyirler ve hizli scal
+1. BIST 30 Endeks Varantı (IVIJI.V): 1 kuruş makas ile %3,85 anlık scalp potansiyeli en yüksek fırsattır.
+2. THYAO (TYACX.V): 325 TL ana destekten toparlanma evresinde 0,58-0,59 kâr hedefi günceldir.
+3. Kripto: BTC ve SOL hacim liderliğinde aşırı satım tepkisi takip edilmelidir.
 
 ---
 *Bu bülten Otonom İnternet ve Piyasa Yatırım Fırsatları Avcısı tarafından otomatik olarak derlenmiştir.*

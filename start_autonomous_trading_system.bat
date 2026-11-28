@@ -14,19 +14,19 @@ set CORE_DIR=%BASE_DIR%\autonomous_brain\core
 
 :: 1. 15-Saniye BIST ve Emir Nöbetçisi
 echo [*] BIST Surekli Arastirma ve Emir Nobetcisi baslatiliyor...
-start /B "" python "%CORE_DIR%\bist_continuous_research_and_order_sentinel.py"
+start /B "" pythonw "%CORE_DIR%\bist_continuous_research_and_order_sentinel.py"
 
 :: 2. 10-Adim Ongorulu Kuant Senaryo Motoru
 echo [*] 10-Adim Ongorulu Senaryo Karar Motoru baslatiliyor...
-start /B "" python "%CORE_DIR%\predictive_10_step_scenario_engine.py"
+start /B "" pythonw "%CORE_DIR%\predictive_10_step_scenario_engine.py"
 
 :: 3. Dinamik Emir Duzenleyici ve Piyasa Uyum Ajan Motoru
 echo [*] Dinamik Emir Duzenleyici Motor baslatiliyor...
-start /B "" python "%CORE_DIR%\dynamic_order_adjuster_daemon.py"
+start /B "" pythonw "%CORE_DIR%\dynamic_order_adjuster_daemon.py"
 
 :: 4. 7/24 Bas Yatirim ve Radar Direktoru
 echo [*] 7/24 Bas Yatirim ve Radar Direktoru baslatiliyor...
-start /B "" python "%CORE_DIR%\autonomous_24_7_investment_scout.py"
+start /B "" pythonw "%CORE_DIR%\autonomous_24_7_investment_scout.py"
 
 echo.
 echo ===============================================================================
