@@ -50,19 +50,21 @@ def main():
             icra_durumu = {
                 "son_kalp_atisi": now.strftime("%Y-%m-%d %H:%M:%S"),
                 "gorevli_ajan": "Ertuğrul YZ Haftalık İcra Direktörü",
-                "hedef_plan": "10.000 Senaryo Monte Carlo Planı (Kazanma Olasılığı: %82.5)",
+                "hedef_plan": "Az Kar Cok Islem & 10.000 Senaryo Monte Carlo Plani (Kazanma Olasiligi: %82.5)",
+                "doktrin": "AZ KAR ÇOK İŞLEM (Mikro-Scalp, 1-2 Kademede Kâr Kitleme, Yüksek Sermaye Devri)",
                 "aktif_asamalar": {
                     "09:15": "Sabah Otonom Teftiş ve Zeka Güncellemesi",
                     "09:35": "Midas Tavan/Taban Limit Kontrolü",
                     "10:00": "TÜİK GSYH Büyüme Verisi Karşılama ve Ralli İcrası",
-                    "Surekli": "Wilder ATR-14 İz Süren Stop ile Kâr Kitleme",
-                    "Kripto": "SOL/TL ₺3.750+ Tepe Kâr Realizasyonu"
+                    "Surekli": "1-2 Kademe (+%2-%5) Gördüğünde Anında Kâr Kitleme",
+                    "Kripto": "SOL/TL ₺3.750 - ₺3.800 Bandında Seri Kâr Realizasyonu"
                 },
                 "tetik_bekleyen_hedefler": [
-                    {"sembol": "ATAIG.V", "hedef": "0,56 - 0,60 TL Kâr Realizasyonu"},
-                    {"sembol": "IVIJI.V", "hedef": "0,22 - 0,24 TL Kâr Alma"},
-                    {"sembol": "GAADQ.V", "hedef": "0,22 - 0,25 TL Kâr Alma"},
-                    {"sembol": "SOL/TL", "hedef": "₺3.750 - ₺4.000 TL Kâr Alma"}
+                    {"sembol": "ATAIG.V", "adet": 229, "maliyet": 0.52, "hedef": "0,55 - 0,56 TL Hızlı Kâr Kitleme", "strateji": "Az Kâr Çok İşlem"},
+                    {"sembol": "IVIJI.V", "adet": 2900, "maliyet": 0.21, "hedef": "0,22 - 0,23 TL (+1-2 Kademe) Kâr Alma", "strateji": "Hızlı Kâr & Nakit Dönüşü"},
+                    {"sembol": "GAADQ.V", "adet": 3400, "maliyet": 0.20, "hedef": "0,21 - 0,22 TL (+1-2 Kademe) Kâr Alma", "strateji": "Hızlı Kâr & Nakit Dönüşü"},
+                    {"sembol": "TYACX.V", "adet": 150, "maliyet": 0.59, "hedef": "0,61 TL Kâr Satışı | 0,58 TL Dip Alışı", "strateji": "Kademeli Scalp"},
+                    {"sembol": "SOL/TL", "adet": 0.051478, "maliyet": 3713.70, "hedef": "₺3.750 - ₺3.800 TL Kâr Alma", "strateji": "Kayıpsız Hızlı Kâr"}
                 ]
             }
             
