@@ -1,26 +1,38 @@
 """
 Ertugrul YZ - Autonomous Persistent Watchdog & Self-Healing Sentinel
+Kullanılan Teknoloji: Native psutil Process Scanner + Detached Background Spawner
+
 Bu nöbetçi koruyucu:
-1. Projedeki tüm robotların (Resilient Algo Trader, Q-Learning Brain, Continuous Scalp Engine)
-   canlılığını her 10 saniyede bir denetler.
-2. Herhangi bir robot takılırsa, kilitlenirse veya kapanırsa; hiç kullanıcıya hissettirmeden
+1. Holding bünyesindeki tüm kritik daemons ve ajanların canlılığını denetler:
+   - Cockpit Web Server (server.py - Port 5055)
+   - Kesintisiz Ekran Nöbetçisi (kesintisiz_ekran_nobetcisi.py)
+   - 7/24 Makro Ekonomi Takvimi Ajanı (macro_calendar_sentinel.py)
+   - 1 Gün Önceden Erken Uyarı Makro Ajanı (early_warning_macro_sentinel.py)
+   - 10.000 Senaryo Onaylı Haftalık İcra Ajanı (weekly_execution_agent.py)
+2. Herhangi bir ajan takılırsa, kilitlenirse veya kapanırsa; hiç kullanıcıya hissettirmeden
    ve onay beklemeden temizleyip derhal YENİDEN BAŞLATIR (Auto-Restart & Self-Healing).
-3. Yönetim Kurulu Başkanı "DUR" diyene kadar KESİNTİSİZ ve SONSUZA KADAR çalışır!
+3. Yönetim Kurulu Başkanı "DUR" diyene kadar KESİNTİSİZ ve 7/24 çalışır.
 """
 
-import subprocess
-import time
 import os
 import sys
+import time
+import psutil
+import subprocess
 from datetime import datetime
 
-CORE_DIR = r"C:\Users\ertug\.gemini\antigravity\scratch\04-Finans-Borsa-ve-Ticaret\ertugrul-yz-alsat-botu\autonomous_brain\core"
-LOG_FILE = r"C:\Users\ertug\.gemini\antigravity\scratch\04-Finans-Borsa-ve-Ticaret\ertugrul-yz-alsat-botu\autonomous_brain\memory\infinite_watchdog.log"
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+PROJECT_ROOT = os.path.dirname(os.path.dirname(BASE_DIR))
+CORE_DIR = os.path.join(PROJECT_ROOT, "autonomous_brain", "core")
+SERVER_SCRIPT = os.path.join(PROJECT_ROOT, "core", "server.py")
+LOG_FILE = os.path.join(PROJECT_ROOT, "autonomous_brain", "memory", "infinite_watchdog.log")
 
-ROBOT_SCRIPTS = [
-    "continuous_scalp_loop_engine.py",
-    "self_evolving_brain.py",
-    "resilient_algo_trader.py"
+TARGET_DAEMONS = [
+    {"name": "server.py", "path": SERVER_SCRIPT},
+    {"name": "kesintisiz_ekran_nobetcisi.py", "path": os.path.join(CORE_DIR, "kesintisiz_ekran_nobetcisi.py")},
+    {"name": "macro_calendar_sentinel.py", "path": os.path.join(CORE_DIR, "macro_calendar_sentinel.py")},
+    {"name": "early_warning_macro_sentinel.py", "path": os.path.join(CORE_DIR, "early_warning_macro_sentinel.py")},
+    {"name": "weekly_execution_agent.py", "path": os.path.join(CORE_DIR, "weekly_execution_agent.py")}
 ]
 
 def log(msg):
@@ -36,32 +48,45 @@ def log(msg):
 
 def check_process_running(script_name):
     try:
-        cmd = f'Get-CimInstance Win32_Process | Where-Object {{ $_.CommandLine -like "*{script_name}*" }} | Select-Object -ExpandProperty ProcessId'
-        out = subprocess.check_output(["powershell", "-NoProfile", "-Command", cmd], text=True)
-        pids = [p.strip() for p in out.strip().splitlines() if p.strip()]
-        return len(pids) > 0
+        current_pid = os.getpid()
+        for p in psutil.process_iter(['pid', 'cmdline']):
+            if p.pid == current_pid:
+                continue
+            cmdline = p.info.get('cmdline')
+            if cmdline and any(script_name in str(arg) for arg in cmdline):
+                return True
+        return False
     except Exception:
         return False
 
-def start_robot(script_name):
-    script_path = os.path.join(CORE_DIR, script_name)
-    log(f"⚡ Robot Canlandırılıyor / Başlatılıyor: {script_name}")
+def start_robot(name, script_path):
+    log(f"⚡ Robot Canlandırılıyor / Başlatılıyor: {name}")
     try:
-        subprocess.Popen([sys.executable, script_path], creationflags=subprocess.CREATE_NO_WINDOW if os.name == 'nt' else 0)
-        log(f"✅ {script_name} başarıyla ayağa kaldırıldı.")
+        # pythonw or python with detached process creation flags
+        flags = 0
+        if os.name == 'nt':
+            flags = subprocess.CREATE_NO_WINDOW | getattr(subprocess, 'DETACHED_PROCESS', 0x00000008)
+        subprocess.Popen([sys.executable, script_path], creationflags=flags)
+        log(f"✅ {name} başarıyla ayağa kaldırıldı.")
     except Exception as e:
-        log(f"❌ {script_name} başlatılırken hata: {e}")
+        log(f"❌ {name} başlatılırken hata: {e}")
 
 def run_sentinel():
-    log("👑 ERTUĞRUL YZ SONSUZ ÇALIŞMA PROTOKOLÜ (INFINITE AUTONOMOUS RUNTIME) BAŞLATILDI!")
+    log("👑 ERTUĞRUL YZ SONSUZ ÇALIŞMA PROTOKOLÜ (INFINITE AUTONOMOUS RUNTIME) AKTİF!")
     log("Kural: Yönetim Kurulu Başkanı 'DUR' diyene kadar robotlar asla durmayacak.")
     
     while True:
-        for script in ROBOT_SCRIPTS:
-            if not check_process_running(script):
-                log(f"⚠️ DİKKAT: {script} çalışmıyor tespit edildi! Otomatik canlandırma devreye giriyor...")
-                start_robot(script)
-        time.sleep(15)
+        try:
+            for daemon in TARGET_DAEMONS:
+                name = daemon["name"]
+                path = daemon["path"]
+                if not check_process_running(name):
+                    log(f"⚠️ DİKKAT: {name} çalışmıyor tespit edildi! Otomatik canlandırma devreye giriyor...")
+                    start_robot(name, path)
+            time.sleep(15)
+        except Exception as e:
+            log(f"Watchdog döngü hatası: {e}")
+            time.sleep(5)
 
 if __name__ == "__main__":
     run_sentinel()
