@@ -1,5 +1,5 @@
 # 🏛️ Ertuğrul YZ • Otonom Karar ve Matematiksel Seçim Raporu
-*Tarih: 2026-11-28 20:03:57 | Rol: Karar ve Sermaye Optimizasyon Direktörü*
+*Tarih: 2026-11-29 14:20:00 | Rol: Karar ve Sermaye Optimizasyon Direktörü*
 
 ---
 

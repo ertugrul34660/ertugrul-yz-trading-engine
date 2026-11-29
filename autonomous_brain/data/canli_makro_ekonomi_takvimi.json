@@ -1,0 +1,58 @@
+{
+  "son_guncelleme": "2026-11-29 14:21:30",
+  "ajan_durumu": "7_24_MAKRO_TAKIP_AKTIF",
+  "odak_piyasalar": [
+    "BIST 100",
+    "BIST Varantları",
+    "Kripto (BTC, SOL)",
+    "Dolar/TL"
+  ],
+  "kritik_olaylar": [
+    {
+      "ulke": "TR",
+      "olay": "TCMB Para Politikası Kurulu (PPK) Faiz Kararı",
+      "donem": "Aralık 2026",
+      "etki_derecesi": "YÜKSEK (3 Yıldız)",
+      "onemi": "BIST 100, Bankacılık ve Varantlar için en kritik yön belirleyici.",
+      "piyasa_beklentisi": "Politika faizinde kademeli indirim döngüsü / stabilite.",
+      "strateji": "Faiz indirimi sinyalinde BIST 30 banka ve GYO hisselerine alım yönlü pozisyonlama."
+    },
+    {
+      "ulke": "TR",
+      "olay": "TÜİK Aylık Tüketici Fiyat Endeksi (TÜFE / Enflasyon)",
+      "donem": "Aralık Başı 2026",
+      "etki_derecesi": "YÜKSEK (3 Yıldız)",
+      "onemi": "TL mevduat getirisi ve borsa likiditesini doğrudan belirler.",
+      "piyasa_beklentisi": "Aylık bazda gerileme trendinin korunması.",
+      "strateji": "Beklenti altı enflasyonda borsada güçlü ralli ve varant primlenmesi."
+    },
+    {
+      "ulke": "US",
+      "olay": "FED FOMC Faiz Kararı & Powell Basın Toplantısı",
+      "donem": "Aralık 2026",
+      "etki_derecesi": "YÜKSEK (3 Yıldız)",
+      "onemi": "Küresel dolar likiditesi, Kripto (BTC, SOL) ve gelişen piyasalar için ana yön.",
+      "piyasa_beklentisi": "25 baz puan faiz indirimi veya güvercin mesajlar.",
+      "strateji": "Faiz indiriminde Bitcoin ve Solana'da kaldıraçsız spot ralliye eşlik."
+    },
+    {
+      "ulke": "US",
+      "olay": "ABD Tarım Dışı İstihdam (NFP) ve İşsizlik Oranı",
+      "donem": "Aralık Başı (Her Ayın İlk Cuması)",
+      "etki_derecesi": "YÜKSEK (3 Yıldız)",
+      "onemi": "ABD istihdam piyasasının soğuma hızını ve resesyon riskini ölçer.",
+      "piyasa_beklentisi": "Ilımlı istihdam artışı.",
+      "strateji": "Aşırı zayıf veride resesyon korkusu, ılımlı veride risk iştahı artışı."
+    },
+    {
+      "ulke": "EU",
+      "olay": "ECB (Avrupa Merkez Bankası) Faiz Kararı",
+      "donem": "Aralık 2026",
+      "etki_derecesi": "ORTA (2 Yıldız)",
+      "onemi": "Euro/Dolar paritesi ve Türkiye'nin ana ihracat pazarı olan Avrupa talebi.",
+      "piyasa_beklentisi": "Faiz indirim sürecinin devamı.",
+      "strateji": "İhracatçı BIST şirketleri (Şişecam, Vestel vb.) için talep artış beklentisi."
+    }
+  ],
+  "haftalik_makro_ozet": "Piyasa 11.008 rekor kapanışının ardından küresel faiz indirim döngüsünü ve TCMB PPK toplantısı öncesi enflasyon verilerini fiyatlıyor."
+}

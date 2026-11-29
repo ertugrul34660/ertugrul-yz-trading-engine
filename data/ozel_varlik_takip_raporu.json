@@ -1,7 +1,7 @@
 {
   "ajan_adi": "Özel Portföy ve Hedef Takip Nöbetçisi",
   "model": "Yerel LM Studio (qwen2.5-coder-1.5b-unsensored-dpo) - %100 ÜCRETSİZ",
-  "son_guncelleme": "2026-11-28 20:06:47",
+  "son_guncelleme": "2026-11-29 14:21:41",
   "odak_varliklar": {
     "mevcut_varliklar": [
       {
@@ -42,7 +42,7 @@
     ]
   },
   "kasa_nakit_tl": 792.6,
-  "yerel_ai_analizi": "Bu strateji için aşağıdaki kararlar yapmanız önerilir:\n\n1. **TYACX.V Alış Planı:**\n   - Toplam maliyet: 0.59 TL * 150 adet = 88,50 TL\n   - Hedef satış: 0.61 TL * 150 adet = 91,50 TL\n\n2. **ATAIG.V Alış Planı:**\n   - Toplam maliyet: 0.52 TL * 229 adet =",
+  "yerel_ai_analizi": "Kural Tabanlı Analiz: Kademeler sabit. 0.58 alış ve 0.61 satış kademeleri disiplinle korunuyor. (Yerel AI gecikmesi: timed out)",
   "eylem_plani": {
     "1_adim": "Saat 09:40-09:45 seans açılışında 150 TYACX.V için ₺0,61 kâr satışını tahtaya koymak.",
     "2_adim": "Kasadaki ₺225,10 nakdin ₺87,00 lirasını ₺0,5800 dip alış kademesine bağlamak.",

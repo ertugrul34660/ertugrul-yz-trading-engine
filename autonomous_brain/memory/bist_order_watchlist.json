@@ -9,7 +9,7 @@
       "price": 0.54,
       "target_sell_price": 0.55,
       "status": "WAITING_FILL",
-      "created_at": "2026-11-28T20:03:57.774769"
+      "created_at": "2026-11-29T14:20:01.138920"
     },
     {
       "id": "ATAIG_HOLD",
@@ -20,8 +20,8 @@
       "cost": 0.52,
       "target_sell_price": 0.55,
       "status": "HOLDING_NO_LOSS",
-      "created_at": "2026-11-28T20:03:57.774779"
+      "created_at": "2026-11-29T14:20:01.138930"
     }
   ],
-  "last_updated": "2026-11-28T20:03:57.774781"
+  "last_updated": "2026-11-29T14:20:01.138931"
 }

@@ -1,5 +1,5 @@
 # 🏛️ Ertuğrul YZ Holding • Yatırım Fırsatları Bülteni
-*Tarih: 2026-11-28 20:04:02 | Kaynak: İnternet, Canlı Borsa & Kripto Akışı*
+*Tarih: 2026-11-29 14:20:04 | Kaynak: İnternet, Canlı Borsa & Kripto Akışı*
 
 ---
 
@@ -8,7 +8,7 @@
 | :--- | :--- | :---: | :---: | :--- |
 | **Hızlı Scalp** | `IVIJI.V` (BIST 30 Varantı) | **+%3,85 / Tur** | Düşük | 300 Lot @ 0,26 Alış Tahtada |
 | **Toparlanma** | `TYACX.V` (THYAO Varantı) | **+%8 - %12** | Düşük | 0,58 - 0,59 Kâr Satışında |
-| **Kripto Momentum** | USDCUSDT | Gün İçi Salınım | Orta | Kripto Motoru Tarafından İzleniyor |
+| **Kripto Momentum** | BTCUSDT | Gün İçi Salınım | Orta | Kripto Motoru Tarafından İzleniyor |
 
 ---
 

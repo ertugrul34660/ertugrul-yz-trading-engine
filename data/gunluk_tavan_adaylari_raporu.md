@@ -1,5 +1,5 @@
 # 🚀 ERTUĞRUL YZ • TAVAN YAPACAK HİSSE AVCISI (SABAH BÜLTENİ)
-**Tarih / Saat:** 2026-11-28 20:06:49  
+**Tarih / Saat:** 2026-11-29 14:21:45  
 **Ajan:** Ertuğrul YZ • Tavan Yapacak Hisse Avcısı (1.0_QUANT_HUNTER)  
 **Piyasa Durumu:** Son 10 günün tavan ve taban hisse formasyonları incelendi, kurallar pekiştirildi.
 
