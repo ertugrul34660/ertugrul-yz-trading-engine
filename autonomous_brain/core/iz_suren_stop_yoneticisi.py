@@ -188,5 +188,7 @@ if __name__ == "__main__":
     engine = ATRTrailingStopEngine()
     log("ATR-14 Tabanlı Dinamik İz Süren Stop Motoru Aktif Edildi.")
     for sym, p in engine.positions.items():
-        stop, dist, pct = engine.calculate_atr_stop(p['zirve_fiyat'], p['atr_14'], p['k_carpani'])
-        log(f"{sym}: Zirve: {p['zirve_fiyat']} TL | ATR: {p['atr_14']} TL (k={p['k_carpani']}) ➡️ Stop: {p['aktif_stop_seviyesi']} TL (Mesafe: {dist} TL, %{pct})")
+        atr = p.get('atr_14', 0.02 if not 'SOL' in sym else 50.0)
+        k = p.get('k_carpani', 1.5)
+        stop, dist, pct = engine.calculate_atr_stop(p['zirve_fiyat'], atr, k)
+        log(f"{sym}: Zirve: {p['zirve_fiyat']} TL | ATR: {atr} TL (k={k}) ➡️ Stop: {p['aktif_stop_seviyesi']} TL (Mesafe: {dist} TL, %{pct})")
