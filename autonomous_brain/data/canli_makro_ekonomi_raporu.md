@@ -4,7 +4,7 @@
 ---
 
 # 🌍 Ertuğrul • Türkiye & Dünya Makro Ekonomi Takvimi Raporu
-> **Son Güncelleme:** 2026-11-29 14:42:30  
+> **Son Güncelleme:** 2026-11-29 14:49:30  
 > **Nöbetçi Ajan:** Macro Calendar Sentinel Daemon (7/24 Aktif)
 
 ## 📌 Bu Ayın ve Gelecek Haftanın En Kritik Makro Göstergeleri

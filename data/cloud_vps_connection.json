@@ -1,7 +1,7 @@
 {
   "agent_name": "7/24 Bulut ve Hafıza Baş Muhafızı",
   "status": "ONLINE_ACTIVE_24_7",
-  "last_heartbeat": "2026-11-29T14:43:00.725294",
+  "last_heartbeat": "2026-11-29T14:50:00.745088",
   "vps_sync_mode": "EDGE_SERVERLESS_PERSISTENT",
   "memory_guard": "ACTIVE",
   "monitored_agents": [

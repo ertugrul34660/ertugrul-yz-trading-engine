@@ -1,0 +1,30 @@
+{
+  "son_kalp_atisi": "2026-11-29 14:50:10",
+  "gorevli_ajan": "Ertuğrul YZ Haftalık İcra Direktörü",
+  "hedef_plan": "10.000 Senaryo Monte Carlo Planı (Kazanma Olasılığı: %82.5)",
+  "aktif_asamalar": {
+    "09:15": "Sabah Otonom Teftiş ve Zeka Güncellemesi",
+    "09:35": "Midas Tavan/Taban Limit Kontrolü",
+    "10:00": "TÜİK GSYH Büyüme Verisi Karşılama ve Ralli İcrası",
+    "Surekli": "Wilder ATR-14 İz Süren Stop ile Kâr Kitleme",
+    "Kripto": "SOL/TL ₺3.750+ Tepe Kâr Realizasyonu"
+  },
+  "tetik_bekleyen_hedefler": [
+    {
+      "sembol": "ATAIG.V",
+      "hedef": "0,56 - 0,60 TL Kâr Realizasyonu"
+    },
+    {
+      "sembol": "IVIJI.V",
+      "hedef": "0,22 - 0,24 TL Kâr Alma"
+    },
+    {
+      "sembol": "GAADQ.V",
+      "hedef": "0,22 - 0,25 TL Kâr Alma"
+    },
+    {
+      "sembol": "SOL/TL",
+      "hedef": "₺3.750 - ₺4.000 TL Kâr Alma"
+    }
+  ]
+}

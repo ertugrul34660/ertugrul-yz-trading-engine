@@ -1,6 +1,6 @@
 {
   "initial_capital_usd": 1000.0,
-  "cash_usd": 478.87872343756084,
+  "cash_usd": 478.8779091298004,
   "positions": {
     "PAXGUSDT": {
       "entry_price": 3632.0,
@@ -17,11 +17,11 @@
       "opened_at": "2026-11-28 14:01:02"
     },
     "BNBUSDT": {
-      "entry_price": 544.26,
-      "quantity": 0.29299712436098146,
-      "total_cost": 159.6262411458536,
+      "entry_price": 544.22,
+      "quantity": 0.2930181612954752,
+      "total_cost": 159.62596970993346,
       "signal": "OVERSOLD_BOUNCE_BUY",
-      "opened_at": "2026-11-29 14:20:07"
+      "opened_at": "2026-11-29 14:20:10"
     }
   },
   "trade_history": [
@@ -299,16 +299,16 @@
       "symbol": "ETHUSDT",
       "type": "SELL",
       "entry_price": 1663.69,
-      "exit_price": 1626.61,
+      "exit_price": 1626.6,
       "quantity": 0.10868305110647408,
       "pnl_usd": -4.39,
       "pnl_pct": -2.23,
-      "closed_at": "2026-11-29 14:20:07"
+      "closed_at": "2026-11-29 14:20:10"
     }
   ],
   "total_trades": 28,
   "winning_trades": 13,
-  "total_realized_pnl_usd": -46.494029765177686,
+  "total_realized_pnl_usd": -46.49511550885825,
   "win_rate_pct": 46.4,
-  "last_updated": "2026-11-29 14:43:08"
+  "last_updated": "2026-11-29 14:50:22"
 }
