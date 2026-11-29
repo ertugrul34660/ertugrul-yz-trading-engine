@@ -1,5 +1,5 @@
 # 🏛️ Ertuğrul YZ Holding • Yatırım Fırsatları Bülteni
-*Tarih: 2026-11-29 14:20:04 | Kaynak: İnternet, Canlı Borsa & Kripto Akışı*
+*Tarih: 2026-11-29 14:25:09 | Kaynak: İnternet, Canlı Borsa & Kripto Akışı*
 
 ---
 

@@ -1,5 +1,5 @@
 # 🚀 Ertuğrul YZ • Yükseliş Adayı Hisseler & Öğrenme Raporu
-*Tarih: 2026-11-29 14:20:00 | Ajan Durumu: Kendini Sürekli Eğiten Kuantitatif Zeka*
+*Tarih: 2026-11-29 14:25:00 | Ajan Durumu: Kendini Sürekli Eğiten Kuantitatif Zeka*
 
 ---
 
@@ -14,8 +14,8 @@
 ---
 
 ### 🧠 2. Ajanın Kendini Geliştirme (Reinforcement Learning) Karnesi
-- **Toplam Öğrenme Adımı:** 496 döngü
-- **Model Tahmin Başarı Oranı:** **%50.0** (248 Başarılı / 496 Toplam)
+- **Toplam Öğrenme Adımı:** 500 döngü
+- **Model Tahmin Başarı Oranı:** **%50.0** (250 Başarılı / 500 Toplam)
 - **Mevcut İndikatör Ağırlıkları (Optimize Edilmiş):**
   - Hacim Kırılımı Ağırlığı: **35.0**
   - Trend / SMA20 Ağırlığı: **35.0**
