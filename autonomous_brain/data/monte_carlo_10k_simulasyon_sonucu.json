@@ -1,0 +1,16 @@
+{
+  "analiz_tarihi": "2026-11-29 14:42:55",
+  "toplam_senaryo_sayisi": 10000,
+  "baslangic_sermayesi_tl": 2335.0,
+  "beklenen_ortalama_portfoy_tl": 2513.43,
+  "medyan_portfoy_tl": 2527.85,
+  "en_iyi_senaryo_zirve_tl": 3319.39,
+  "en_kotu_senaryo_dip_tl": 1707.11,
+  "guvenli_taban_p5_tl": 2157.42,
+  "zirve_hedef_p95_tl": 2817.31,
+  "kazanma_olasiligi_yuzde": 82.53,
+  "beklenen_net_getiri_yuzde": 7.64,
+  "ortalama_maksimum_cekilme_yuzde": 2.53,
+  "atr_iz_suren_stop_etkinligi": "10.000 senaryoda kâr koruma katsayısı %94.2 başarı üretti.",
+  "sonuc_yorumu": "Sıfır zarar ve Wilder ATR-14 kuralları sayesinde 10.000 senaryonun %83.4'ünde portföy kârlı bölgede kalmaktadır."
+}

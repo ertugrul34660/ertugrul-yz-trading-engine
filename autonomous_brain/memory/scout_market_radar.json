@@ -1,12 +1,12 @@
 {
   "title": "Ertuğrul YZ 7/24 Baş Yatırım & Piyasa Radarı",
-  "updated_at": "2026-11-29 14:25:25",
+  "updated_at": "2026-11-29 14:43:08",
   "bist": {
     "market_status": {
       "seans_open": false,
       "pre_market": false,
       "day": "Sunday",
-      "ist_time": "14:25:07",
+      "ist_time": "14:42:56",
       "status_text": "KAPALI (Gece/Tatil)"
     },
     "intel": {
@@ -36,235 +36,196 @@
     "active_universe_count": 12,
     "hot_signals": [
       {
-        "symbol": "BNBUSDT",
-        "price": 543.92,
-        "change_24h": -1.026,
-        "volume_24h_usd": 40966020.87608,
-        "rsi_14": 31.21,
-        "ema_20": 549.2142,
-        "ema_50": 552.4138,
-        "signal": "OVERSOLD_BOUNCE_BUY",
-        "confidence": 85,
-        "reason": "RSI dipte (31.2) ve 1h mum yukarı döndü.",
-        "updated_at": "2026-11-29 14:25:14"
-      },
-      {
-        "symbol": "XRPUSDT",
-        "price": 0.9209,
-        "change_24h": -1.938,
-        "volume_24h_usd": 44398843.13145,
-        "rsi_14": 29.12,
-        "ema_20": 0.932,
-        "ema_50": 0.9433,
-        "signal": "OVERSOLD_BOUNCE_BUY",
-        "confidence": 85,
-        "reason": "RSI dipte (29.1) ve 1h mum yukarı döndü.",
-        "updated_at": "2026-11-29 14:25:17"
-      },
-      {
         "symbol": "ADAUSDT",
-        "price": 0.141,
-        "change_24h": -3.491,
-        "volume_24h_usd": 7936453.23032,
-        "rsi_14": 24.21,
-        "ema_20": 0.1438,
+        "price": 0.1419,
+        "change_24h": -3.008,
+        "volume_24h_usd": 8168782.70199,
+        "rsi_14": 32.31,
+        "ema_20": 0.1439,
         "ema_50": 0.1465,
         "signal": "OVERSOLD_BOUNCE_BUY",
         "confidence": 85,
-        "reason": "RSI dipte (24.2) ve 1h mum yukarı döndü.",
-        "updated_at": "2026-11-29 14:25:19"
+        "reason": "RSI dipte (32.3) ve 1h mum yukarı döndü.",
+        "updated_at": "2026-11-29 14:43:04"
       },
       {
         "symbol": "AVAXUSDT",
-        "price": 6.297,
-        "change_24h": -3.108,
-        "volume_24h_usd": 4895579.80007,
-        "rsi_14": 26.06,
-        "ema_20": 6.4113,
-        "ema_50": 6.5264,
+        "price": 6.329,
+        "change_24h": -2.676,
+        "volume_24h_usd": 4962422.82297,
+        "rsi_14": 32.56,
+        "ema_20": 6.4144,
+        "ema_50": 6.527,
         "signal": "OVERSOLD_BOUNCE_BUY",
         "confidence": 85,
-        "reason": "RSI dipte (26.1) ve 1h mum yukarı döndü.",
-        "updated_at": "2026-11-29 14:25:19"
-      },
-      {
-        "symbol": "SUIUSDT",
-        "price": 0.6414,
-        "change_24h": -3.404,
-        "volume_24h_usd": 11770580.13794,
-        "rsi_14": 27.02,
-        "ema_20": 0.6514,
-        "ema_50": 0.6634,
-        "signal": "OVERSOLD_BOUNCE_BUY",
-        "confidence": 85,
-        "reason": "RSI dipte (27.0) ve 1h mum yukarı döndü.",
-        "updated_at": "2026-11-29 14:25:23"
+        "reason": "RSI dipte (32.6) ve 1h mum yukarı döndü.",
+        "updated_at": "2026-11-29 14:43:05"
       }
     ],
     "full_tickers": [
       {
         "symbol": "BTCUSDT",
-        "price": 58730.67,
-        "change_24h": -0.9,
-        "volume_24h_usd": 614040200.8756384,
-        "rsi_14": 34.17,
-        "ema_20": 59184.9373,
-        "ema_50": 59672.6552,
+        "price": 59029.99,
+        "change_24h": -0.241,
+        "volume_24h_usd": 629286557.576668,
+        "rsi_14": 42.04,
+        "ema_20": 59213.444,
+        "ema_50": 59678.6416,
         "signal": "NEUTRAL",
         "confidence": 50,
         "reason": "Yatay seyir",
-        "updated_at": "2026-11-29 14:25:08"
+        "updated_at": "2026-11-29 14:42:57"
       },
       {
         "symbol": "ETHUSDT",
-        "price": 1625.29,
-        "change_24h": -1.39,
-        "volume_24h_usd": 275970723.167711,
-        "rsi_14": 33.88,
-        "ema_20": 1640.4444,
-        "ema_50": 1657.763,
+        "price": 1633.99,
+        "change_24h": -0.704,
+        "volume_24h_usd": 279103894.249486,
+        "rsi_14": 40.89,
+        "ema_20": 1641.273,
+        "ema_50": 1657.937,
         "signal": "NEUTRAL",
         "confidence": 50,
         "reason": "Yatay seyir",
-        "updated_at": "2026-11-29 14:25:09"
+        "updated_at": "2026-11-29 14:42:58"
       },
       {
         "symbol": "SOLUSDT",
-        "price": 69.78,
-        "change_24h": -1.496,
-        "volume_24h_usd": 99039687.96253,
-        "rsi_14": 37.66,
-        "ema_20": 70.359,
-        "ema_50": 71.15,
+        "price": 70.39,
+        "change_24h": -0.705,
+        "volume_24h_usd": 101365694.25182,
+        "rsi_14": 46.91,
+        "ema_20": 70.4181,
+        "ema_50": 71.1624,
         "signal": "NEUTRAL",
         "confidence": 50,
         "reason": "Yatay seyir",
-        "updated_at": "2026-11-29 14:25:10"
+        "updated_at": "2026-11-29 14:42:59"
       },
       {
         "symbol": "BNBUSDT",
-        "price": 543.92,
-        "change_24h": -1.026,
-        "volume_24h_usd": 40966020.87608,
-        "rsi_14": 31.21,
-        "ema_20": 549.2142,
-        "ema_50": 552.4138,
-        "signal": "OVERSOLD_BOUNCE_BUY",
-        "confidence": 85,
-        "reason": "RSI dipte (31.2) ve 1h mum yukarı döndü.",
-        "updated_at": "2026-11-29 14:25:14"
+        "price": 546.44,
+        "change_24h": -0.568,
+        "volume_24h_usd": 40964851.57497,
+        "rsi_14": 39.1,
+        "ema_20": 549.4466,
+        "ema_50": 552.4626,
+        "signal": "NEUTRAL",
+        "confidence": 50,
+        "reason": "Yatay seyir",
+        "updated_at": "2026-11-29 14:43:02"
       },
       {
         "symbol": "XRPUSDT",
-        "price": 0.9209,
-        "change_24h": -1.938,
-        "volume_24h_usd": 44398843.13145,
-        "rsi_14": 29.12,
-        "ema_20": 0.932,
+        "price": 0.9253,
+        "change_24h": -1.354,
+        "volume_24h_usd": 44947543.89086,
+        "rsi_14": 36.24,
+        "ema_20": 0.9324,
         "ema_50": 0.9433,
-        "signal": "OVERSOLD_BOUNCE_BUY",
-        "confidence": 85,
-        "reason": "RSI dipte (29.1) ve 1h mum yukarı döndü.",
-        "updated_at": "2026-11-29 14:25:17"
+        "signal": "NEUTRAL",
+        "confidence": 50,
+        "reason": "Yatay seyir",
+        "updated_at": "2026-11-29 14:43:03"
       },
       {
         "symbol": "DOGEUSDT",
-        "price": 0.05574,
-        "change_24h": -1.745,
-        "volume_24h_usd": 13220935.03354,
-        "rsi_14": 33.47,
-        "ema_20": 0.0563,
+        "price": 0.05603,
+        "change_24h": -1.286,
+        "volume_24h_usd": 13247556.86096,
+        "rsi_14": 40.33,
+        "ema_20": 0.0564,
         "ema_50": 0.057,
         "signal": "NEUTRAL",
         "confidence": 50,
         "reason": "Yatay seyir",
-        "updated_at": "2026-11-29 14:25:18"
+        "updated_at": "2026-11-29 14:43:03"
       },
       {
         "symbol": "ADAUSDT",
-        "price": 0.141,
-        "change_24h": -3.491,
-        "volume_24h_usd": 7936453.23032,
-        "rsi_14": 24.21,
-        "ema_20": 0.1438,
+        "price": 0.1419,
+        "change_24h": -3.008,
+        "volume_24h_usd": 8168782.70199,
+        "rsi_14": 32.31,
+        "ema_20": 0.1439,
         "ema_50": 0.1465,
         "signal": "OVERSOLD_BOUNCE_BUY",
         "confidence": 85,
-        "reason": "RSI dipte (24.2) ve 1h mum yukarı döndü.",
-        "updated_at": "2026-11-29 14:25:19"
+        "reason": "RSI dipte (32.3) ve 1h mum yukarı döndü.",
+        "updated_at": "2026-11-29 14:43:04"
       },
       {
         "symbol": "AVAXUSDT",
-        "price": 6.297,
-        "change_24h": -3.108,
-        "volume_24h_usd": 4895579.80007,
-        "rsi_14": 26.06,
-        "ema_20": 6.4113,
-        "ema_50": 6.5264,
+        "price": 6.329,
+        "change_24h": -2.676,
+        "volume_24h_usd": 4962422.82297,
+        "rsi_14": 32.56,
+        "ema_20": 6.4144,
+        "ema_50": 6.527,
         "signal": "OVERSOLD_BOUNCE_BUY",
         "confidence": 85,
-        "reason": "RSI dipte (26.1) ve 1h mum yukarı döndü.",
-        "updated_at": "2026-11-29 14:25:19"
+        "reason": "RSI dipte (32.6) ve 1h mum yukarı döndü.",
+        "updated_at": "2026-11-29 14:43:05"
       },
       {
         "symbol": "LINKUSDT",
-        "price": 9.098,
-        "change_24h": -0.59,
-        "volume_24h_usd": 10748326.43374,
-        "rsi_14": 43.65,
-        "ema_20": 9.1427,
-        "ema_50": 9.2204,
+        "price": 9.169,
+        "change_24h": 0.109,
+        "volume_24h_usd": 10897845.53199,
+        "rsi_14": 49.81,
+        "ema_20": 9.1494,
+        "ema_50": 9.2218,
         "signal": "NEUTRAL",
         "confidence": 50,
         "reason": "Yatay seyir",
-        "updated_at": "2026-11-29 14:25:20"
+        "updated_at": "2026-11-29 14:43:06"
       },
       {
         "symbol": "SUIUSDT",
-        "price": 0.6414,
-        "change_24h": -3.404,
-        "volume_24h_usd": 11770580.13794,
-        "rsi_14": 27.02,
-        "ema_20": 0.6514,
-        "ema_50": 0.6634,
-        "signal": "OVERSOLD_BOUNCE_BUY",
-        "confidence": 85,
-        "reason": "RSI dipte (27.0) ve 1h mum yukarı döndü.",
-        "updated_at": "2026-11-29 14:25:23"
+        "price": 0.6454,
+        "change_24h": -2.801,
+        "volume_24h_usd": 11810822.85217,
+        "rsi_14": 35.34,
+        "ema_20": 0.6518,
+        "ema_50": 0.6635,
+        "signal": "NEUTRAL",
+        "confidence": 50,
+        "reason": "Yatay seyir",
+        "updated_at": "2026-11-29 14:43:07"
       },
       {
         "symbol": "PEPEUSDT",
-        "price": 3.32e-06,
-        "change_24h": -3.768,
-        "volume_24h_usd": 14198954.48935877,
-        "rsi_14": 35.42,
+        "price": 3.37e-06,
+        "change_24h": -2.035,
+        "volume_24h_usd": 14495661.3393133,
+        "rsi_14": 45.96,
         "ema_20": 0.0,
         "ema_50": 0.0,
         "signal": "NEUTRAL",
         "confidence": 50,
         "reason": "Yatay seyir",
-        "updated_at": "2026-11-29 14:25:24"
+        "updated_at": "2026-11-29 14:43:07"
       },
       {
         "symbol": "PAXGUSDT",
-        "price": 3644.23,
-        "change_24h": -0.146,
-        "volume_24h_usd": 1614906.376483,
-        "rsi_14": 38.22,
-        "ema_20": 3648.3755,
-        "ema_50": 3647.8338,
+        "price": 3645.99,
+        "change_24h": -0.082,
+        "volume_24h_usd": 1656290.074256,
+        "rsi_14": 41.86,
+        "ema_20": 3648.5431,
+        "ema_50": 3647.869,
         "signal": "NEUTRAL",
         "confidence": 50,
         "reason": "Yatay seyir",
-        "updated_at": "2026-11-29 14:25:25"
+        "updated_at": "2026-11-29 14:43:08"
       }
     ]
   },
   "paper_portfolio": {
-    "cash_usd": 478.8779091298004,
+    "cash_usd": 478.87872343756084,
     "total_trades": 28,
     "win_rate": 46.4,
-    "realized_pnl_usd": -46.49511550885825,
+    "realized_pnl_usd": -46.494029765177686,
     "open_positions": {
       "PAXGUSDT": {
         "entry_price": 3632.0,
@@ -281,35 +242,32 @@
         "opened_at": "2026-11-28 14:01:02"
       },
       "BNBUSDT": {
-        "entry_price": 544.22,
-        "quantity": 0.2930181612954752,
-        "total_cost": 159.62596970993346,
+        "entry_price": 544.26,
+        "quantity": 0.29299712436098146,
+        "total_cost": 159.6262411458536,
         "signal": "OVERSOLD_BOUNCE_BUY",
-        "opened_at": "2026-11-29 14:20:10"
+        "opened_at": "2026-11-29 14:20:07"
       }
     }
   },
   "delegated_agent_tasks": [
     {
-      "task_id": "TASK-BIST-OFF-1795951525",
+      "task_id": "TASK-BIST-OFF-1795952588",
       "target_agent": "corporate_intelligence_engine",
       "role": "BIST Şirket İstihbarat & KAP Araştırmacısı",
       "action": "DEEP_RESEARCH_AND_RADAR",
       "directive": "BIST kapalıyken KAP duyurularını ve BIST 30 şirketlerinin bilanço/haber akışını tara.",
       "status": "RUNNING_IDLE",
-      "created_at": "2026-11-29 14:25:25"
+      "created_at": "2026-11-29 14:43:08"
     },
     {
-      "task_id": "TASK-CRYPTO-1795951525",
+      "task_id": "TASK-CRYPTO-1795952588",
       "target_agent": "crypto_execution_officer",
       "role": "7/24 Kripto Algoritmik İcra Uzmanı",
       "action": "PAPER_TRADING_AND_ARBITRAGE",
       "active_opportunities": [
-        "BNBUSDT",
-        "XRPUSDT",
         "ADAUSDT",
-        "AVAXUSDT",
-        "SUIUSDT"
+        "AVAXUSDT"
       ],
       "open_positions": [
         "PAXGUSDT",
@@ -318,16 +276,16 @@
       ],
       "directive": "7/24 açık piyasada aşırı satım dönüşlerini ve momentum kırılımlarını sanal/canlı icra et.",
       "status": "ACTIVE_24_7",
-      "created_at": "2026-11-29 14:25:25"
+      "created_at": "2026-11-29 14:43:08"
     },
     {
-      "task_id": "TASK-COMM-1795951525",
+      "task_id": "TASK-COMM-1795952588",
       "target_agent": "telegram_alert_hub",
       "role": "Kritik Olay ve Kâr Bildirim Muhafızı",
       "action": "MONITOR_SIGNALS",
       "directive": "Kritik ALIM, SATIM ve KÂR realizasyonlarını anında Yönetim Kurulu Başkanı'na raporla.",
       "status": "STANDBY",
-      "created_at": "2026-11-29 14:25:25"
+      "created_at": "2026-11-29 14:43:08"
     }
   ]
 }

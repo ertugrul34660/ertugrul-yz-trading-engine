@@ -1,28 +1,25 @@
 {
   "director": "Chief Investment & Research Scout Agent (investment-scout-director)",
-  "updated_at": "2026-11-29 14:25:25",
+  "updated_at": "2026-11-29 14:43:08",
   "active_tasks_count": 3,
   "tasks": [
     {
-      "task_id": "TASK-BIST-OFF-1795951525",
+      "task_id": "TASK-BIST-OFF-1795952588",
       "target_agent": "corporate_intelligence_engine",
       "role": "BIST Şirket İstihbarat & KAP Araştırmacısı",
       "action": "DEEP_RESEARCH_AND_RADAR",
       "directive": "BIST kapalıyken KAP duyurularını ve BIST 30 şirketlerinin bilanço/haber akışını tara.",
       "status": "RUNNING_IDLE",
-      "created_at": "2026-11-29 14:25:25"
+      "created_at": "2026-11-29 14:43:08"
     },
     {
-      "task_id": "TASK-CRYPTO-1795951525",
+      "task_id": "TASK-CRYPTO-1795952588",
       "target_agent": "crypto_execution_officer",
       "role": "7/24 Kripto Algoritmik İcra Uzmanı",
       "action": "PAPER_TRADING_AND_ARBITRAGE",
       "active_opportunities": [
-        "BNBUSDT",
-        "XRPUSDT",
         "ADAUSDT",
-        "AVAXUSDT",
-        "SUIUSDT"
+        "AVAXUSDT"
       ],
       "open_positions": [
         "PAXGUSDT",
@@ -31,16 +28,16 @@
       ],
       "directive": "7/24 açık piyasada aşırı satım dönüşlerini ve momentum kırılımlarını sanal/canlı icra et.",
       "status": "ACTIVE_24_7",
-      "created_at": "2026-11-29 14:25:25"
+      "created_at": "2026-11-29 14:43:08"
     },
     {
-      "task_id": "TASK-COMM-1795951525",
+      "task_id": "TASK-COMM-1795952588",
       "target_agent": "telegram_alert_hub",
       "role": "Kritik Olay ve Kâr Bildirim Muhafızı",
       "action": "MONITOR_SIGNALS",
       "directive": "Kritik ALIM, SATIM ve KÂR realizasyonlarını anında Yönetim Kurulu Başkanı'na raporla.",
       "status": "STANDBY",
-      "created_at": "2026-11-29 14:25:25"
+      "created_at": "2026-11-29 14:43:08"
     }
   ]
 }

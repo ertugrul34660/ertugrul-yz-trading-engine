@@ -1,5 +1,5 @@
 {
-  "tarih": "2026-11-29 14:25:00",
+  "tarih": "2026-11-29 14:40:00",
   "top_candidates": [
     {
       "sembol": "THYAO",
@@ -72,10 +72,18 @@
     "rsi_dip_donusu": 10.0,
     "para_girisi_kurumsal": 25.0,
     "deger_rasyosu_iskonto": 15.0,
-    "toplam_ogrenme_adimi": 500,
-    "basarili_tahminler": 250,
-    "toplam_tahminler": 500,
+    "toplam_ogrenme_adimi": 508,
+    "basarili_tahminler": 254,
+    "toplam_tahminler": 508,
     "ogrenilen_dersler": [
+      "THYAO tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
+      "KCHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
+      "AKBNK tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
+      "SAHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
+      "THYAO tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
+      "KCHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
+      "AKBNK tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
+      "SAHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
       "THYAO tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
       "KCHOL yatay kaldı. RSI dip dönüş ağırlığı optimize edildi (-0.2).",
       "AKBNK tahmini BAŞARILI oldu. Hacim ve Trend ağırlıkları ödüllendirildi (+0.3).",
