@@ -1,0 +1,46 @@
+{
+  "kontrol_tarihi": "2026-11-29 14:24:18",
+  "yarin_tarihi": "2026-11-30",
+  "yarin_olay_var_mi": true,
+  "yarin_olay_sayisi": 1,
+  "yarin_olaylar": [
+    {
+      "tarih": "2026-11-30",
+      "ulke": "TR",
+      "olay": "TÜİK 2026 3. Çeyrek GSYH (Büyüme) Verisi",
+      "saat": "10:00",
+      "etki": "YÜKSEK (3 Yıldız)",
+      "onemi": "Türkiye ekonomisinin büyüme hızını gösterir; sanayi ve holding hisselerine doğrudan etki eder.",
+      "strateji": "Büyüme güçlü gelirse BIST 100 11.000 üzerinde ivmelenir; IVIJI.V ve TYACX.V kâr alımına yaklaşır."
+    }
+  ],
+  "yaklasan_diger_olaylar": [
+    {
+      "tarih": "2026-12-03",
+      "ulke": "TR",
+      "olay": "TÜİK Kasım Ayı TÜFE (Enflasyon) Verisi",
+      "saat": "10:00",
+      "etki": "KRİTİK (3 Yıldız)",
+      "onemi": "TCMB faiz indirimi beklentilerini ve piyasa yönünü tayin eder.",
+      "strateji": "Beklenti altı enflasyonda banka varantlarımızda (GAADQ.V) ralli atağı beklenir."
+    },
+    {
+      "tarih": "2026-12-04",
+      "ulke": "US",
+      "olay": "ABD Tarım Dışı İstihdam (NFP) ve İşsizlik Oranı",
+      "saat": "16:30",
+      "etki": "KRİTİK (3 Yıldız)",
+      "onemi": "FED faiz kararı öncesi küresel risk iştahını ve kripto piyasasını belirler.",
+      "strateji": "Kripto SOL ve BTC pozisyonlarında ATR stopları sıkılaştırılır."
+    },
+    {
+      "tarih": "2026-12-10",
+      "ulke": "US",
+      "olay": "FED FOMC Faiz Kararı & Powell Açıklaması",
+      "saat": "22:00",
+      "etki": "MAKSİMUM (3 Yıldız)",
+      "onemi": "Küresel dolar likiditesi ve kripto için yılın ana yönü.",
+      "strateji": "Karar öncesi kârlar realize edilir veya nakit tamponu artırılır."
+    }
+  ]
+}
