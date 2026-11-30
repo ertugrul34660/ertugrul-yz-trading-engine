@@ -1,5 +1,5 @@
 # 🏛️ Ertuğrul YZ Holding • Yatırım Fırsatları Bülteni
-*Tarih: 2026-11-29 14:45:35 | Kaynak: İnternet, Canlı Borsa & Kripto Akışı*
+*Tarih: 2026-11-30 16:07:56 | Kaynak: İnternet, Canlı Borsa & Kripto Akışı*
 
 ---
 
@@ -8,14 +8,45 @@
 | :--- | :--- | :---: | :---: | :--- |
 | **Hızlı Scalp** | `IVIJI.V` (BIST 30 Varantı) | **+%3,85 / Tur** | Düşük | 300 Lot @ 0,26 Alış Tahtada |
 | **Toparlanma** | `TYACX.V` (THYAO Varantı) | **+%8 - %12** | Düşük | 0,58 - 0,59 Kâr Satışında |
-| **Kripto Momentum** | BTCUSDT | Gün İçi Salınım | Orta | Kripto Motoru Tarafından İzleniyor |
+| **Kripto Momentum** | USDCUSDT | Gün İçi Salınım | Orta | Kripto Motoru Tarafından İzleniyor |
 
 ---
 
 ### 🧠 2. Baş Stratejist Yapay Zeka Değerlendirmesi
-1. BIST 30 Endeks Varantı (IVIJI.V): 1 kuruş makas ile %3,85 anlık scalp potansiyeli en yüksek fırsattır.
-2. THYAO (TYACX.V): 325 TL ana destekten toparlanma evresinde 0,58-0,59 kâr hedefi günceldir.
-3. Kripto: BTC ve SOL hacim liderliğinde aşırı satım tepkisi takip edilmelidir.
+### 1. En Yüksek Likidite ve Hızlı Scalp Potansiyeli
+
+**Teknik Analiz:**
+
+İzlenen varantlar arasında "IVIJI.V" ve "TYACX.V" için teknik sonuçlar belirtilmiştir.
+
+- **IVIJI.V:** 
+  - **Likidite:** 3.85%
+  - **Hızlı Scalp Potansiyeli:** Bu varant, yüksek likidiyetli bir scalping algoritmasıdır. En yüksek likidite ve hızlı scalping potansiyeli ile, yatay seyirlerde en fazla kazanç elde edilebilir.
+
+- **TYACX.V:**
+  - **Likidite:** 1 kurus
+  - **Hızlı Scalp Potansiyeli:** Bu varant, 1 kuruslik likidite ve hızlı scalping potansiyeli ile, yatay seyirlerde en fazla kazanç elde edilebilir.
+
+### 2. Dip Destekten Toparlanma Adayları
+
+**Teknik Analiz:**
+
+İzlenen varantlar arasında "IVIJI.V" ve "TYACX.V" için dip destekten toparlanma adayları belirtilmiştir.
+
+- **IVIJI.V:** 
+  - **Dip Destek:** Bu varant, yüksek likidiyetli bir scalping algoritmasıdır. En yüksek likidite ve hızlı scalping potansiyeli ile, yatay seyirlerde en fazla kazanç elde edilebilir.
+
+- **TYACX.V:**
+  - **Dip Destek:** Bu varant, 1 kuruslik likidite ve hızlı scalping potansiyeli ile, yatay seyirlerde en fazla kazanç elde edilebilir.
+
+### 3. Stratejik Risk/Getiri Dengesi
+
+**Teknik Analiz:**
+
+İzlenen varantlar arasında "IVIJI.V" ve "TYACX.V" için stratejik risk/getiri Dengesi belirtilmiştir.
+
+- **IVIJI.V:** 
+  - **Risk/Getiri Dengesi:** Bu varant, yüksek likidiyetli bir scalping algoritmasıdır.
 
 ---
 *Bu bülten Otonom İnternet ve Piyasa Yatırım Fırsatları Avcısı tarafından otomatik olarak derlenmiştir.*

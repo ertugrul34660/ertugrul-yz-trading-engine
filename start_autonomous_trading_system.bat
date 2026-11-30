@@ -43,6 +43,14 @@ start /B "" pythonw "%CORE_DIR%\bist_continuous_research_and_order_sentinel.py"
 start /B "" pythonw "%CORE_DIR%\predictive_10_step_scenario_engine.py"
 start /B "" pythonw "%CORE_DIR%\autonomous_24_7_investment_scout.py"
 
+:: 8. Midas Atlas Dogrudan Canli Yayin ve SSE Koprusu (Direct Stream Bridge)
+echo [*] Midas Atlas Dogrudan Canli Yayin Koprusu baslatiliyor...
+start /B "" pythonw "%CORE_DIR%\midas_direct_stream_bridge.py"
+
+:: 9. Kalici Canli Veri Takip ve Kar Alarmi Ajani (Permanent Live Stream Sentinel)
+echo [*] Kalici Canli Veri Takip Ajani baslatiliyor...
+start /B "" pythonw "%CORE_DIR%\kalici_canli_veri_takip_ajani.py"
+
 echo.
 echo ===============================================================================
 echo [TAMAMLANDI] Tum otonom ajanlar ve nobetciler arka planda basariyla aktiflestirildi.

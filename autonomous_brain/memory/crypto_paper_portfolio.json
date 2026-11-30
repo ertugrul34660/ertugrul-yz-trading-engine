@@ -1,27 +1,27 @@
 {
   "initial_capital_usd": 1000.0,
-  "cash_usd": 478.8779091298004,
+  "cash_usd": 487.3552069284661,
   "positions": {
-    "PAXGUSDT": {
-      "entry_price": 3632.0,
-      "quantity": 0.04429360306425816,
-      "total_cost": 161.03540173111676,
+    "DOGEUSDT": {
+      "entry_price": 0.05808,
+      "quantity": 2569.0859303198868,
+      "total_cost": 149.36187270568473,
       "signal": "MOMENTUM_BREAKOUT_BUY",
-      "opened_at": "2026-11-27 20:56:25"
+      "opened_at": "2026-11-29 20:01:09"
     },
-    "BTCUSDT": {
-      "entry_price": 59250.58,
-      "quantity": 0.002595951606150871,
-      "total_cost": 153.96560392029096,
-      "signal": "OVERSOLD_BOUNCE_BUY",
-      "opened_at": "2026-11-28 14:01:02"
+    "PEPEUSDT": {
+      "entry_price": 3.52e-06,
+      "quantity": 43058775.39107914,
+      "total_cost": 151.71860798458317,
+      "signal": "MOMENTUM_BREAKOUT_BUY",
+      "opened_at": "2026-11-30 09:02:47"
     },
-    "BNBUSDT": {
-      "entry_price": 544.22,
-      "quantity": 0.2930181612954752,
-      "total_cost": 159.62596970993346,
-      "signal": "OVERSOLD_BOUNCE_BUY",
-      "opened_at": "2026-11-29 14:20:10"
+    "XRPUSDT": {
+      "entry_price": 0.9434,
+      "quantity": 172.0259528377986,
+      "total_cost": 162.45173564282203,
+      "signal": "MOMENTUM_BREAKOUT_BUY",
+      "opened_at": "2026-11-30 15:51:29"
     }
   },
   "trade_history": [
@@ -299,16 +299,66 @@
       "symbol": "ETHUSDT",
       "type": "SELL",
       "entry_price": 1663.69,
-      "exit_price": 1626.6,
+      "exit_price": 1626.61,
       "quantity": 0.10868305110647408,
       "pnl_usd": -4.39,
       "pnl_pct": -2.23,
-      "closed_at": "2026-11-29 14:20:10"
+      "closed_at": "2026-11-29 14:20:07"
+    },
+    {
+      "symbol": "BNBUSDT",
+      "type": "SELL",
+      "entry_price": 544.26,
+      "exit_price": 552.5,
+      "quantity": 0.29299712436098146,
+      "pnl_usd": 2.09,
+      "pnl_pct": 1.51,
+      "closed_at": "2026-11-29 17:32:25"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "type": "SELL",
+      "entry_price": 59250.58,
+      "exit_price": 60153.3,
+      "quantity": 0.002595951606150871,
+      "pnl_usd": 2.03,
+      "pnl_pct": 1.52,
+      "closed_at": "2026-11-29 17:42:15"
+    },
+    {
+      "symbol": "PAXGUSDT",
+      "type": "SELL",
+      "entry_price": 3632.0,
+      "exit_price": 3665.0,
+      "quantity": 0.04429360306425816,
+      "pnl_usd": 1.14,
+      "pnl_pct": 0.91,
+      "closed_at": "2026-11-29 21:18:48"
+    },
+    {
+      "symbol": "LINKUSDT",
+      "type": "SELL",
+      "entry_price": 9.294,
+      "exit_price": 9.106,
+      "quantity": 16.398996071525648,
+      "pnl_usd": -3.38,
+      "pnl_pct": -2.02,
+      "closed_at": "2026-11-30 09:02:47"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "type": "SELL",
+      "entry_price": 72.23,
+      "exit_price": 70.74,
+      "quantity": 2.7543958804371043,
+      "pnl_usd": -4.5,
+      "pnl_pct": -2.06,
+      "closed_at": "2026-11-30 15:08:35"
     }
   ],
-  "total_trades": 28,
-  "winning_trades": 13,
-  "total_realized_pnl_usd": -46.49511550885825,
-  "win_rate_pct": 46.4,
-  "last_updated": "2026-11-29 14:50:22"
+  "total_trades": 33,
+  "winning_trades": 16,
+  "total_realized_pnl_usd": -49.11257673844389,
+  "win_rate_pct": 48.5,
+  "last_updated": "2026-11-30 16:11:12"
 }

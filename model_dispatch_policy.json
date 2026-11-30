@@ -1,0 +1,41 @@
+{
+  "versiyon": "2.0.0",
+  "holding_anayasa_maddesi": "MADDE 8 - Her İşlemde Model ve Kota Stratejisti & Otomatik Sonraki Modele Geçiş Kuralı",
+  "doktrin": "View Usage Referanslı - Çabuk Biten / Süreli Üst Model Önceliği (Hakkımız Yanmasın)",
+  "atanan_stratejist": "model-ve-kota-stratejisti (1. Kat Karargah)",
+  "model_limiti_bitince_otomatik_gecis_kurali": {
+    "aktif": true,
+    "prensip": "Model kotası veya istek limiti dolduğunda SIFIR BEKLEME ile sıradaki modele otonom geçiş",
+    "otomatik_gecis_zinciri": [
+      "1. Claude 3.5 Sonnet / Claude 3 Opus",
+      "2. OpenAI o1 / OpenAI o3-mini / GPT-4o",
+      "3. Gemini 4 Carbon",
+      "4. Gemini 2.0 Pro",
+      "5. Gemini 2.5 Flash",
+      "6. Gemini Flash Lite",
+      "7. LM Studio Yerel Modeller (Port 1234: Qwen 2.5 Coder / Llama 3.1 8B / Phi-4)"
+    ],
+    "tetikleyiciler": [
+      "HTTP 429 Too Many Requests",
+      "Resource Exhausted / Quota Exceeded",
+      "Rate Limit Reached",
+      "Context Window Depleted"
+    ],
+    "baglam_koruma": "Aktif (İş sıfırlanmaz, kaldığı tam satırdan devam eder)",
+    "otonom_geri_donus": "Aktif (Üst modelin kotası açıldığı anda tekrar 1. sıraya döner)"
+  },
+  "model_secim_kurallari": {
+    "karmasik_ve_mimari_isler": "Claude 3.5 Sonnet / OpenAI o1 (Çabuk biten / süreli kotalar ilk sırada)",
+    "genel_gelistirme_ve_refactor": "Gemini 4 Carbon / Gemini 2.0 Pro",
+    "hizli_rutin_isler_ve_failover": "Gemini Flash (Yalnızca anlık limit dolduğunda geçici)",
+    "cevrildisi_ve_sinirsiz_guvence": "LM Studio Port 1234 (Qwen 2.5 Coder / Llama 3.1 8B)"
+  },
+  "otonom_kurallar": {
+    "islem_oncesi_kontrol": true,
+    "hakkimiz_yanmasin_protokolu": true,
+    "otomatik_failover": true,
+    "kota_acilinca_geri_donus": true
+  },
+  "proje_adi": "ertugrul-yz-alsat-botu",
+  "proje_dizini": "C:\\Users\\ertug\\.gemini\\antigravity\\scratch\\04-Finans-Borsa-ve-Ticaret\\ertugrul-yz-alsat-botu"
+}

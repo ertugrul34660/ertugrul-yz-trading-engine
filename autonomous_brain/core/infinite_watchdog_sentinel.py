@@ -33,7 +33,9 @@ TARGET_DAEMONS = [
     {"name": "macro_calendar_sentinel.py", "path": os.path.join(CORE_DIR, "macro_calendar_sentinel.py")},
     {"name": "early_warning_macro_sentinel.py", "path": os.path.join(CORE_DIR, "early_warning_macro_sentinel.py")},
     {"name": "weekly_execution_agent.py", "path": os.path.join(CORE_DIR, "weekly_execution_agent.py")},
-    {"name": "crypto_sentinel_daemon.py", "path": os.path.join(CORE_DIR, "crypto_sentinel_daemon.py")}
+    {"name": "crypto_sentinel_daemon.py", "path": os.path.join(CORE_DIR, "crypto_sentinel_daemon.py")},
+    {"name": "midas_direct_stream_bridge.py", "path": os.path.join(CORE_DIR, "midas_direct_stream_bridge.py")},
+    {"name": "kalici_canli_veri_takip_ajani.py", "path": os.path.join(CORE_DIR, "kalici_canli_veri_takip_ajani.py")}
 ]
 
 def log(msg):

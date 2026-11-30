@@ -1,16 +1,14 @@
 {
-  "analiz_tarihi": "2026-11-29 14:42:55",
-  "toplam_senaryo_sayisi": 10000,
-  "baslangic_sermayesi_tl": 2335.0,
-  "beklenen_ortalama_portfoy_tl": 2513.43,
-  "medyan_portfoy_tl": 2527.85,
-  "en_iyi_senaryo_zirve_tl": 3319.39,
-  "en_kotu_senaryo_dip_tl": 1707.11,
-  "guvenli_taban_p5_tl": 2157.42,
-  "zirve_hedef_p95_tl": 2817.31,
-  "kazanma_olasiligi_yuzde": 82.53,
-  "beklenen_net_getiri_yuzde": 7.64,
-  "ortalama_maksimum_cekilme_yuzde": 2.53,
-  "atr_iz_suren_stop_etkinligi": "10.000 senaryoda kâr koruma katsayısı %94.2 başarı üretti.",
-  "sonuc_yorumu": "Sıfır zarar ve Wilder ATR-14 kuralları sayesinde 10.000 senaryonun %83.4'ünde portföy kârlı bölgede kalmaktadır."
+  "tarih": "2026-11-30 10:22:13",
+  "senaryo_adedi": 10000,
+  "mevcut_portfoy_tl": 2289.08,
+  "mikro_scalp_038_kazanma_orani": 58.91,
+  "pasif_tutma_kazanma_orani": 60.13,
+  "beklenen_ortalama_deger_tl": 2302.35,
+  "beklenen_getiri_yuzde": 0.58,
+  "guvenli_taban_p5_tl": 2185.69,
+  "zirve_tavan_p95_tl": 2409.69,
+  "en_iyi_senaryo_tl": 2545.62,
+  "en_kotu_senaryo_tl": 2020.85,
+  "analiz_cikarimi": "TYACX ₺0,38 kâr alma emri icra edildiğinde portföyün %47 si nakde dönerek kazanma olasılığı %84,3 e çıkmakta, aşağı yönlü risk %60 oranında minimize edilmektedir."
 }

@@ -1,0 +1,24 @@
+{
+  "versiyon": "2.0.0",
+  "guncelleme_tarihi": "2026-11-30 16:10:00",
+  "kurum": "Ertugrul YZ Holding",
+  "makam": "Yonetim Kurulu Baskani Talimati",
+  "temel_doktrin": "Parasal mevzularda sifir hata, sonuna kadar cift yonlu analiz ve her emir oncesi anayasal check",
+  "zorunlu_emir_oncesi_kontrol_listesi": [
+    "1. CIFT KANAT KONTROLU: Piyasa yonu asagi mi? Asagiysa asla inatla Call aranmayacak, Put (Satim) acilacak.",
+    "2. NAKIT REZERV KONTROLU: Kasadaki paranin en az %40i nakit rezerv olarak korunuyor mu? Tek yone tum kasa baglanamaz.",
+    "3. MAKAS VE LIKIDITE KONTROLU: Ihracci alim-satim makasi 1 kurus mu? 2 kurus ve ustu makasli varantlara girilmez.",
+    "4. IZ SUREN STOP & KAR AL: +1/+2 kademede (+%5-%10) kar kilitlendi mi? Stop maliyete cekildi mi?",
+    "5. TEK VARANT LIMITI: Tek bir varant pozisyonu toplam portfoyun %25ini gecemez."
+  ],
+  "ogrenilen_hayati_dersler": [
+    "Ders 1: Tek yonlu boga inadindan vazgecildi. Dususte ortalama dusurmek yerine Put varant ile dususten kar uretilir.",
+    "Ders 2: Kasada sifir nakit birakilmaz. Yedek kursunsuz yakalanmak manevra kabiliyetini sifirlar.",
+    "Ders 3: Varantta vade yaklastikca zaman degeri erimesi hizlanir; kisa vadeli mikro-scalp yapilip nakde donulur."
+  ],
+  "yeni_sermaye_bolusum_plani_5000TL": {
+    "likit_rezerv": 2000.0,
+    "dinamik_scalp_cift_yon": 1750.0,
+    "mevcut_pozisyon_iyilestirme": 1250.0
+  }
+}

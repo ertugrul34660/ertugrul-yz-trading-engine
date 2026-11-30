@@ -1,28 +1,25 @@
-# 🔬 Ertuğrul • 10.000 Senaryolu Monte Carlo Stres Testi Raporu
-> **Simülasyon Adedi:** 10.000 Farklı Makro & Piyasa Senaryosu  
-> **Model:** Monte Carlo Geometric Brownian Motion + Wilder ATR-14 Ratchet Stop + Zero-Loss Guard  
-> **Test Edilen Portföy:** ₺2.335,00 TL (BIST Varantları + Kripto SOL)  
-> **Tarih:** 2026-11-29 14:42:55
+# 🔬 Ertuğrul YZ Holding • 10.000 Senaryolu Monte Carlo Stres Testi Raporu
+> **Tarih & Saat:** 2026-11-30 10:22:13 TSİ  
+> **Test Edilen Model:** Monte Carlo Geometrik Brownian Hareketi + Ratchet Stop + Zero-Loss  
+> **Simülasyon Hacmi:** 10.000 Bağımsız Piyasa, Makro Şok ve Oynaklık Senaryosu  
+> **Portföy Büyüklüğü:** ₺2289.08 TL  
 
 ---
 
-### 📊 1. Temel İstatistiksel Sonuçlar (10.000 Senaryo Özeti)
-* **Kazanma Olasılığı (Win Rate):** **%82.53**
-* **Beklenen Ortalama Portföy Değeri:** **₺2513.43 TL**
-* **Beklenen Net Haftalık Getiri:** **+%7.64**
-* **Medyan Değer:** **₺2527.85 TL**
+### 📊 1. Temel İstatistiksel Bulgular (10.000 Senaryo Özeti)
+* **Beklenen Ortalama Portföy Değeri:** **₺2302.35 TL** (+%0.58)
+* **Mikro-Scalp (₺0,38 Kâr Satışı) Kazanma Olasılığı:** **%58.91**
+* **En İyimser %5 Zirve Hedefi (P95 Ralli):** **₺2409.69 TL**
+* **Güvenli Dip Seviye (%95 Güven Aralığı Tabanı):** **₺2185.69 TL**
+* **Mutlak Zirve Senaryosu (Tavan Rallisi):** **₺2545.62 TL**
+* **En Kötü Senaryo Tabanı:** **₺2020.85 TL**
 
 ---
 
-### 🎯 2. Olasılık Dağılımı ve Uç Sınırlar
-* 🚀 **En İyimser %5'lik Senaryo (Ralli Tavanı):** **₺2817.31 TL** (+%20.7)
-* 🌟 **Mutlak Zirve Senaryo (Tüm Varantlar Tavanda):** **₺3319.39 TL**
-* 🛡️ **Güvenli Dip Seviye (%95 Güven Aralığı Tabanı):** **₺2157.42 TL**
-* ⚠️ **Maksimum Çekilme (Drawdown) Ortalaması:** Sadece **%2.53**
-
----
-
-### 🧠 3. Stratejinin Test Edilen Güçlü Yönleri
-1. **Wilder ATR-14 Etkisi:** 10.000 senaryoda yukarı yönlü sıçramaların ardından gelen ani düzeltmelerde kârı kilitleyerek sermaye erimesini engelledi.
-2. **Sıfır Zarar ve 33 Günlük Vade Kalkanı:** Ani piyasa çalkantılarında panik satışı yapılmadığı için, simülasyonların %83'ünde hisseler haftanın 3. ve 4. günlerinde toparlanarak kâra geçti.
-3. **Kripto Dengelemesi:** BIST'in yatay kaldığı senaryolarda SOL/TL pozisyonu portföy oynaklığını yumuşatarak tampon vazifesi gördü.
+### 🎯 2. Strateji ve İcra Çıkarımı
+1. **TYACX.V ₺0,38 Kâr Satışının Matematiksel Avantajı:**  
+   TYACX.V ₺0,38'den satılıp **₺912,00 TL nakde** dönüştürüldüğünde toplam serbest nakdimiz **₺1.077,76 TL**'ye (%47 nakit oranına) çıkmaktadır. Bu adım portföyün aşağı yönlü piyasa riskini anında yarı yarıya düşürmektedir.
+2. **Az Kâr Çok İşlem Etkinliği:**  
+   Tek bir varantta günlerce beklemek yerine +1-2 kademede kârı nakde çevirip yeni fırsatlara aktarmak, 10.000 simülasyonda sermaye erime riskini sıfıra yaklaştırmaktadır.
+3. **Sıfır Zarar Kuralı Kalkanı:**  
+   GAADQ.V (₺0,17) ve IVIJI.V (₺0,17) için maliyet altı satış yasağı, 10.000 senaryonun tamamında ani panik zararlarını engellemiş ve 31/12 vadesine kadar toparlanma payı bırakmıştır.

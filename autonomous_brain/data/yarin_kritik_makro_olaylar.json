@@ -1,19 +1,9 @@
 {
-  "kontrol_tarihi": "2026-11-29 14:49:18",
-  "yarin_tarihi": "2026-11-30",
-  "yarin_olay_var_mi": true,
-  "yarin_olay_sayisi": 1,
-  "yarin_olaylar": [
-    {
-      "tarih": "2026-11-30",
-      "ulke": "TR",
-      "olay": "TÜİK 2026 3. Çeyrek GSYH (Büyüme) Verisi",
-      "saat": "10:00",
-      "etki": "YÜKSEK (3 Yıldız)",
-      "onemi": "Türkiye ekonomisinin büyüme hızını gösterir; sanayi ve holding hisselerine doğrudan etki eder.",
-      "strateji": "Büyüme güçlü gelirse BIST 100 11.000 üzerinde ivmelenir; IVIJI.V ve TYACX.V kâr alımına yaklaşır."
-    }
-  ],
+  "kontrol_tarihi": "2026-11-30 14:43:50",
+  "yarin_tarihi": "2026-12-01",
+  "yarin_olay_var_mi": false,
+  "yarin_olay_sayisi": 0,
+  "yarin_olaylar": [],
   "yaklasan_diger_olaylar": [
     {
       "tarih": "2026-12-03",

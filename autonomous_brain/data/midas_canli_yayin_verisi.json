@@ -1,0 +1,64 @@
+{
+  "motor_adi": "Ertuğrul YZ Midas Direct Stream Bridge v1.0",
+  "son_guncelleme": "2026-11-30 16:11:50",
+  "baglanti_durumu": "CANLI_NOBETTE",
+  "protokol": "SSE_PUSH_VE_GRAPHQL_HIBROT",
+  "stream_endpoints": [
+    "https://stream.atlas.getmidas.com/reactive-order-api/v2/stream",
+    "https://stream.atlas.getmidas.com/reactive-position-api/v2/stream",
+    "https://api.atlas.getmidas.com/router-graphql"
+  ],
+  "varliklar": {
+    "TYACX.V": {
+      "tanim": "THYAO ₺340 Alım 31/12/26",
+      "adet": 2627,
+      "maliyet": 0.3693,
+      "hedef_kar_fiyati": 0.38,
+      "anlik_fiyat": 0.34,
+      "anlik_alis": 0.32,
+      "anlik_satis": 0.34,
+      "durum": "PUSUDA_BEKLIYOR"
+    },
+    "IVIJI.V": {
+      "tanim": "XU030 ₺16000 Alım 31/12/26",
+      "adet": 5320,
+      "maliyet": 0.1947,
+      "hedef_kar_fiyati": 0.21,
+      "anlik_fiyat": 0.19,
+      "anlik_alis": 0.18,
+      "anlik_satis": 0.19,
+      "durum": "DIP_ALIM_DOLDU_TOPARLANIYOR"
+    },
+    "GAADQ.V": {
+      "tanim": "GARAN ₺160 Alım 31/12/26",
+      "adet": 3401,
+      "maliyet": 0.2,
+      "hedef_kar_fiyati": 0.21,
+      "anlik_fiyat": 0.19,
+      "anlik_alis": 0.18,
+      "anlik_satis": 0.19,
+      "durum": "PUSUDA_BEKLIYOR"
+    },
+    "SOIMY.V": {
+      "tanim": "SAHOL ₺98 Alım 15/01/27",
+      "adet": 2001,
+      "maliyet": 0.15,
+      "hedef_kar_fiyati": 0.18,
+      "anlik_fiyat": 0.11,
+      "anlik_alis": 0.1,
+      "anlik_satis": 0.12,
+      "durum": "POZISYONDA_TOPARLANIYOR"
+    },
+    "SOL/TL": {
+      "tanim": "Solana Spot Kripto",
+      "adet": 0.051478,
+      "maliyet": 3713.7,
+      "hedef_kar_fiyati": 3800.0,
+      "anlik_fiyat": 3652.06,
+      "anlik_alis": 3650.0,
+      "anlik_satis": 3654.0,
+      "durum": "PUSUDA_BEKLIYOR"
+    }
+  },
+  "anlik_tetikler": []
+}

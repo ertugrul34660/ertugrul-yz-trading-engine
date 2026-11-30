@@ -1,7 +1,7 @@
 {
   "ajan_adi": "Özel Portföy ve Hedef Takip Nöbetçisi",
   "model": "Yerel LM Studio (qwen2.5-coder-1.5b-unsensored-dpo) - %100 ÜCRETSİZ",
-  "son_guncelleme": "2026-11-29 14:50:14",
+  "son_guncelleme": "2026-11-30 16:11:27",
   "odak_varliklar": {
     "mevcut_varliklar": [
       {
@@ -42,7 +42,7 @@
     ]
   },
   "kasa_nakit_tl": 792.6,
-  "yerel_ai_analizi": "Kural Tabanlı Analiz: Kademeler sabit. 0.58 alış ve 0.61 satış kademeleri disiplinle korunuyor. (Yerel AI gecikmesi: <urlopen error [WinError 10061] Hedef makine etkin olarak reddettiğinden bağlantı kurulamadı>)",
+  "yerel_ai_analizi": "Bu strateji için en iyi karar şu olacaktır:\n\n1. **TYACX.V'ye Almak:** Bu ürünün maliyeti 0.59 TL, hedef satış fiyatı 0.61 TL'den daha düşük olduğu için, bu ürünün alması genellikle kararlı bir işlem olabilir.\n\n2. **ATAIG.V'yi Almak:** Bu ürünün maliyeti 0.52 TL'dir ve bu kadar düşük fiyatla alındığında, bu ürünün hedef satış fiyatı 0.",
   "eylem_plani": {
     "1_adim": "Saat 09:40-09:45 seans açılışında 150 TYACX.V için ₺0,61 kâr satışını tahtaya koymak.",
     "2_adim": "Kasadaki ₺225,10 nakdin ₺87,00 lirasını ₺0,5800 dip alış kademesine bağlamak.",

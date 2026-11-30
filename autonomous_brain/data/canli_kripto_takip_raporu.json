@@ -1,23 +1,23 @@
 {
-  "son_guncelleme": "2026-11-29 15:08:59",
+  "son_guncelleme": "2026-11-30 14:45:34",
   "ajan_adi": "Ertuğrul YZ 7/24 Kesintisiz Kripto Ajanı",
   "durum": "7_24_KRIPTO_PIYASASI_CANLI_TAKIPTE",
   "midas_portfoy_ozeti": {
     "varlik": "SOL/TL",
     "adet": 0.051478,
     "ortalama_maliyet": 3713.7,
-    "guncel_tahmini_fiyat": 2429.49,
-    "portfoy_degeri_tl": 125.07,
-    "kar_zarar_tl": -66.1,
-    "kar_zarar_yuzde": -34.58,
+    "guncel_tahmini_fiyat": 3620.23,
+    "portfoy_degeri_tl": 186.36,
+    "kar_zarar_tl": -4.81,
+    "kar_zarar_yuzde": -2.52,
     "aksiyon_sinyali": "🛡️ SIFIR ZARAR KORUMASI (Maliyet Altı - Satış Yasak)",
     "hedef_kar_al": 3850.0
   },
   "kripto_piyasa_fiyatlari": {
-    "SOL_USD": 70.41999816894531,
-    "BTC_USD": 59058.30859375,
-    "ETH_USD": 1637.43994140625,
-    "AVAX_USD": 6.328000068664551,
-    "USD_TRY": 34.5
+    "SOL_USD": 71.29000091552734,
+    "BTC_USD": 59556.9296875,
+    "ETH_USD": 1660.780029296875,
+    "AVAX_USD": 6.420000076293945,
+    "USD_TRY": 50.78179931640625
   }
 }

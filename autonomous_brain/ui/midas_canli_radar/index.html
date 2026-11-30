@@ -1,0 +1,1358 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ertuğrul YZ • Midas Canlı Yayın Radarı & İnteraktif Zoom/Pan Grafik Kokpiti</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-base: #060910;
+      --bg-panel: #0C111E;
+      --bg-card: rgba(16, 22, 36, 0.82);
+      --bg-card-hover: rgba(24, 33, 54, 0.95);
+      --cyan: #00E5FF;
+      --cyan-glow: rgba(0, 229, 255, 0.35);
+      --electric-blue: #0077B6;
+      --green: #10B981;
+      --green-glow: rgba(16, 185, 129, 0.35);
+      --red: #EF4444;
+      --amber: #F59E0B;
+      --text-main: #F3F4F6;
+      --text-muted: #8E9BAE;
+      --border: rgba(255, 255, 255, 0.08);
+      --border-accent: rgba(0, 229, 255, 0.4);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-base);
+      color: var(--text-main);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      min-height: 100vh;
+      overflow-x: hidden;
+      background-image: 
+        radial-gradient(circle at 15% 15%, rgba(0, 229, 255, 0.04) 0%, transparent 40%),
+        radial-gradient(circle at 85% 85%, rgba(0, 119, 182, 0.05) 0%, transparent 45%);
+    }
+
+    /* Üst Başlık (Header) */
+    header {
+      background: rgba(12, 17, 30, 0.88);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .brand-container {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .brand-logo {
+      width: 44px;
+      height: 44px;
+      background: linear-gradient(135deg, #00E5FF, #0077B6);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 20px;
+      color: #070A11;
+      box-shadow: 0 0 20px var(--cyan-glow);
+    }
+
+    .brand-title h1 {
+      font-size: 18px;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      background: linear-gradient(90deg, #FFFFFF, var(--cyan));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .brand-title p {
+      font-size: 11px;
+      color: var(--text-muted);
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .header-status {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .live-badge {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--green);
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      background-color: var(--green);
+      border-radius: 50%;
+      box-shadow: 0 0 10px var(--green);
+      animation: pulse 1s infinite alternate;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(0.85); opacity: 0.7; }
+      100% { transform: scale(1.3); opacity: 1; box-shadow: 0 0 14px var(--green); }
+    }
+
+    .clock-badge {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 14px;
+      color: var(--cyan);
+      background: rgba(0, 229, 255, 0.08);
+      border: 1px solid rgba(0, 229, 255, 0.2);
+      padding: 6px 12px;
+      border-radius: 8px;
+    }
+
+    main {
+      max-width: 1560px;
+      margin: 0 auto;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    /* KPI Kartları */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .kpi-card {
+      background: var(--bg-card);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      transition: all 0.25s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .kpi-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 4px;
+      height: 100%;
+      background: var(--cyan);
+    }
+
+    .kpi-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--border-accent);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+    }
+
+    .kpi-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 8px;
+    }
+
+    .kpi-value {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 26px;
+      font-weight: 800;
+      color: #FFFFFF;
+      letter-spacing: -0.5px;
+    }
+
+    .kpi-sub {
+      font-size: 12px;
+      color: var(--green);
+      margin-top: 6px;
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .section-title {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .section-title h2 {
+      font-size: 16px;
+      font-weight: 700;
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .hint-click {
+      background: rgba(0, 229, 255, 0.12);
+      border: 1px solid var(--cyan);
+      color: var(--cyan);
+      padding: 4px 12px;
+      border-radius: 6px;
+      font-size: 11px;
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 700;
+      animation: pulse 1.5s infinite alternate;
+    }
+
+    .assets-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 18px;
+    }
+
+    .asset-card {
+      background: var(--bg-card);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      cursor: pointer;
+      position: relative;
+    }
+
+    .asset-card:hover {
+      border-color: var(--cyan);
+      background: var(--bg-card-hover);
+      transform: translateY(-3px);
+      box-shadow: 0 12px 35px rgba(0, 229, 255, 0.15);
+    }
+
+    .asset-card::after {
+      content: '🔍 Tıkla • Canlı İnteraktif Zoom Grafiği Aç';
+      position: absolute;
+      bottom: 8px;
+      right: 14px;
+      font-size: 10px;
+      color: var(--cyan);
+      font-family: 'JetBrains Mono', monospace;
+      opacity: 0.8;
+      font-weight: 600;
+    }
+
+    .asset-card.flash-up { animation: flashGreen 0.6s ease; }
+    .asset-card.flash-down { animation: flashRed 0.6s ease; }
+
+    @keyframes flashGreen {
+      0% { background: rgba(16, 185, 129, 0.25); border-color: var(--green); }
+      100% { background: var(--bg-card); border-color: var(--border); }
+    }
+
+    @keyframes flashRed {
+      0% { background: rgba(239, 68, 68, 0.25); border-color: var(--red); }
+      100% { background: var(--bg-card); border-color: var(--border); }
+    }
+
+    .asset-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+    }
+
+    .asset-symbol {
+      font-size: 20px;
+      font-weight: 800;
+      font-family: 'JetBrains Mono', monospace;
+      color: var(--cyan);
+    }
+
+    .asset-name {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .asset-price-box { text-align: right; }
+    .asset-price {
+      font-size: 26px;
+      font-weight: 800;
+      font-family: 'JetBrains Mono', monospace;
+      color: #FFFFFF;
+    }
+
+    .asset-change {
+      font-size: 13px;
+      font-weight: 700;
+      font-family: 'JetBrains Mono', monospace;
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 6px;
+      margin-top: 4px;
+    }
+
+    .positive { color: var(--green); background: rgba(16, 185, 129, 0.12); }
+    .negative { color: var(--red); background: rgba(239, 68, 68, 0.12); }
+
+    .trade-levels-mini {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      background: rgba(0, 0, 0, 0.45);
+      padding: 10px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+    }
+
+    .level-col { display: flex; flex-direction: column; gap: 3px; }
+    .level-label { font-size: 9px; color: var(--text-muted); text-transform: uppercase; font-weight: 700; }
+    .level-val { font-size: 13px; font-weight: 800; }
+    .val-entry { color: #60A5FA; }
+    .val-current { color: #FFFFFF; }
+    .val-exit { color: var(--cyan); }
+
+    .pending-order-badge {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(245, 158, 11, 0.12);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      color: var(--amber);
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 11px;
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .bottom-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    @media (max-width: 1024px) {
+      .bottom-grid { grid-template-columns: 1fr; }
+    }
+
+    .panel-box {
+      background: var(--bg-card);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12px;
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    th {
+      text-align: left;
+      padding: 10px;
+      color: var(--text-muted);
+      font-weight: 600;
+      border-bottom: 1px solid var(--border);
+    }
+
+    td {
+      padding: 12px 10px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+      color: var(--text-main);
+    }
+
+    tr.clickable-row:hover td {
+      background: rgba(0, 229, 255, 0.08);
+      cursor: pointer;
+    }
+
+    .badge-status {
+      display: inline-block;
+      padding: 4px 8px;
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .badge-waiting {
+      background: rgba(245, 158, 11, 0.15);
+      color: var(--amber);
+      border: 1px solid rgba(245, 158, 11, 0.3);
+    }
+
+    .terminal-container {
+      background: #03060B;
+      border: 1px solid rgba(0, 229, 255, 0.2);
+      border-radius: 10px;
+      padding: 14px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      color: #A7F3D0;
+      height: 240px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.8);
+    }
+
+    .terminal-line { line-height: 1.5; display: flex; gap: 8px; }
+    .terminal-time { color: var(--cyan); opacity: 0.8; }
+    .terminal-tag { color: var(--amber); font-weight: 700; }
+
+    /* ======================================================== */
+    /* 🚀 İNTERAKTİF PRO GRAFİK MODALI (CANVAS ZOOM & PAN)      */
+    /* ======================================================== */
+    .modal-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background: rgba(3, 6, 12, 0.92);
+      backdrop-filter: blur(20px);
+      z-index: 9999;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+    }
+
+    .modal-overlay.active { display: flex; }
+
+    .modal-window {
+      background: #090E1B;
+      border: 1px solid var(--border-accent);
+      border-radius: 20px;
+      width: 100%;
+      max-width: 1400px;
+      height: 94vh;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 0 60px rgba(0, 229, 255, 0.3);
+      overflow: hidden;
+      animation: modalOpen 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    @keyframes modalOpen {
+      0% { opacity: 0; transform: scale(0.96); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+
+    .modal-header {
+      background: #0D1426;
+      padding: 14px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .modal-title-box { display: flex; align-items: center; gap: 16px; }
+
+    .modal-symbol {
+      font-size: 24px;
+      font-weight: 800;
+      font-family: 'JetBrains Mono', monospace;
+      color: var(--cyan);
+    }
+
+    .modal-desc { font-size: 13px; color: var(--text-muted); }
+
+    .modal-close-btn {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid var(--border);
+      color: #FFFFFF;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      transition: all 0.2s ease;
+    }
+
+    .modal-close-btn:hover {
+      background: var(--red);
+      border-color: var(--red);
+      transform: rotate(90deg);
+    }
+
+    /* 4 Referans Seviyesi */
+    .modal-levels-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      padding: 12px 24px;
+      background: rgba(0, 0, 0, 0.45);
+      border-bottom: 1px solid var(--border);
+    }
+
+    @media (max-width: 800px) {
+      .modal-levels-strip { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    .level-card {
+      background: rgba(18, 25, 42, 0.6);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .level-card.card-entry { border-left: 4px solid #3B82F6; }
+    .level-card.card-current { border-left: 4px solid #FFFFFF; }
+    .level-card.card-exit { border-left: 4px solid var(--cyan); }
+    .level-card.card-stop { border-left: 4px solid var(--amber); }
+
+    .level-card-label {
+      font-size: 10px;
+      color: var(--text-muted);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .level-card-val {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 20px;
+      font-weight: 800;
+      color: #FFFFFF;
+    }
+
+    .level-card-sub { font-size: 10px; font-family: 'JetBrains Mono', monospace; }
+
+    /* İnteraktif Grafik Çizim Kutusu */
+    .modal-body {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      padding: 12px 20px;
+      gap: 10px;
+      overflow: hidden;
+    }
+
+    .chart-container-box {
+      flex: 1;
+      min-height: 400px;
+      background: #04070D;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .chart-toolbar {
+      padding: 10px 16px;
+      background: rgba(12, 17, 30, 0.95);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+      font-family: 'JetBrains Mono', monospace;
+      z-index: 10;
+    }
+
+    .chart-legend {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+    }
+
+    .legend-item { display: flex; align-items: center; gap: 6px; }
+    .legend-color { width: 14px; height: 3px; border-radius: 2px; }
+
+    .chart-controls {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .chart-btn {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border);
+      color: var(--text-main);
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 11px;
+      cursor: pointer;
+      font-family: 'JetBrains Mono', monospace;
+      transition: all 0.2s ease;
+    }
+
+    .chart-btn:hover, .chart-btn.active {
+      background: var(--cyan);
+      color: #070A11;
+      font-weight: 700;
+    }
+
+    .chart-canvas-wrapper {
+      flex: 1;
+      position: relative;
+      cursor: crosshair;
+    }
+
+    canvas#interactiveChartCanvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .chart-crosshair-hud {
+      position: absolute;
+      top: 10px;
+      left: 14px;
+      background: rgba(10, 15, 26, 0.85);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      color: var(--text-muted);
+      pointer-events: none;
+      display: flex;
+      gap: 14px;
+    }
+
+    .chart-crosshair-hud span strong { color: #FFFFFF; }
+
+    /* Ajan İletişim Konsolu */
+    .agent-decision-bar {
+      background: rgba(0, 229, 255, 0.08);
+      border: 1px solid rgba(0, 229, 255, 0.25);
+      border-radius: 10px;
+      padding: 10px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+    }
+
+    .agent-status-text { color: var(--cyan); font-weight: 700; }
+
+    .btn-action {
+      background: rgba(0, 229, 255, 0.1);
+      border: 1px solid rgba(0, 229, 255, 0.3);
+      color: var(--cyan);
+      padding: 6px 14px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 12px;
+      cursor: pointer;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      transition: all 0.2s ease;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .btn-action:hover {
+      background: var(--cyan);
+      color: #070A11;
+      box-shadow: 0 0 14px var(--cyan-glow);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Üst Başlık (Header) -->
+  <header>
+    <div class="brand-container">
+      <div class="brand-logo">E</div>
+      <div class="brand-title">
+        <h1>ERTUĞRUL YZ • MİDAS CANLI YAYIN & İNTERAKTİF GRAFİK RADARI</h1>
+        <p>Mouse Scroll ile Zoom (Aylar/Haftalar/Günler/Dakikalar) • Giriş-Çıkış Canlı Takip</p>
+      </div>
+    </div>
+    <div class="header-status">
+      <div class="live-badge">
+        <div class="pulse-dot"></div>
+        <span id="stream-status">CANLI YAYINDA (1 SANİYE PUSH)</span>
+      </div>
+      <div class="clock-badge" id="live-clock">--:--:--</div>
+      <a href="https://atlas.getmidas.com" target="_blank" class="btn-action">
+        Midas Atlas'ı Aç ↗
+      </a>
+    </div>
+  </header>
+
+  <!-- Ana İçerik -->
+  <main>
+    <!-- 1. KPI Özet Kartları -->
+    <div class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-label">Toplam Hesap Değeri</div>
+        <div class="kpi-value" id="kpi-toplam-portfoy">₺3.093,43</div>
+        <div class="kpi-sub">Pozisyonlar: ₺2.105,98 + Nakit</div>
+      </div>
+      <div class="kpi-card" style="border-left-color: var(--green);">
+        <div class="kpi-label">Serbest Nakit (Yedek Akçe)</div>
+        <div class="kpi-value" style="color: var(--green);" id="kpi-serbest-nakit">₺377,45</div>
+        <div class="kpi-sub">Alım Gücü: %100 Hazır</div>
+      </div>
+      <div class="kpi-card" style="border-left-color: var(--amber);">
+        <div class="kpi-label">Emirlere Bağlı Tutar</div>
+        <div class="kpi-value" style="color: var(--amber);" id="kpi-emirlere-bagli">₺610,00</div>
+        <div class="kpi-sub">2 Alım Emri Tahtada Bekliyor</div>
+      </div>
+      <div class="kpi-card" style="border-left-color: var(--cyan);">
+        <div class="kpi-label">Canlı Akış & Gecikme</div>
+        <div class="kpi-value" id="kpi-gecikme" style="font-size: 22px;">11 ms</div>
+        <div class="kpi-sub" id="kpi-dongu">Döngü: #2950 Canlı Kalp Atışı</div>
+      </div>
+    </div>
+
+    <!-- 2. Canlı Varlık Kartları -->
+    <div>
+      <div class="section-title">
+        <h2>⚡ Canlı İzlenen Varlıklar & Giriş/Çıkış Radarı</h2>
+        <span class="hint-click">🖱️ Karta Tıkla: Mouse Scroll Zoom & Drag Pan Canlı Grafiği Aç</span>
+      </div>
+      <div class="assets-grid" id="assets-container">
+        <!-- JavaScript ile doldurulur -->
+      </div>
+    </div>
+
+    <!-- 3. Bekleyen Emirler & Canlı Terminal Logu -->
+    <div class="bottom-grid">
+      <div class="panel-box">
+        <div class="section-title" style="margin-bottom: 0;">
+          <h2>📋 Borsada Bekleyen Aktif Emirler</h2>
+          <span style="color: var(--amber);">2 Aktif Limit Alış (Tıkla-Grafik)</span>
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>Varlık</th>
+              <th>İşlem</th>
+              <th>Adet</th>
+              <th>Fiyat</th>
+              <th>Tutar</th>
+              <th>Durum</th>
+            </tr>
+          </thead>
+          <tbody id="orders-table-body">
+            <!-- JavaScript ile doldurulur -->
+          </tbody>
+        </table>
+      </div>
+
+      <div class="panel-box">
+        <div class="section-title" style="margin-bottom: 0;">
+          <h2>💻 Saniye Saniye Canlı Yayın Akış Logu</h2>
+          <button class="btn-action" style="padding: 3px 8px; font-size: 10px;" onclick="clearTerminal()">Temizle</button>
+        </div>
+        <div class="terminal-container" id="terminal-feed">
+          <div class="terminal-line">
+            <span class="terminal-time">[13:45:00]</span>
+            <span class="terminal-tag">[SİSTEM]</span>
+            <span>Midas İnteraktif Zoom/Pan Canlı Grafik Radarı hazır.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ======================================================== -->
+  <!-- 🚀 İNTERAKTİF PRO GRAFİK MODAL PENCERESİ                 -->
+  <!-- ======================================================== -->
+  <div class="modal-overlay" id="chartModal" onclick="closeModalOnOverlay(event)">
+    <div class="modal-window">
+      <!-- Modal Header -->
+      <div class="modal-header">
+        <div class="modal-title-box">
+          <div class="modal-symbol" id="modalSymbol">TYACX.V</div>
+          <div class="modal-desc" id="modalDesc">THYAO ₺340 Alım 31/12/26 • Mouse Scroll ile Yakınlaş/Uzaklaş</div>
+        </div>
+        <div style="display: flex; align-items: center; gap: 14px;">
+          <div class="live-badge" style="padding: 4px 10px; font-size: 11px;">
+            <div class="pulse-dot"></div>
+            <span>CANLI GRAFİK AKIŞI</span>
+          </div>
+          <button class="modal-close-btn" onclick="closeModal()">✕</button>
+        </div>
+      </div>
+
+      <!-- 4 Seviye Çubuğu -->
+      <div class="modal-levels-strip">
+        <div class="level-card card-entry">
+          <div class="level-card-label">🔵 1. KAÇTAN GİRDİK? (MALİYET)</div>
+          <div class="level-card-val" id="modalEntryPrice">₺0,372</div>
+          <div class="level-card-sub" style="color: #60A5FA;">Giriş Seviyesi Referansı</div>
+        </div>
+        <div class="level-card card-current">
+          <div class="level-card-label">⚪ 2. ŞU AN KAÇTA? (CANLI PİYASA)</div>
+          <div class="level-card-val" id="modalCurrentPrice">₺0,360</div>
+          <div class="level-card-sub" id="modalCurrentChange" style="color: var(--green);">+%16,67 Günlük</div>
+        </div>
+        <div class="level-card card-exit">
+          <div class="level-card-label">🟢 3. KAÇTAN ÇIKACAK? (HEDEF KÂR)</div>
+          <div class="level-card-val" style="color: var(--cyan);" id="modalExitPrice">₺0,380</div>
+          <div class="level-card-sub" id="modalExitSub" style="color: var(--cyan);">Hedef Kâr: +₺18,96 TL</div>
+        </div>
+        <div class="level-card card-stop">
+          <div class="level-card-label">🔴 4. İZ SÜREN STOP SEVİYESİ</div>
+          <div class="level-card-val" style="color: var(--amber);" id="modalStopPrice">₺0,353</div>
+          <div class="level-card-sub" style="color: var(--amber);">Zararsız Kilitli Başabaş</div>
+        </div>
+      </div>
+
+      <!-- Modal Body (İnteraktif Canvas Grafik) -->
+      <div class="modal-body">
+        <div class="chart-container-box">
+          <div class="chart-toolbar">
+            <div class="chart-legend">
+              <div class="legend-item">
+                <div class="legend-color" style="background: #3B82F6;"></div>
+                <span>Mavi: Kaçtan Girdik (Maliyet)</span>
+              </div>
+              <div class="legend-item">
+                <div class="legend-color" style="background: #FFFFFF;"></div>
+                <span>Beyaz: Canlı Fiyat (Şu An)</span>
+              </div>
+              <div class="legend-item">
+                <div class="legend-color" style="background: var(--cyan);"></div>
+                <span>Turkuaz: Kaçtan Çıkacak (Hedef)</span>
+              </div>
+              <div class="legend-item">
+                <div class="legend-color" style="background: var(--amber);"></div>
+                <span>Turuncu: İz Süren Stop</span>
+              </div>
+            </div>
+
+            <!-- Zaman Dilimleri & Kontroller -->
+            <div class="chart-controls">
+              <span style="color:var(--text-muted); margin-right:4px;">Periyot:</span>
+              <button class="chart-btn" onclick="setTimeframe('1D')">1D</button>
+              <button class="chart-btn active" onclick="setTimeframe('5D')">5D</button>
+              <button class="chart-btn" onclick="setTimeframe('1S')">1S</button>
+              <button class="chart-btn" onclick="setTimeframe('1G')">1G (Günlük)</button>
+              <button class="chart-btn" onclick="setTimeframe('1A')">1A (Aylık)</button>
+              <button class="chart-btn" onclick="resetZoom()" style="background:rgba(0,229,255,0.15); color:var(--cyan); font-weight:700;">↺ Sıfırla</button>
+            </div>
+          </div>
+
+          <div class="chart-canvas-wrapper" id="canvasWrapper">
+            <canvas id="interactiveChartCanvas"></canvas>
+            <div class="chart-crosshair-hud" id="chartHud">
+              <span>Fiyat: <strong id="hudPrice">--</strong></span>
+              <span>Zaman: <strong id="hudTime">--</strong></span>
+              <span>🖱️ Scroll: Zoom | Sürükle: Geçmiş/Gelecek</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ajan İletişim Konsolu -->
+        <div class="agent-decision-bar">
+          <div>
+            <span>🤖 <strong>ERTUĞRUL YZ AJAN STRATEJİSİ:</strong> </span>
+            <span class="agent-status-text" id="modalAgentStatus">🎯 KÂR AL SATIŞ PUSUSUNDA (+%16,67 Ralli | 0,38 TL Hedef)</span>
+          </div>
+          <div style="display: flex; gap: 8px;">
+            <a href="https://atlas.getmidas.com" target="_blank" class="btn-action" style="padding: 4px 10px; font-size: 11px;">
+              Midas Atlas'ta Gör ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Canlı Akış & İnteraktif Canvas Motoru -->
+  <script>
+    const API_BASE = window.location.protocol === 'file:' ? 'http://127.0.0.1:8098' : '';
+    let globalData = null;
+    let activeModalSymbol = null;
+    let prevPrices = {};
+    const terminalFeed = document.getElementById('terminal-feed');
+
+    // İnteraktif Grafik Durum Değişkenleri
+    let chartView = {
+      zoomLevel: 1.0,      // 0.3 (Aylar/Uzak) -> 4.0 (Dakikalar/Yakın)
+      panOffset: 0,        // Sürükleme X ofseti
+      isDragging: false,
+      dragStartX: 0,
+      hoverPrice: null,
+      hoverTime: null,
+      timeframe: '5D'
+    };
+
+    function appendTerminalLog(msg, tag = "STREAM") {
+      const now = new Date();
+      const timeStr = now.toTimeString().split(' ')[0] + '.' + String(now.getMilliseconds()).padStart(3, '0');
+      const line = document.createElement('div');
+      line.className = 'terminal-line';
+      line.innerHTML = `
+        <span class="terminal-time">[${timeStr}]</span>
+        <span class="terminal-tag">[${tag}]</span>
+        <span>${msg}</span>
+      `;
+      terminalFeed.appendChild(line);
+
+      if (terminalFeed.childNodes.length > 50) {
+        terminalFeed.removeChild(terminalFeed.firstChild);
+      }
+      terminalFeed.scrollTop = terminalFeed.scrollHeight;
+    }
+
+    function clearTerminal() {
+      terminalFeed.innerHTML = '';
+      appendTerminalLog("Terminal konsolu temizlendi.");
+    }
+
+    function updateUI(data) {
+      if (!data) return;
+      globalData = data;
+
+      document.getElementById('live-clock').innerText = new Date().toLocaleTimeString('tr-TR');
+      document.getElementById('kpi-dongu').innerText = 'Döngü: #' + (data.dongu_sayisi || 2950) + ' Kalp Atışı';
+      document.getElementById('kpi-gecikme').innerText = (data.gecikme_ms || 11) + ' ms';
+
+      if (data.kasa) {
+        document.getElementById('kpi-toplam-portfoy').innerText = '₺' + Number(data.kasa.toplam_portfoy).toLocaleString('tr-TR', {minimumFractionDigits: 2});
+        document.getElementById('kpi-serbest-nakit').innerText = '₺' + Number(data.kasa.serbest_nakit).toLocaleString('tr-TR', {minimumFractionDigits: 2});
+        document.getElementById('kpi-emirlere-bagli').innerText = '₺' + Number(data.kasa.emirlere_bagli).toLocaleString('tr-TR', {minimumFractionDigits: 2});
+      }
+
+      const assetsContainer = document.getElementById('assets-container');
+      if (data.varliklar && data.varliklar.length > 0) {
+        let cardsHtml = '';
+        let logSummary = [];
+
+        data.varliklar.forEach(item => {
+          const s = item.sembol;
+          const currentPrice = Number(item.anlik_fiyat);
+          const oldPrice = prevPrices[s] || currentPrice;
+          
+          let flashClass = '';
+          if (currentPrice > oldPrice) flashClass = 'flash-up';
+          else if (currentPrice < oldPrice) flashClass = 'flash-down';
+          prevPrices[s] = currentPrice;
+
+          const pctClass = item.kar_zarar_pct >= 0 ? 'positive' : 'negative';
+          const pctSign = item.kar_zarar_pct >= 0 ? '+' : '';
+          const isCrypto = s.includes('SOL');
+
+          const priceDisplay = isCrypto 
+            ? '₺' + currentPrice.toLocaleString('tr-TR', {minimumFractionDigits: 2})
+            : '₺' + currentPrice.toFixed(2);
+
+          const entryDisplay = isCrypto ? '₺' + Number(item.maliyet).toFixed(1) : '₺' + Number(item.maliyet).toFixed(3);
+          const exitDisplay = isCrypto ? '₺' + Number(item.hedef_cikis).toFixed(1) : '₺' + Number(item.hedef_cikis).toFixed(2);
+
+          let pendingBadge = '';
+          if (s === 'GAADQ.V') {
+            pendingBadge = `<div class="pending-order-badge">⏳ 2.000 Lot @ 0,17 TL Limit Alış Bekliyor</div>`;
+          } else if (s === 'IVIJI.V') {
+            pendingBadge = `<div class="pending-order-badge">⏳ 1.500 Lot @ 0,18 TL Limit Alış Bekliyor</div>`;
+          } else if (s === 'TYACX.V') {
+            pendingBadge = `<div class="pending-order-badge" style="background: rgba(16, 185, 129, 0.12); border-color: rgba(16, 185, 129, 0.35); color: var(--green);">🎯 Hedef Kâr: 0,38 TL (Kâr Satışı Pusuda)</div>`;
+          }
+
+          logSummary.push(`${s}:${currentPrice}`);
+
+          cardsHtml += `
+            <div class="asset-card ${flashClass}" onclick="openChartModal('${s}')">
+              <div class="asset-header">
+                <div>
+                  <div class="asset-symbol">${s}</div>
+                  <div class="asset-name">${item.tanim}</div>
+                </div>
+                <div class="asset-price-box">
+                  <div class="asset-price">${priceDisplay}</div>
+                  <span class="asset-change ${pctClass}">${pctSign}${item.kar_zarar_pct}%</span>
+                </div>
+              </div>
+
+              <div class="trade-levels-mini">
+                <div class="level-col">
+                  <span class="level-label">KAÇTAN GİRDİK</span>
+                  <span class="level-val val-entry">${entryDisplay}</span>
+                </div>
+                <div class="level-col">
+                  <span class="level-label">ŞU AN KAÇTA</span>
+                  <span class="level-val val-current">${priceDisplay}</span>
+                </div>
+                <div class="level-col">
+                  <span class="level-label">KAÇTAN ÇIKACAK</span>
+                  <span class="level-val val-exit">${exitDisplay}</span>
+                </div>
+              </div>
+
+              ${pendingBadge}
+            </div>
+          `;
+        });
+
+        assetsContainer.innerHTML = cardsHtml;
+        appendTerminalLog(`PUSH: ${logSummary.join(' | ')} | Gecikme: ${data.gecikme_ms || 11}ms`);
+      }
+
+      const ordersBody = document.getElementById('orders-table-body');
+      if (data.bekleyen_emirler && data.bekleyen_emirler.length > 0) {
+        let ordersHtml = '';
+        data.bekleyen_emirler.forEach(o => {
+          ordersHtml += `
+            <tr class="clickable-row" onclick="openChartModal('${o.sembol}')">
+              <td><strong>${o.sembol}</strong><br><small style="color:var(--text-muted)">${o.tanim}</small></td>
+              <td><span style="color:var(--green); font-weight:700;">${o.islem}</span></td>
+              <td>${Number(o.adet).toLocaleString('tr-TR')}</td>
+              <td>₺${Number(o.fiyat).toFixed(2)}</td>
+              <td>₺${Number(o.tutar).toFixed(2)}</td>
+              <td><span class="badge-status badge-waiting">${o.durum}</span><br><small style="color:var(--text-muted)">${o.saat}</small></td>
+            </tr>
+          `;
+        });
+        ordersBody.innerHTML = ordersHtml;
+      }
+
+      if (activeModalSymbol) {
+        refreshModalHUD(activeModalSymbol);
+        renderInteractiveChart();
+      }
+    }
+
+    // ========================================================
+    // 📊 İNTERAKTİF GRAFİK MOTORU (MOUSE SCROLL ZOOM & PAN)
+    // ========================================================
+    function openChartModal(symbol) {
+      activeModalSymbol = symbol;
+      chartView.panOffset = 0;
+      chartView.zoomLevel = 1.0;
+      const modal = document.getElementById('chartModal');
+      modal.classList.add('active');
+
+      refreshModalHUD(symbol);
+      initInteractiveCanvas();
+      renderInteractiveChart();
+    }
+
+    function closeModal() {
+      activeModalSymbol = null;
+      document.getElementById('chartModal').classList.remove('active');
+    }
+
+    function closeModalOnOverlay(e) {
+      if (e.target.id === 'chartModal') {
+        closeModal();
+      }
+    }
+
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && activeModalSymbol) {
+        closeModal();
+      }
+    });
+
+    function setTimeframe(tf) {
+      chartView.timeframe = tf;
+      document.querySelectorAll('.chart-btn').forEach(btn => btn.classList.remove('active'));
+      event.target.classList.add('active');
+      
+      // Zoom seviyesini timeframe'e göre ayarla
+      if (tf === '1D') chartView.zoomLevel = 2.5;
+      else if (tf === '5D') chartView.zoomLevel = 1.0;
+      else if (tf === '1S') chartView.zoomLevel = 0.7;
+      else if (tf === '1G') chartView.zoomLevel = 0.45;
+      else if (tf === '1A') chartView.zoomLevel = 0.25;
+
+      chartView.panOffset = 0;
+      renderInteractiveChart();
+    }
+
+    function resetZoom() {
+      chartView.zoomLevel = 1.0;
+      chartView.panOffset = 0;
+      renderInteractiveChart();
+    }
+
+    function refreshModalHUD(symbol) {
+      if (!globalData || !globalData.varliklar) return;
+      const asset = globalData.varliklar.find(v => v.sembol === symbol);
+      if (!asset) return;
+
+      const isCrypto = symbol.includes('SOL');
+
+      document.getElementById('modalSymbol').innerText = asset.sembol;
+      document.getElementById('modalDesc').innerText = `${asset.tanim} • Mouse Scroll ile Yakınlaş/Uzaklaş • Sürükleyerek Gezin`;
+      document.getElementById('modalEntryPrice').innerText = '₺' + Number(asset.maliyet).toFixed(isCrypto ? 2 : 3);
+      document.getElementById('modalCurrentPrice').innerText = '₺' + Number(asset.anlik_fiyat).toFixed(isCrypto ? 2 : 2);
+      document.getElementById('modalExitPrice').innerText = '₺' + Number(asset.hedef_cikis).toFixed(isCrypto ? 2 : 2);
+      document.getElementById('modalStopPrice').innerText = '₺' + Number(asset.stop_fiyati).toFixed(isCrypto ? 2 : 3);
+      document.getElementById('modalAgentStatus').innerText = asset.ajan_sinyali || "7/24 Pusu Modu Devrede";
+
+      const pctSign = asset.kar_zarar_pct >= 0 ? '+' : '';
+      document.getElementById('modalCurrentChange').innerText = `${pctSign}${asset.kar_zarar_pct}% (${asset.kar_zarar_pct >= 0 ? 'Kârda' : 'Toparlanma'})`;
+      document.getElementById('modalCurrentChange').style.color = asset.kar_zarar_pct >= 0 ? 'var(--green)' : 'var(--red)';
+
+      const beklenenKar = asset.beklenen_kar_tl > 0 ? `Hedef Kâr: +₺${asset.beklenen_kar_tl.toFixed(2)} TL` : 'Kâr Hedefi: 1 Kademe Üst';
+      document.getElementById('modalExitSub').innerText = beklenenKar;
+    }
+
+    // Canvas Olay Dinleyicileri (Scroll Zoom ve Drag Pan)
+    function initInteractiveCanvas() {
+      const canvas = document.getElementById('interactiveChartCanvas');
+      if (!canvas || canvas.dataset.initialized) return;
+      canvas.dataset.initialized = "true";
+
+      // Mouse Wheel ile Yakınlaşma / Uzaklaşma (Aylar - Günler - Dakikalar)
+      canvas.addEventListener('wheel', (e) => {
+        e.preventDefault();
+        const zoomDelta = e.deltaY < 0 ? 1.15 : 0.85;
+        chartView.zoomLevel = Math.max(0.15, Math.min(6.0, chartView.zoomLevel * zoomDelta));
+        renderInteractiveChart();
+      }, { passive: false });
+
+      // Mouse Drag ile Kaydırma (Geçmişe / Geleceğe Gitme)
+      canvas.addEventListener('mousedown', (e) => {
+        chartView.isDragging = true;
+        chartView.dragStartX = e.clientX - chartView.panOffset;
+        canvas.style.cursor = 'grabbing';
+      });
+
+      window.addEventListener('mouseup', () => {
+        chartView.isDragging = false;
+        canvas.style.cursor = 'crosshair';
+      });
+
+      canvas.addEventListener('mousemove', (e) => {
+        if (chartView.isDragging) {
+          chartView.panOffset = e.clientX - chartView.dragStartX;
+          renderInteractiveChart();
+        } else {
+          // Crosshair HUD güncelle
+          updateCrosshair(e);
+        }
+      });
+    }
+
+    function updateCrosshair(e) {
+      const canvas = document.getElementById('interactiveChartCanvas');
+      const rect = canvas.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+      const y = e.clientY - rect.top;
+
+      if (!globalData || !activeModalSymbol) return;
+      const asset = globalData.varliklar.find(v => v.sembol === activeModalSymbol);
+      if (!asset) return;
+
+      const height = rect.height;
+      const minP = Math.min(...(asset.mumlar || []).map(c => c.low), asset.maliyet, asset.anlik_fiyat, asset.hedef_cikis, asset.stop_fiyati) * 0.98;
+      const maxP = Math.max(...(asset.mumlar || []).map(c => c.high), asset.maliyet, asset.anlik_fiyat, asset.hedef_cikis, asset.stop_fiyati) * 1.02;
+
+      const pVal = maxP - (y / height) * (maxP - minP);
+      document.getElementById('hudPrice').innerText = '₺' + pVal.toFixed(asset.anlik_fiyat < 5 ? 3 : 2);
+      document.getElementById('hudTime').innerText = new Date().toLocaleTimeString('tr-TR');
+    }
+
+    function renderInteractiveChart() {
+      const canvas = document.getElementById('interactiveChartCanvas');
+      if (!canvas || !globalData || !activeModalSymbol) return;
+
+      const asset = globalData.varliklar.find(v => v.sembol === activeModalSymbol);
+      if (!asset) return;
+
+      const rect = canvas.parentElement.getBoundingClientRect();
+      canvas.width = rect.width * window.devicePixelRatio;
+      canvas.height = rect.height * window.devicePixelRatio;
+      const ctx = canvas.getContext('2d');
+      ctx.scale(window.devicePixelRatio, window.devicePixelRatio);
+
+      const width = rect.width;
+      const height = rect.height;
+      ctx.clearRect(0, 0, width, height);
+
+      const candles = asset.mumlar || [];
+      if (candles.length === 0) return;
+
+      // Min ve Max Fiyat
+      let minP = Math.min(...candles.map(c => c.low), asset.maliyet, asset.anlik_fiyat, asset.hedef_cikis, asset.stop_fiyati);
+      let maxP = Math.max(...candles.map(c => c.high), asset.maliyet, asset.anlik_fiyat, asset.hedef_cikis, asset.stop_fiyati);
+      const padding = (maxP - minP) * 0.18 || 0.02;
+      minP -= padding;
+      maxP += padding;
+
+      const getY = (val) => height - 35 - ((val - minP) / (maxP - minP)) * (height - 70);
+
+      // 1. Yatay Izgara ve Fiyat Etiketleri
+      ctx.strokeStyle = 'rgba(255, 255, 255, 0.05)';
+      ctx.lineWidth = 1;
+      for (let i = 0; i < 6; i++) {
+        const y = 20 + (i * (height - 55) / 5);
+        ctx.beginPath();
+        ctx.moveTo(30, y);
+        ctx.lineTo(width - 80, y);
+        ctx.stroke();
+
+        const pVal = maxP - (i * (maxP - minP) / 5);
+        ctx.fillStyle = '#64748B';
+        ctx.font = '10px JetBrains Mono';
+        ctx.fillText('₺' + pVal.toFixed(asset.anlik_fiyat < 5 ? 3 : 1), width - 75, y + 3);
+      }
+
+      // 2. YATAY REFERANS SEVİYELERİ (Kaçtan Girdik / Canlı / Çıkış / Stop)
+      function drawPriceLevel(price, color, label, dashed = true, glow = false) {
+        const y = getY(price);
+        ctx.save();
+        ctx.strokeStyle = color;
+        ctx.lineWidth = 2;
+        if (dashed) ctx.setLineDash([6, 4]);
+
+        if (glow) {
+          ctx.shadowColor = color;
+          ctx.shadowBlur = 10;
+        }
+
+        ctx.beginPath();
+        ctx.moveTo(30, y);
+        ctx.lineTo(width - 80, y);
+        ctx.stroke();
+
+        // Etiket Rozeti
+        ctx.fillStyle = color;
+        ctx.fillRect(width - 80, y - 10, 78, 20);
+        ctx.fillStyle = '#060910';
+        ctx.font = 'bold 9px JetBrains Mono';
+        ctx.fillText(label, width - 77, y + 4);
+        ctx.restore();
+      }
+
+      // Seviyeleri Çiz
+      drawPriceLevel(asset.maliyet, '#3B82F6', 'GİRİŞ: ' + asset.maliyet.toFixed(asset.anlik_fiyat < 5 ? 2 : 0), true);
+      drawPriceLevel(asset.hedef_cikis, '#00E5FF', 'ÇIKIŞ: ' + asset.hedef_cikis.toFixed(asset.anlik_fiyat < 5 ? 2 : 0), true);
+      drawPriceLevel(asset.stop_fiyati, '#F59E0B', 'STOP: ' + asset.stop_fiyati.toFixed(asset.anlik_fiyat < 5 ? 2 : 0), true);
+      drawPriceLevel(asset.anlik_fiyat, '#FFFFFF', 'CANLI: ' + asset.anlik_fiyat.toFixed(asset.anlik_fiyat < 5 ? 2 : 0), false, true);
+
+      // 3. Zoom ve Pan Destekli Mum Çizimi
+      const baseCandleWidth = (width - 120) / candles.length;
+      const candleWidth = Math.max(3, (baseCandleWidth - 4) * chartView.zoomLevel);
+      const stepX = baseCandleWidth * chartView.zoomLevel;
+
+      candles.forEach((c, idx) => {
+        const x = 40 + (idx * stepX) + chartView.panOffset;
+        
+        // Ekranda olmayan mumları atla
+        if (x < -50 || x > width - 50) return;
+
+        const yOpen = getY(c.open);
+        const yClose = getY(c.close);
+        const yHigh = getY(c.high);
+        const yLow = getY(c.low);
+
+        const isUp = c.close >= c.open;
+        ctx.fillStyle = isUp ? '#10B981' : '#EF4444';
+        ctx.strokeStyle = isUp ? '#10B981' : '#EF4444';
+
+        // Fitil
+        ctx.beginPath();
+        ctx.moveTo(x + candleWidth / 2, yHigh);
+        ctx.lineTo(x + candleWidth / 2, yLow);
+        ctx.stroke();
+
+        // Gövde
+        const bodyY = Math.min(yOpen, yClose);
+        const bodyH = Math.max(2, Math.abs(yClose - yOpen));
+        ctx.fillRect(x, bodyY, candleWidth, bodyH);
+
+        // Zaman etiketi
+        const stepMod = Math.max(1, Math.round(5 / chartView.zoomLevel));
+        if (idx % stepMod === 0) {
+          ctx.fillStyle = '#64748B';
+          ctx.font = '9px JetBrains Mono';
+          ctx.fillText(c.time, x - 6, height - 12);
+        }
+      });
+    }
+
+    // ========================================================
+    // 🌐 SERVER-SENT EVENTS CANLI BAĞLANTI MOTORU
+    // ========================================================
+    function startSSE() {
+      appendTerminalLog("EventSource başlatılıyor...");
+      const evtSource = new EventSource(API_BASE + '/stream');
+
+      evtSource.onopen = function() {
+        document.getElementById('stream-status').innerText = 'CANLI YAYINDA (1 SANİYE PUSH)';
+        appendTerminalLog("Midas SSE Canlı Akış Hattına Bağlanıldı (200 OK)", "BAĞLANTI");
+      };
+
+      evtSource.onmessage = function(e) {
+        try {
+          const data = JSON.parse(e.data);
+          updateUI(data);
+        } catch (err) {
+          console.error("Parse hatası:", err);
+        }
+      };
+
+      evtSource.onerror = function(err) {
+        console.warn("SSE geçici kesinti, yedek REST API devrede...", err);
+        document.getElementById('stream-status').innerText = 'YEDEK REST AKIŞI AKTİF';
+        evtSource.close();
+        setTimeout(startFallbackPolling, 2000);
+      };
+    }
+
+    function startFallbackPolling() {
+      appendTerminalLog("Yedek REST Polling hattı devreye alındı.", "FALLBACK");
+      setInterval(() => {
+        fetch(API_BASE + '/api/live')
+          .then(res => res.json())
+          .then(data => updateUI(data))
+          .catch(err => console.error("Poll hata:", err));
+      }, 1000);
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      startSSE();
+    });
+  </script>
+</body>
+</html>
