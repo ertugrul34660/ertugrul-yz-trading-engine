@@ -37,6 +37,7 @@ os.makedirs(MEMORY_DIR, exist_ok=True)
 
 LEARNING_PATH = os.path.join(DATA_DIR, "hisse_ogrenme_ve_tahmin_kutuphanesi.json")
 LESSONS_PATH = os.path.join(DATA_DIR, "learning_lessons_history.json")
+CARBON_HANDOVER_PATH = os.path.join(MEMORY_DIR, "gemini_carbon_tam_hafiza_2026_11_30.json")
 REPORT_PATH = os.path.join(DATA_DIR, "sabah_ogrenme_ve_teftis_raporu.json")
 REPORT_MD_PATH = os.path.join(DATA_DIR, "sabah_ogrenme_ve_teftis_raporu.md")
 LOG_PATH = os.path.join(DATA_DIR, "kendini_gelistiren_hisse_avcisi.log")
@@ -107,14 +108,42 @@ class SelfLearningMorningAuditor:
         })
 
         # Kazanılan Yeni Bilgi ve Dersler
+        # Tekrarlanan ders kayıtlarını tekilleştir
+        deduped_lessons = []
+        seen_keys = set()
+        for item in self.lessons_history:
+            key = (item.get("tarih"), item.get("ders"), item.get("timestamp"))
+            if key not in seen_keys:
+                seen_keys.add(key)
+                deduped_lessons.append(item)
+        self.lessons_history = deduped_lessons
+
         new_lesson = {
             "tarih": datetime.now().strftime("%Y-%m-%d"),
             "ders": "Wilder ATR-14 Dinamik Ratchet Mekanizması",
             "detay": "Stop seviyesi active_stop = max(active_stop, candidate_stop) ile yalnızca yeni tepe yapıldığında yükseltilir; geri çekilmelerde asla gevşetilmez.",
             "etki": "Pozisyon kârı %100 matematiksel güvenceye alındı."
         }
-        self.lessons_history.append(new_lesson)
+        if (new_lesson["tarih"], new_lesson["ders"], None) not in seen_keys:
+            self.lessons_history.append(new_lesson)
+            seen_keys.add((new_lesson["tarih"], new_lesson["ders"], None))
+
+        carbon_lesson = {
+            "tarih": "2026-11-30",
+            "ders": "Gemini 4 Carbon & Çift Kanat Anayasası",
+            "detay": "Birincil komuta modeli Gemini 4 Carbon (High) olarak atandı; düşüşte Call yerine Put varantı, %35-%40 likit rezerv, 1 kuruş makas sınırı ve +1 kademede başabaş iz süren stop kuralı mühürlendi.",
+            "etki": "01.12.2026 5.000 TL yeni sermaye planı öncesi tam hafıza devir-teslimi tamamlandı."
+        }
+        if (carbon_lesson["tarih"], carbon_lesson["ders"], None) not in seen_keys:
+            self.lessons_history.append(carbon_lesson)
+            seen_keys.add((carbon_lesson["tarih"], carbon_lesson["ders"], None))
+
         self.save_json(LESSONS_PATH, self.lessons_history)
+
+        if os.path.exists(CARBON_HANDOVER_PATH):
+            carbon_label = "Gemini 4 Carbon Birincil Komuta Beyni & 2026-11-30 Tam Devir-Teslim Hafızası"
+            audit_results["incelenen_alanlar"].append(carbon_label)
+            audit_results["kazanilan_yeni_yetenekler"].append(carbon_label)
 
         audit_results["kazanilan_yeni_yetenekler"].append("Wilder ATR-14 Tabanlı Ratchet İz Süren Stop")
         audit_results["kazanilan_yeni_yetenekler"].append("5 Dakikalık Otonom Piyasa ve Kuantum İcra Sürüsü")

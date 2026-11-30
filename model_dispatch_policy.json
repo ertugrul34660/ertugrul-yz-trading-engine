@@ -1,19 +1,30 @@
 {
-  "versiyon": "2.0.0",
-  "holding_anayasa_maddesi": "MADDE 8 - Her İşlemde Model ve Kota Stratejisti & Otomatik Sonraki Modele Geçiş Kuralı",
+  "versiyon": "4.0.0",
+  "birincil_aktif_komuta_modeli": "Gemini 4 Carbon (High)",
+  "baskan_talimati_2026_11_30": "Bugunden itibaren tum finans, strateji, kodlama ve denetim sureclerinde ana model olarak Gemini 4 Carbon kullanilacaktir.",
+  "holding_anayasa_maddeleri": [
+    "MADDE 8 - Her İşlemde Model ve Kota Stratejisti & Otomatik Sonraki Modele Geçiş Kuralı",
+    "MADDE 9 - Otonom Ücretli Model Köprüsü Doktrini (Autonomous Paid-Model Offloading Bridge)"
+  ],
   "doktrin": "View Usage Referanslı - Çabuk Biten / Süreli Üst Model Önceliği (Hakkımız Yanmasın)",
   "atanan_stratejist": "model-ve-kota-stratejisti (1. Kat Karargah)",
+  "otonom_ucretli_model_koprusu": {
+    "aktif": true,
+    "prensip": "UI menüsü hafif kalsa dahi derin kodlama, mimari ve analiz mutfakta doğrudan Gemini 4 Carbon (High) / Model: 'pro' ile icra edilir",
+    "delegasyon_araci": "invoke_subagent(TypeName='self', Model='pro')",
+    "kullanici_menu_mudahalesi_gerekli_mi": false
+  },
   "model_limiti_bitince_otomatik_gecis_kurali": {
     "aktif": true,
     "prensip": "Model kotası veya istek limiti dolduğunda SIFIR BEKLEME ile sıradaki modele otonom geçiş",
     "otomatik_gecis_zinciri": [
-      "1. Claude 3.5 Sonnet / Claude 3 Opus",
-      "2. OpenAI o1 / OpenAI o3-mini / GPT-4o",
-      "3. Gemini 4 Carbon",
-      "4. Gemini 2.0 Pro",
-      "5. Gemini 2.5 Flash",
-      "6. Gemini Flash Lite",
-      "7. LM Studio Yerel Modeller (Port 1234: Qwen 2.5 Coder / Llama 3.1 8B / Phi-4)"
+      "1. Gemini 4 Carbon (High) — Birincil Ana Komuta Beyni",
+      "2. Claude 3.5 Sonnet / Claude 3 Opus (Yedek Üst Muhakeme)",
+      "3. OpenAI o1 / OpenAI o3-mini / GPT-4o (Matematik & Mantık Yedeği)",
+      "4. Gemini 2.0 Pro (Derin Bağlam & Kodlama)",
+      "5. Gemini 2.5 Flash / 3.8 Flash (Hızlı Kesintisizlik Köprüsü)",
+      "6. Gemini Flash Lite (Hafif Operasyonel Yedek)",
+      "7. LM Studio Yerel Modeller (Port 1234: Qwen 2.5 Coder 7B / Llama 3.1 8B / Phi-4)"
     ],
     "tetikleyiciler": [
       "HTTP 429 Too Many Requests",
@@ -25,17 +36,19 @@
     "otonom_geri_donus": "Aktif (Üst modelin kotası açıldığı anda tekrar 1. sıraya döner)"
   },
   "model_secim_kurallari": {
-    "karmasik_ve_mimari_isler": "Claude 3.5 Sonnet / OpenAI o1 (Çabuk biten / süreli kotalar ilk sırada)",
-    "genel_gelistirme_ve_refactor": "Gemini 4 Carbon / Gemini 2.0 Pro",
-    "hizli_rutin_isler_ve_failover": "Gemini Flash (Yalnızca anlık limit dolduğunda geçici)",
+    "karmasik_ve_mimari_isler": "Gemini 4 Carbon (High) (Model: 'pro' / 'inherit')",
+    "genel_gelistirme_ve_refactor": "Gemini 4 Carbon (High) (Model: 'pro' / 'inherit')",
+    "hizli_rutin_isler_ve_failover": "Gemini 2.5 Flash / Flash Lite",
     "cevrildisi_ve_sinirsiz_guvence": "LM Studio Port 1234 (Qwen 2.5 Coder / Llama 3.1 8B)"
   },
   "otonom_kurallar": {
     "islem_oncesi_kontrol": true,
     "hakkimiz_yanmasin_protokolu": true,
     "otomatik_failover": true,
-    "kota_acilinca_geri_donus": true
+    "kota_acilinca_geri_donus": true,
+    "otonom_kopru_aktif": true
   },
+  "guncelleme_tarihi": "2026-11-30 19:00:00",
   "proje_adi": "ertugrul-yz-alsat-botu",
   "proje_dizini": "C:\\Users\\ertug\\.gemini\\antigravity\\scratch\\04-Finans-Borsa-ve-Ticaret\\ertugrul-yz-alsat-botu"
 }

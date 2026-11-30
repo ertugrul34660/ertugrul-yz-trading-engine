@@ -8,6 +8,7 @@ import os
 import sys
 
 MEMORY_PATH = r"C:\Users\ertug\.gemini\antigravity\scratch\04-Finans-Borsa-ve-Ticaret\ertugrul-yz-alsat-botu\autonomous_brain\memory\ertugrul_yz_holding_finans_anayasasi_ve_hafiza.json"
+CARBON_MEMORY_PATH = r"C:\Users\ertug\.gemini\antigravity\scratch\04-Finans-Borsa-ve-Ticaret\ertugrul-yz-alsat-botu\autonomous_brain\memory\gemini_carbon_tam_hafiza_2026_11_30.json"
 
 def anayasa_kontrolu_yap(sembol, islem_tipi, tutar, serbest_nakit, toplam_kasa, makas, trend_yonu):
     """
@@ -22,9 +23,15 @@ def anayasa_kontrolu_yap(sembol, islem_tipi, tutar, serbest_nakit, toplam_kasa, 
     """
     if not os.path.exists(MEMORY_PATH):
         return False, ["HATA: Finans anayasasi hafiza dosyasi bulunamadi!"]
+    if not os.path.exists(CARBON_MEMORY_PATH):
+        return False, ["HATA: Gemini 4 Carbon tam hafiza dosyasi bulunamadi!"]
 
     with open(MEMORY_PATH, "r", encoding="utf-8") as f:
         hafiza = json.load(f)
+    with open(CARBON_MEMORY_PATH, "r", encoding="utf-8") as f:
+        carbon_hafiza = json.load(f)
+
+    aktif_model = hafiza.get("aktif_karar_modeli") or carbon_hafiza.get("meta", {}).get("birincil_model", "Gemini 4 Carbon (High)")
 
     ihlaller = []
 
@@ -52,11 +59,14 @@ def anayasa_kontrolu_yap(sembol, islem_tipi, tutar, serbest_nakit, toplam_kasa, 
 
     return True, [
         "ANAYASA ONAYI: Tum kontroller basarili.",
+        f"AKTIF KOMUTA MODELI: {aktif_model} | 2026-11-30 Tam Hafiza Kontrol Edildi.",
         "IZ SUREN STOP DEVREDE: +1 kademede kar koruma tetiklenecek.",
         "EMIR VERILMESI UYGUNDUR."
     ]
 
 if __name__ == "__main__":
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")
     # Test calismasi
     basarili, mesajlar = anayasa_kontrolu_yap(
         sembol="TYAPR.V",

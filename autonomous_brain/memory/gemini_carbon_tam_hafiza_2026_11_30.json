@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "kurum": "Ertuğrul YZ Holding",
+    "tarih": "2026-11-30",
+    "birincil_model": "Gemini 4 Carbon (High)",
+    "durum": "AKTIF_VE_MUHURLU",
+    "hazirlama_zamani": "2026-11-30 19:00:00",
+    "aciklama": "Yönetim Kurulu Başkanı talimatıyla Gemini 4 Carbon modeline 30.11.2026 tarihli tüm seans işlemleri, anayasal kurallar, teknik kurulumlar ve 01.12.2026 yarın planı baştan sona devredilmiştir."
+  },
+  "bolum_1_canli_portfoy_ve_gun_ici_islemler": {
+    "toplam_maliyet_tl": 3177.48,
+    "kapanis_degeri_tl": 2958.28,
+    "anlik_net_fark_tl": -219.20,
+    "anlik_net_fark_yuzde": -6.9,
+    "hedef_fiyat_toplam_degeri_tl": 3385.47,
+    "maliyet_uzeri_hedef_net_kar_tl": 207.99,
+    "kapanistan_hedefe_potansiyel_tl": 427.19,
+    "pozisyonlar": [
+      {
+        "sembol": "TYACX.V",
+        "tanim": "THYAO ₺340 Alım 31/12/26",
+        "adet_lot": 2627,
+        "gun_ici_ek_alim": 227,
+        "maliyet_tl": 0.3693,
+        "kapanis_fiyati_tl": 0.34,
+        "gunluk_degisim_yuzde": 12.04,
+        "gunluk_degisim_tl": 96.00,
+        "hedef_kar_fiyati_tl": 0.38
+      },
+      {
+        "sembol": "IVIJI.V",
+        "tanim": "XU030 ₺16000 Alım 31/12/26",
+        "adet_lot": 5320,
+        "gun_ici_ek_alim": 1500,
+        "maliyet_tl": 0.1947,
+        "kapanis_fiyati_tl": 0.19,
+        "hedef_kar_fiyati_tl": 0.21
+      },
+      {
+        "sembol": "GAADQ.V",
+        "tanim": "GARAN ₺160 Alım 31/12/26",
+        "adet_lot": 3401,
+        "maliyet_tl": 0.2000,
+        "kapanis_fiyati_tl": 0.19,
+        "hedef_kar_fiyati_tl": 0.21,
+        "midas_bekleyen_alis_emri": {
+          "yon": "ALIS",
+          "tip": "Limit",
+          "adet_lot": 2000,
+          "fiyat_tl": 0.17,
+          "toplam_tl": 340.00,
+          "durum": "Bekliyor"
+        }
+      },
+      {
+        "sembol": "SOIMY.V",
+        "tanim": "SAHOL ₺98 Alım 15/01/27",
+        "adet_lot": 2001,
+        "gun_ici_ek_alim": 2001,
+        "gun_ici_islem_detayi": "2000 + 1 lot limit alış gerçekleşti",
+        "maliyet_tl": 0.1500,
+        "kapanis_fiyati_tl": 0.11,
+        "hedef_kar_fiyati_tl": 0.18
+      },
+      {
+        "sembol": "SOL/TL",
+        "tanim": "Solana Spot Kripto",
+        "adet": 0.051478,
+        "maliyet_tl": 3713.70,
+        "kapanis_fiyati_tl": 3652.06,
+        "hedef_kar_fiyati_tl": 3800.00
+      }
+    ],
+    "araci_kurum_tahta_gercegi": "18:05 seans kapanışı itibarıyla Midas tahtasında aktif limit SATIŞ emri bulunmamaktadır; pozisyonlar ortalama maliyetin hemen altında olduğu için Sıfır Zarar (Zero-Loss) kuralı gereği maliyet altı stop veya zararına satış emri girilmemiştir. Yalnızca GAADQ.V için 2000 lot @ 0.17 TL limit alış emri beklemektedir."
+  },
+  "bolum_2_finans_anayasasi_ve_ogrenilen_dersler": {
+    "kurallar": [
+      "Çift Kanat (Double-Wing) İlkesi: Düşen piyasada inatla Call (Alım) taşınmaz; yön aşağıysa Put (Satım) varantına geçilir.",
+      "Nakit Rezerv Zorunluluğu: Toplam kasanın en az %35 - %40'ı likit nakit rezerv olarak korunur; asla %100 malda kalınmaz.",
+      "Makas ve Likidite Filtresi: Yalnızca ihraççı alış-satış makası <= 0.01 TL (1 kuruş) olan likit varantlar seçilir; tek bir varanta toplam portföyün en fazla %25'i bağlanır.",
+      "Wilder ATR-14 Dinamik Ratchet İz Süren Stop: Varantlarda k=1.5, hisselerde k=2.5 çarpanı kullanılır. Fiyat maliyeti +1 kademe aştığında stop maliyete (başabaşa) çekilir ve active_stop = max(active_stop, candidate_stop) formülüyle yalnızca yukarı taşınır; asla aşağı indirilmez ve zararına satış yapılmaz."
+    ]
+  },
+  "bolum_3_yarin_01_12_2026_5000tl_sermaye_plani": {
+    "tarih": "2026-12-01",
+    "eklenecek_sermaye_tl": 5000.00,
+    "yeni_toplam_buyukluk_tl": 7958.28,
+    "sermaye_dagilimi": {
+      "dokunulmaz_likit_rezerv_tl": 2000.00,
+      "cift_kanat_call_put_gun_ici_scalp_tl": 1750.00,
+      "sabah_guclu_acista_maliyet_iyilestirme_ve_tahliye_tl": 1250.00
+    },
+    "hedefler": {
+      "gunluk_scalp_kar_hedefi_tl": "150.00 - 300.00 TL",
+      "haftalik_nakit_hedefi_tl": 8600.00
+    },
+    "makro_takvim": {
+      "yarin_2026_12_01_risk": "Yüksek riskli şok makro veri yok",
+      "yaklasan_kritik_tarihler": [
+        "2026-12-03 10:00 — Türkiye TÜİK Kasım TÜFE (Enflasyon)",
+        "2026-12-04 16:30 — ABD Tarım Dışı İstihdam (NFP)",
+        "2026-12-10 22:00 — FED FOMC Faiz Kararı"
+      ]
+    },
+    "sabah_acilis_aksiyonu_09_40_09_55": [
+      "Midas hesabına 5.000 TL nakit geçişini doğrula.",
+      "VİOP 30 açılış yönünü ve makasları oku.",
+      "Bekleyen GAADQ.V 2.000 Lot @ 0.17 TL limit alış emrini gözden geçir; piyasa zayıf açarsa emri iptal edip nakit koru."
+    ]
+  },
+  "bolum_4_teknik_mimari_kurulumlar_ve_bulut_kayitlari": {
+    "bugun_eklenen_ve_guncellenen_moduller": [
+      "autonomous_brain/core/emir_oncesi_anayasasi_denetleyici.py",
+      "autonomous_brain/core/midas_direct_stream_bridge.py",
+      "autonomous_brain/core/midas_live_stream_server.py",
+      "autonomous_brain/core/kalici_canli_veri_takip_ajani.py",
+      "autonomous_brain/ui/midas_canli_radar/index.html",
+      "tools/hizli_emir_tetikleyici.py",
+      "tools/start_midas_canli_radar.bat"
+    ],
+    "kurulan_python_paketleri": [
+      "borsapy (0.11.0)",
+      "lightweight-charts (2.1)"
+    ],
+    "bulut_ve_depo_kayitlari": {
+      "github_repo": "https://github.com/ertugrul34660/ertugrul-yz-trading-engine.git",
+      "github_son_commit": "7e5610c",
+      "github_kapsam": "49 dosya, +3901 satır",
+      "google_drive_canli_alim_satim_dokumani": "https://docs.google.com/document/d/16ODrmMO3yEL8sgEw_qC6llkNQQNlc4qt/edit"
+    },
+    "aktif_arka_plan_servisleri_ve_teknik_notlar": {
+      "calisan_servisler": [
+        "kalici_canli_veri_takip_ajani.py (task-11828)",
+        "live_order_watchdog.py (task-12112)",
+        "continuous_scalp_loop_engine.py (task-12124)"
+      ],
+      "seffaf_teknik_sinirlar": [
+        "live_order_watchdog.py ve continuous_scalp_loop_engine.py şu aşamada doğrudan Midas API üzerinden canlı gerçek emir iletmemekte; yerel/simüle edilmiş durum dosyalarını izleyip bildirim üretmektedir.",
+        "Harici Chrome üzerinden /browser CDP bağlantısı yapılabilmesi için kullanıcının chrome://inspect/#remote-debugging ayarını etkinleştirmesi gerekmektedir."
+      ]
+    }
+  }
+}

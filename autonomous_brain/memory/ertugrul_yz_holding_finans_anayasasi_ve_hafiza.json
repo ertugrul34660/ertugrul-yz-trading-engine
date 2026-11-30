@@ -1,8 +1,10 @@
 {
-  "versiyon": "2.0.0",
-  "guncelleme_tarihi": "2026-11-30 16:10:00",
+  "versiyon": "2.1.0",
+  "guncelleme_tarihi": "2026-11-30 19:00:00",
   "kurum": "Ertugrul YZ Holding",
   "makam": "Yonetim Kurulu Baskani Talimati",
+  "aktif_karar_modeli": "Gemini 4 Carbon (High)",
+  "tam_hafiza_dosyasi": "gemini_carbon_tam_hafiza_2026_11_30.json",
   "temel_doktrin": "Parasal mevzularda sifir hata, sonuna kadar cift yonlu analiz ve her emir oncesi anayasal check",
   "zorunlu_emir_oncesi_kontrol_listesi": [
     "1. CIFT KANAT KONTROLU: Piyasa yonu asagi mi? Asagiysa asla inatla Call aranmayacak, Put (Satim) acilacak.",
